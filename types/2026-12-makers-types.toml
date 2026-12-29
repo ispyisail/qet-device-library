@@ -1,0 +1,67 @@
+[[type]]
+checked = true
+name = "TIMER-CONTROL-1CO"
+text = "Time relay, multi-function, control input B1, 1 changeover contact"
+source = "Finder 80 series data sheet S80EN, IX-2025, page 3, 5 and 6, wiring diagrams 80.01, 80.91 and 80.51: supply A1-A2, control input B1, contact 15-16-18"
+part = [
+  { symbol = "timer_multi", pins = "A1 B1 A2" },
+  { symbol = "contact_co", pins = "15 16 18" },
+]
+
+[[type]]
+checked = true
+name = "TIMER-OFF-CONTROL-1CO"
+text = "Time relay, off-delay, control input B1, 1 changeover contact"
+source = "Finder 80 series data sheet S80EN, IX-2025, page 4, wiring diagram 80.41: supply A1-A2, control input B1, contact 15-16-18"
+part = [
+  { symbol = "timer_multi", pins = "A1 B1 A2" },
+  { symbol = "contact_co_off_delay", pins = "15 16 18" },
+]
+
+[[type]]
+checked = true
+name = "TIMER-STAR-DELTA"
+text = "Time relay, star-delta, 2 NO with common 17"
+source = "Finder 80 series data sheet S80EN, IX-2025, page 5, wiring diagram 80.82: supply A1-A2, common 17, star 18, delta 28"
+part = [
+  { box = "timer_star_delta", name = "Star-delta time relay box, 5 terminals (A1 A2, 17 18 28)", title = "Y / D", kind = "coil", top = "A1 17", bottom = "A2 18 28" },
+]
+
+[[type]]
+checked = true
+name = "PSU-24V-1PH-SIGNAL"
+text = "Power supply, 1-phase in, 24 V DC out, DC OK contact and signals"
+source = "Phoenix Contact data sheet 2904601, page 5, block diagram: L N PE, + and -, contact 13-14, signals Rem, SGnd, Out 1, Out 2; + and - have more than one terminal"
+part = [
+  { box = "psu_1ph_signal", name = "Power supply box with signals, 9 terminals (L N PE, + -, Rem SGnd Out1 Out2)", title = "AC / DC", kind = "coil", top = "L N PE Rem SGnd", bottom = "+ - Out1 Out2" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+checked = true
+name = "PSU-24V-3PH-SIGNAL"
+text = "Power supply, 3-phase in, 24 V DC out, DC OK contact and signals"
+source = "Phoenix Contact data sheet 2904621, page 6, and 2904622, page 5, block diagrams: L1 L2 L3 PE, + and -, contact 13-14, signals Rem, SGnd, Out 1, Out 2; + and - have more than one terminal"
+part = [
+  { box = "psu_3ph_signal", name = "Power supply box with signals, 10 terminals (L1 L2 L3 PE, + -, Rem SGnd Out1 Out2)", title = "AC / DC", kind = "coil", top = "L1 L2 L3 PE Rem SGnd", bottom = "+ - Out1 Out2" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+checked = true
+name = "SPD-3P+N"
+text = "Surge protection, 3 phases and neutral"
+source = "Phoenix Contact data sheet 2838209, page 6, circuit diagram: L1 L2 L3 N and earth; the earth has two terminals that are joined inside"
+part = [
+  { box = "spd_3p_n", name = "Surge protection box, 5 terminals (L1 L2 L3 N PE)", title = "SPD", kind = "coil", top = "L1 L2 L3 N", bottom = "PE" },
+]
+
+[[type]]
+checked = true
+name = "SPD-3P+N-1CO"
+text = "Surge protection, 3 phases and neutral, 1 changeover signal contact"
+source = "Phoenix Contact data sheet 2838199, page 12, circuit diagram: L1 L2 L3 N and earth, signal contact 11-12-14; the earth has two terminals that are joined inside"
+part = [
+  { symbol = "spd_3p_n", pins = "L1 L2 L3 N PE" },
+  { symbol = "contact_co", pins = "11 12 14" },
+]
