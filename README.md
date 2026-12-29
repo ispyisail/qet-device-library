@@ -24,6 +24,12 @@ The pilot needs two QElectroTech fixes:
 symbol's drawing) and [#2342](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2342)
 (a symbol whose pins already match did not take its type).
 
+## Contact tables
+
+In the project's cross-reference settings, put the tables of the coils at the bottom of the sheet. Under the label
+(QElectroTech's own choice when nothing is set) the table lies over the coil or the wire next to it. The labels of
+breakers, overloads and switches with extra contacts stand further left, so their tables fit under the label.
+
 ## Licence
 The same as QElectroTech's:
 

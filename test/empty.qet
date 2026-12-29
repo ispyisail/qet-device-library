@@ -5,7 +5,9 @@
         <inset title="" author="" date="null" filename="" folio="%id/%total" locmach="" indexrev="" plant="" displayAt="bottom"/>
         <conductors type="multi" num="" displaytext="0" numsize="7" condsize="1"/>
         <report label="%f-%l%c"/>
-        <xrefs/>
+        <xrefs>
+            <xref delayprefix="" displayhas="cross" master_label="%f-%l%c" offset="0" powerprefix="" showallconfiguredslaves="false" showpowerctc="true" showterminalname="true" slave_label="(%f-%l%c)" slave_offset="0" snapto="bottom" stackoverlapping="true" switchprefix="" type="coil" xrefpos="AlignBottom"/>
+        </xrefs>
         <conductors_autonums/>
     </newdiagrams>
     <diagram order="1" title="Sheet 1" cols="26" colsize="60" rows="9" rowsize="80" displaycols="true" displayrows="true" height="720">

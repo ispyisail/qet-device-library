@@ -5,35 +5,35 @@
 [[type]]
 name = "CB-1P"
 text = "Circuit breaker, 1 pole"
-source = "IEC 60947-1 annex on terminal marking: main circuit 1-2"
+source = "Usual marking, confirmed by a person: main circuit 1-2"
 checked = true
 part = [ { symbol = "breaker_1p", pins = "1 2" } ]
 
 [[type]]
 name = "CB-2P"
 text = "Circuit breaker, 2 poles"
-source = "IEC 60947-1 annex on terminal marking: main circuit 1-4"
+source = "Usual marking, confirmed by a person: main circuit 1-4"
 checked = true
 part = [ { symbol = "breaker_2p", pins = "1 2 3 4" } ]
 
 [[type]]
 name = "CB-3P"
 text = "Circuit breaker, 3 poles"
-source = "IEC 60947-1 annex on terminal marking: main circuit 1-6"
+source = "Usual marking, confirmed by a person: main circuit 1-6"
 checked = true
 part = [ { symbol = "breaker_3p", pins = "1 2 3 4 5 6" } ]
 
 [[type]]
 name = "MPCB-3P"
 text = "Motor protection circuit breaker, 3 poles"
-source = "IEC 60947-1 annex on terminal marking: main circuit 1-6"
+source = "Usual marking, confirmed by a person: main circuit 1-6"
 checked = true
 part = [ { symbol = "breaker_3p", pins = "1 2 3 4 5 6" } ]
 
 [[type]]
 name = "MPCB-3P-1NO1NC"
 text = "Motor protection circuit breaker, 3 poles, auxiliary 1 NO + 1 NC"
-source = "IEC 60947-1 / EN 50005: main circuit 1-6, auxiliary 13-14 and 21-22"
+source = "Usual marking, confirmed by a person: main circuit 1-6, auxiliary 13-14 and 21-22"
 checked = true
 part = [
   { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
@@ -44,7 +44,7 @@ part = [
 [[type]]
 name = "CONTACTOR-3P-1NO"
 text = "Contactor, 3 main contacts, auxiliary 1 NO"
-source = "IEC 60947-4-1 / EN 50012: coil A1-A2, main 1-6, auxiliary 13-14"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-6, auxiliary 13-14"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
@@ -55,7 +55,7 @@ part = [
 [[type]]
 name = "CONTACTOR-3P-1NC"
 text = "Contactor, 3 main contacts, auxiliary 1 NC"
-source = "IEC 60947-4-1 / EN 50012: coil A1-A2, main 1-6, auxiliary 21-22"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-6, auxiliary 21-22"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
@@ -66,7 +66,7 @@ part = [
 [[type]]
 name = "CONTACTOR-3P-2NO2NC"
 text = "Contactor, 3 main contacts, auxiliary 2 NO + 2 NC"
-source = "IEC 60947-4-1 / EN 50012: coil A1-A2, main 1-6, auxiliary 13-14 21-22 31-32 43-44"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-6, auxiliary 13-14 21-22 31-32 43-44"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
@@ -80,7 +80,7 @@ part = [
 [[type]]
 name = "OVERLOAD-3P"
 text = "Thermal overload relay, 3 poles, auxiliary 1 NC + 1 NO"
-source = "IEC 60947-4-1: main 1-6, trip contacts NC 95-96 and NO 97-98"
+source = "Usual marking, confirmed by a person: main 1-6, trip contacts NC 95-96 and NO 97-98"
 checked = true
 part = [
   { symbol = "overload_3p", pins = "1 2 3 4 5 6" },
@@ -91,7 +91,7 @@ part = [
 [[type]]
 name = "CB-4P"
 text = "Circuit breaker, 4 poles"
-source = "Marking standard, from memory: main circuit 1-8, neutral on 7-8"
+source = "Usual marking, confirmed by a person: main circuit 1-8, neutral on 7-8"
 checked = true
 part = [
   { symbol = "breaker_4p", pins = "1 2 3 4 5 6 7 8" },
@@ -100,7 +100,7 @@ part = [
 [[type]]
 name = "CB-3P-1CO"
 text = "Circuit breaker, 3 poles, auxiliary changeover contact"
-source = "Marking standard, from memory: main circuit 1-6, auxiliary 11-12-14"
+source = "Usual marking, confirmed by a person: main circuit 1-6, auxiliary 11-12-14"
 checked = true
 part = [
   { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
@@ -110,7 +110,7 @@ part = [
 [[type]]
 name = "MPCB-3P-1NO"
 text = "Motor protection circuit breaker, 3 poles, auxiliary 1 NO"
-source = "Marking standard, from memory: main circuit 1-6, auxiliary 13-14"
+source = "Usual marking, confirmed by a person: main circuit 1-6, auxiliary 13-14"
 checked = true
 part = [
   { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
@@ -183,7 +183,7 @@ part = [
 [[type]]
 name = "CONTACTOR-3P"
 text = "Contactor, 3 main contacts"
-source = "Marking standard, from memory: coil A1-A2, main 1-6"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-6"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
@@ -193,7 +193,7 @@ part = [
 [[type]]
 name = "CONTACTOR-3P-2NO"
 text = "Contactor, 3 main contacts, auxiliary 2 NO"
-source = "Marking standard, from memory: coil A1-A2, main 1-6, auxiliary 13-14 and 23-24"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-6, auxiliary 13-14 and 23-24"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
@@ -205,7 +205,7 @@ part = [
 [[type]]
 name = "CONTACTOR-3P-1NO1NC"
 text = "Contactor, 3 main contacts, auxiliary 1 NO + 1 NC"
-source = "Marking standard, from memory: coil A1-A2, main 1-6, auxiliary 13-14 and 21-22"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-6, auxiliary 13-14 and 21-22"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
@@ -217,7 +217,7 @@ part = [
 [[type]]
 name = "CONTACTOR-4P"
 text = "Contactor, 4 main contacts"
-source = "Marking standard, from memory: coil A1-A2, main 1-8"
+source = "Usual marking, confirmed by a person: coil A1-A2, main 1-8"
 checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },

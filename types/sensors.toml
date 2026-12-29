@@ -12,7 +12,7 @@ part = [
 [[type]]
 name = "PROX-2W"
 text = "Proximity switch, 2 wires, DC, NO"
-source = "EN 60947-5-2 connector numbers, as in Pepperl+Fuchs and Beckhoff documents: 1 brown +, 4 output; Pepperl+Fuchs shows blue on 4, others differ"
+source = "Connector numbers as in Pepperl+Fuchs and Beckhoff documents: 1 brown +, 4 output; Pepperl+Fuchs shows blue on 4, others differ"
 checked = true
 part = [
   { symbol = "sensor_2w", pins = "1 4" },
@@ -21,7 +21,7 @@ part = [
 [[type]]
 name = "PROX-3W"
 text = "Proximity switch, 3 wires, DC, NO"
-source = "EN 60947-5-2 connector numbers, as in Pepperl+Fuchs and Beckhoff documents: 1 brown +, 4 black output, 3 blue -"
+source = "Connector numbers as in Pepperl+Fuchs and Beckhoff documents: 1 brown +, 4 black output, 3 blue -"
 checked = true
 part = [
   { symbol = "sensor_3w", pins = "1 4 3" },
@@ -30,7 +30,7 @@ part = [
 [[type]]
 name = "PROX-4W"
 text = "Proximity switch, 4 wires, DC, NO + NC"
-source = "EN 60947-5-2 connector numbers, as in Pepperl+Fuchs and Beckhoff documents: 1 brown +, 4 black NO, 2 white NC, 3 blue -"
+source = "Connector numbers as in Pepperl+Fuchs and Beckhoff documents: 1 brown +, 4 black NO, 2 white NC, 3 blue -"
 checked = true
 part = [
   { symbol = "sensor_4w", pins = "1 4 2 3" },

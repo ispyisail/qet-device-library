@@ -107,9 +107,8 @@ def box_symbol(type_name, part):
           [("sortie_digitale", a) for a in part.get("outputs", "").split()]
     kind = part.get("kind", "")
     text = part["title"] + ", " + type_name
-    side = 50 if kind == "coil" else 8      # QElectroTech draws the table of contacts under the label: keep it off the box
     return dict(name=part["box"], names={"en": f"Box: {part['title']} ({part['box']})"}, folder="boxes", shapes=shapes, pins=pins,
-                link=f"master {kind}" if kind else "simple", label=[x0 - side, -29], function=[x0 - side - 2, -14 if side == 8 else -44],
+                link=f"master {kind}" if kind else "simple", label=[x0 - 8, -29], function=[x0 - 10, -14],
                 ios=ios, table_x=x0 + width + 40, poles=1, file="types", made_from=text)
 
 
@@ -143,7 +142,25 @@ def library():
             for part in t["part"]:
                 if "box" in part:
                     boxes[part["box"]] = box_symbol(t["name"], part)
-    return {n: on_first_pin(s) for n, s in {**drawn, **boxes}.items()}, types
+    syms = {n: on_first_pin(s) for n, s in {**drawn, **boxes}.items()}
+    clear_of_table(syms, types)
+    return syms, types
+
+
+def clear_of_table(syms, types):
+    """QElectroTech centres the table of contacts under the label of the symbol that owns them. Where a type has
+    such contacts, move the label left by about half that table, and the function text above the label.
+    Not for a coil: coils stand close together, and the table would cover the wire next to it. In a project,
+    let QElectroTech put the tables of the coils at the bottom of the sheet (see README.md)."""
+    for t in types:
+        links = [syms[w.get("symbol") or w["box"]]["link"] for p in t["part"][1:] for w in ways_of(p)]
+        if not any(l.startswith("slave") for l in links): continue
+        for w in ways_of(t["part"][0]):
+            s = syms[w.get("symbol") or w["box"]]
+            box = s["folder"] == "boxes"
+            if s.get("moved") or "label" not in s or s["link"] == "master plc" or (s["link"] == "master coil" and not box): continue
+            x, y = min(s["label"][0], left_edge(s) - (50 if box else 40)), s["label"][1]
+            s["label"], s["function"], s["moved"] = [x, y], [x - 2, y - 15], True
 
 
 # ---------------------------------------------------------------- writing
@@ -152,6 +169,12 @@ def style(styles):
     return ("line-style:%s;line-weight:%s;filling:%s;color:black"
             % ("dashed" if "dashed" in styles else "normal", "thin" if "thin" in styles else "normal",
                "black" if "filled" in styles else "none"))
+
+
+def left_edge(s):
+    """The leftmost point of what is drawn."""
+    return min(x for kind, n, _, _ in s["shapes"] if kind != "text"
+               for x in (n[0::2] if kind in ("line", "poly", "shape") else [n[0] - n[2]] if kind == "circle" else [n[0]]))
 
 
 def extent(s):

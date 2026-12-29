@@ -3,7 +3,7 @@
 [[type]]
 name = "MOTOR-3PH"
 text = "Motor, 3-phase"
-source = "IEC 60034-8: U1 V1 W1; IEC 60445: PE"
+source = "Usual marking, confirmed by a person: U1 V1 W1 PE"
 checked = true
 part = [ { symbol = "motor_3ph", pins = "U1 V1 W1 PE" } ]
 
@@ -11,7 +11,7 @@ part = [ { symbol = "motor_3ph", pins = "U1 V1 W1 PE" } ]
 [[type]]
 name = "PSU-24V-1PH"
 text = "Power supply, 1-phase in, 24 V DC out"
-source = "IEC 60445: L N PE; output + and -"
+source = "Usual marking, confirmed by a person: L N PE; output + and -"
 checked = true
 part = [ { box = "psu_1ph", title = "AC / DC", top = "L N PE", bottom = "+ -" } ]
 
@@ -75,7 +75,7 @@ part = [
 [[type]]
 name = "MOTOR-3PH-6W"
 text = "Motor, 3-phase, 6 terminals for star-delta"
-source = "Marking standard, from memory: U1 V1 W1 PE, U2 V2 W2 in the terminal box order W2 U2 V2"
+source = "Usual marking, confirmed by a person: U1 V1 W1 PE, U2 V2 W2 in the terminal box order W2 U2 V2"
 checked = true
 part = [
   { symbol = "motor_3ph_6w", pins = "U1 V1 W1 PE W2 U2 V2" },
@@ -84,7 +84,7 @@ part = [
 [[type]]
 name = "MOTOR-3PH-PTC"
 text = "Motor, 3-phase, with thermistor"
-source = "Marking standard, from memory: U1 V1 W1 PE, thermistor TP1-TP2; older motors print T1-T2"
+source = "Usual marking, confirmed by a person: U1 V1 W1 PE, thermistor TP1-TP2; older motors print T1-T2"
 checked = true
 part = [
   { symbol = "motor_3ph", pins = "U1 V1 W1 PE" },

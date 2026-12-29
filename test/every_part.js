@@ -17,7 +17,7 @@ Object.keys(EXPECT).forEach(type => {
         n++;
         var at = (n - 1) % 12, sheet = (n - 1 - at) / 12;            // twelve devices on a sheet
         if (sheet && !at) qet.addFolio();
-        var y = 60 + Math.floor(at / 2) * 115, x = 140 + (at % 2) * 740;
+        var y = 60 + Math.floor(at / 2) * 115, x = 180 + (at % 2) * 740;
         var head = lib.head(sheet, type, "-D" + n, x, y);
         expect(type + " part 1", sheet, head, parts[0][0]);
         for (var p = 1; p < parts.length; p++) {
