@@ -1,0 +1,31 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Allen-Bradley,100-C09EJ10,"Contactor, 3 poles, 9 A AC-3, coil 24 V DC, 1 NO auxiliary",,CONTACTOR-3P-1NO,Contactors,24 V DC,9 A,,,,,Rockwell cut sheet 100-C09EJ10
+Allen-Bradley,100-C12EJ10,"Contactor, 3 poles, 12 A AC-3, coil 24 V DC, 1 NO auxiliary",,CONTACTOR-3P-1NO,Contactors,24 V DC,12 A,,,,,Rockwell cut sheet 100-C12EJ10
+Allen-Bradley,100-C16EJ10,"Contactor, 3 poles, 16 A AC-3, coil 24 V DC, 1 NO auxiliary",,CONTACTOR-3P-1NO,Contactors,24 V DC,16 A,,,,,Rockwell cut sheet 100-C16EJ10
+Allen-Bradley,100-C23EJ10,"Contactor, 3 poles, 23 A AC-3, coil 24 V DC, 1 NO auxiliary",,CONTACTOR-3P-1NO,Contactors,24 V DC,23 A,,,,,Rockwell cut sheet 100-C23EJ10
+Allen-Bradley,100-C30EJ00,"Contactor, 3 poles, 30 A AC-3, coil 24 V DC",,CONTACTOR-3P,Contactors,24 V DC,30 A,,,,,Rockwell cut sheet 100-C30EJ00
+Allen-Bradley,100-C43EJ00,"Contactor, 3 poles, 43 A AC-3, coil 24 V DC",,CONTACTOR-3P,Contactors,24 V DC,43 A,,,,,Rockwell cut sheet 100-C43EJ00
+Allen-Bradley,100-C09KF10,"Contactor, 3 poles, 9 A AC-3, coil 230 V 50/60Hz, 1 NO auxiliary",,CONTACTOR-3P-1NO,Contactors,230 V 50/60Hz,9 A,,,,,Rockwell cut sheet 100-C09KF10
+Allen-Bradley,140MT-C3E-B16,"Motor protection circuit breaker, 3 poles, 1.0 to 1.6 A",,MPCB-3P,Motor protection,,1.0 to 1.6 A,,,,,Rockwell cut sheet 140MT-C3E-B16
+Allen-Bradley,140MT-C3E-B25,"Motor protection circuit breaker, 3 poles, 1.6 to 2.5 A",,MPCB-3P,Motor protection,,1.6 to 2.5 A,,,,,Rockwell cut sheet 140MT-C3E-B25
+Allen-Bradley,140MT-C3E-B40,"Motor protection circuit breaker, 3 poles, 2.5 to 4.0 A",,MPCB-3P,Motor protection,,2.5 to 4.0 A,,,,,Rockwell cut sheet 140MT-C3E-B40
+Allen-Bradley,140MT-C3E-B63,"Motor protection circuit breaker, 3 poles, 4.0 to 6.3 A",,MPCB-3P,Motor protection,,4.0 to 6.3 A,,,,,Rockwell cut sheet 140MT-C3E-B63
+Allen-Bradley,140MT-C3E-C10,"Motor protection circuit breaker, 3 poles, 6.3 to 10 A",,MPCB-3P,Motor protection,,6.3 to 10 A,,,,,Rockwell cut sheet 140MT-C3E-C10
+Allen-Bradley,140MT-C3E-C16,"Motor protection circuit breaker, 3 poles, 10 to 16 A",,MPCB-3P,Motor protection,,10 to 16 A,,,,,Rockwell cut sheet 140MT-C3E-C16
+Allen-Bradley,140MT-C3E-C20,"Motor protection circuit breaker, 3 poles, 14.5 to 20 A",,MPCB-3P,Motor protection,,14.5 to 20 A,,,,,Rockwell cut sheet 140MT-C3E-C20
+Allen-Bradley,140MT-C3E-C25,"Motor protection circuit breaker, 3 poles, 18 to 25 A",,MPCB-3P,Motor protection,,18 to 25 A,,,,,Rockwell cut sheet 140MT-C3E-C25
+Allen-Bradley,700-CF220EJ,"Contactor relay, 2 NO + 2 NC, coil 24 V DC",,RELAY-2NO2NC,Relays,24 V DC,10 A,,,,,"Rockwell cut sheet 700-CF220EJ; terminals and 10 A AC-15 at 240 V: publication 700-TD552F, page 189"
+Allen-Bradley,700-CF310EJ,"Contactor relay, 3 NO + 1 NC, coil 24 V DC",,RELAY-3NO1NC,Relays,24 V DC,10 A,,,,,"Rockwell cut sheet 700-CF310EJ; terminals and 10 A AC-15 at 240 V: publication 700-TD552F, page 189"
+Allen-Bradley,700-CF400EJ,"Contactor relay, 4 NO, coil 24 V DC",,RELAY-4NO,Relays,24 V DC,10 A,,,,,"Rockwell cut sheet 700-CF400EJ; terminals and 10 A AC-15 at 240 V: publication 700-TD552F, page 189"
+Allen-Bradley,700-HLT1Z24,"Terminal block relay, 1 changeover contact, coil 24 V DC, screw terminals",,RELAY-1CO,Relays,24 V DC,,6.2,88,76,,"Rockwell cut sheet 700-HLT1Z24; terminals and size: publication 700-TD552F, page 55"
+Allen-Bradley,700-HLT1U24,"Terminal block relay, 1 changeover contact, coil 24 V AC/DC, screw terminals",,RELAY-1CO,Relays,24 V AC/DC,,6.2,88,76,,"Rockwell cut sheet 700-HLT1U24; terminals and size: publication 700-TD552F, page 55"
+Allen-Bradley,700-HK36Z24,"Plug-in relay, 1 changeover contact, coil 24 V DC",,RELAY-1CO,Relays,24 V DC,16 A,,,,,"Rockwell cut sheet 700-HK36Z24; terminals are those of socket 700-HN121: publication 700-TD552F, page 49"
+Allen-Bradley,700-HK32Z24,"Plug-in relay, 2 changeover contacts, coil 24 V DC",,RELAY-2CO,Relays,24 V DC,8 A,,,,,"Rockwell cut sheet 700-HK32Z24; terminals are those of socket 700-HN122: publication 700-TD552F, page 49"
+Allen-Bradley,700-HC24Z24,"Plug-in relay, 4 changeover contacts, coil 24 V DC",,RELAY-4CO,Relays,24 V DC,7 A,,,,,"Rockwell cut sheet 700-HC24Z24; terminals are those of socket 700-HN103: publication 700-TD552F, page 43"
+Allen-Bradley,25B-D2P3N104,"Frequency converter, 3-phase, 0.75 kW normal duty, frame A, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,2.3 A,,,,,Rockwell cut sheet 25B-D2P3N104
+Allen-Bradley,25B-D4P0N104,"Frequency converter, 3-phase, 1.5 kW normal duty, frame A, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,4 A,,,,,Rockwell cut sheet 25B-D4P0N104
+Allen-Bradley,25B-D6P0N104,"Frequency converter, 3-phase, 2.2 kW normal duty, frame A, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,6 A,,,,,Rockwell cut sheet 25B-D6P0N104
+Allen-Bradley,25A-D4P0N104,"Frequency converter, 3-phase, 1.5 kW normal duty, frame A, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,4 A,,,,,Rockwell cut sheet 25A-D4P0N104
+Allen-Bradley,1769-IQ16,"CompactLogix card, 16 digital inputs, 24 V DC",,PLC-1769-IQ16,PLC,24 V DC,,,,,,Rockwell cut sheet 1769-IQ16
+Allen-Bradley,1769-OB16,"CompactLogix card, 16 digital outputs, 24 V DC, sourcing",,PLC-1769-OB16,PLC,24 V DC,,,,,,Rockwell cut sheet 1769-OB16
+Pilz,777310,"Safety relay, 3 NO + 1 NC, 24 V AC/DC, screw terminals",,SAFETY-PNOZ-X3P,Safety relays,24 V AC/DC,,45,94,121,,"Pilz operating manual 20899-EN-16, pages 17 to 22"

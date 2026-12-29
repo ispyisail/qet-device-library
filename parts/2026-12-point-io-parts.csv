@@ -1,0 +1,8 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Allen-Bradley,1734-IB8,"POINT I/O card, 8 digital inputs, 24 V DC",,PLC-1734-IB8,PLC,24 V DC,,,,,,Rockwell cut sheet 1734-IB8
+Allen-Bradley,1734-IB4,"POINT I/O card, 4 digital inputs, 24 V DC",,PLC-1734-IB4,PLC,24 V DC,,,,,,Rockwell cut sheet 1734-IB4
+Allen-Bradley,1734-OB8,"POINT I/O card, 8 digital outputs, 24 V DC",,PLC-1734-OB8,PLC,24 V DC,,,,,,Rockwell cut sheet 1734-OB8
+Allen-Bradley,1734-OB4,"POINT I/O card, 4 digital outputs, 24 V DC",,PLC-1734-OB4,PLC,24 V DC,,,,,,Rockwell cut sheet 1734-OB4
+Allen-Bradley,1734-OW4,"POINT I/O card, 4 relay outputs",,PLC-1734-OW4,PLC,,,,,,,Rockwell cut sheet 1734-OW4
+Allen-Bradley,1734-IE2C,"POINT I/O card, 2 analogue current inputs",,PLC-1734-IE2C,PLC,24 V DC,,,,,,Rockwell cut sheet 1734-IE2C
+Allen-Bradley,1734-OE2C,"POINT I/O card, 2 analogue current outputs",,PLC-1734-OE2C,PLC,24 V DC,,,,,,Rockwell cut sheet 1734-OE2C

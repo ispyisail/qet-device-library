@@ -1,0 +1,48 @@
+[[type]]
+checked = true
+name = "PLC-1734-IB8"
+text = "POINT I/O card, 8 digital inputs, 24 V DC"
+source = "Rockwell wiring diagram 1734-IB8 (cut sheet): terminals 0 to 7 are In 0 to In 7"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
+
+[[type]]
+checked = true
+name = "PLC-1734-IB4"
+text = "POINT I/O card, 4 digital inputs, 24 V DC"
+source = "Rockwell wiring diagram 1734-IB4 (cut sheet): 0 to 3 are In 0 to In 3, 4 and 5 common, 6 and 7 supply"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
+
+[[type]]
+checked = true
+name = "PLC-1734-OB8"
+text = "POINT I/O card, 8 digital outputs, 24 V DC"
+source = "Rockwell wiring diagram 1734-OB8 (cut sheet): terminals 0 to 7 are Out 0 to Out 7"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
+
+[[type]]
+checked = true
+name = "PLC-1734-OB4"
+text = "POINT I/O card, 4 digital outputs, 24 V DC"
+source = "Rockwell wiring diagram 1734-OB4 (cut sheet): 0 to 3 are Out 0 to Out 3, 4 to 7 common"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
+
+[[type]]
+checked = true
+name = "PLC-1734-OW4"
+text = "POINT I/O card, 4 relay outputs"
+source = "Rockwell wiring diagram 1734-OW4 (cut sheet): Out 0 on 0 and 2, Out 1 on 1 and 3, Out 2 on 4 and 6, Out 3 on 5 and 7"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
+
+[[type]]
+checked = true
+name = "PLC-1734-IE2C"
+text = "POINT I/O card, 2 analogue current inputs"
+source = "Rockwell wiring diagram 1734-IE2C (cut sheet): 0 and 1 are In 0 and In 1, 2 and 3 chassis ground, 4 and 5 common, 6 and 7 supply"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
+
+[[type]]
+checked = true
+name = "PLC-1734-OE2C"
+text = "POINT I/O card, 2 analogue current outputs"
+source = "Rockwell wiring diagram 1734-OE2C (cut sheet): 0 and 1 are Out 0 and Out 1, 2 and 3 chassis ground, 4 and 5 common, 6 and 7 not used"
+part = [ { box = "io_card_8t", name = "I/O card box, 8 terminals (0 to 7)", title = "I/O", top = "0 2 4 6", bottom = "1 3 5 7" } ]
