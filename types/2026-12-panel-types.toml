@@ -1,0 +1,118 @@
+[[type]]
+checked = true
+name = "RELAY-2CO-9"
+text = "Plug-in relay, 2 changeover contacts, blades numbered 1 to 14"
+source = "Omron data sheet MY-GS, E 10.2, page 9, internal connections: coil 13-14, commons 9 and 12, normally closed 1 and 4, normally open 5 and 8"
+part = [
+  { symbol = "coil", pins = "13 14" },
+  { ways = [ { symbol = "contact_co", pins = "9 1 5" }, { symbol = "contact_no", pins = "9 5" }, { symbol = "contact_nc", pins = "9 1" } ] },
+  { ways = [ { symbol = "contact_co", pins = "12 4 8" }, { symbol = "contact_no", pins = "12 8" }, { symbol = "contact_nc", pins = "12 4" } ] },
+]
+
+[[type]]
+checked = true
+name = "RELAY-4CO-9"
+text = "Plug-in relay, 4 changeover contacts, blades numbered 1 to 14"
+source = "Omron data sheet MY-GS, E 10.2, page 10, internal connections: coil 13-14, commons 9 to 12, normally closed 1 to 4, normally open 5 to 8"
+part = [
+  { symbol = "coil", pins = "13 14" },
+  { ways = [ { symbol = "contact_co", pins = "9 1 5" }, { symbol = "contact_no", pins = "9 5" }, { symbol = "contact_nc", pins = "9 1" } ] },
+  { ways = [ { symbol = "contact_co", pins = "10 2 6" }, { symbol = "contact_no", pins = "10 6" }, { symbol = "contact_nc", pins = "10 2" } ] },
+  { ways = [ { symbol = "contact_co", pins = "11 3 7" }, { symbol = "contact_no", pins = "11 7" }, { symbol = "contact_nc", pins = "11 3" } ] },
+  { ways = [ { symbol = "contact_co", pins = "12 4 8" }, { symbol = "contact_no", pins = "12 8" }, { symbol = "contact_nc", pins = "12 4" } ] },
+]
+
+[[type]]
+checked = true
+name = "RELAY-1CO-4"
+text = "Plug-in relay, 1 changeover contact, blades numbered 1 to 5"
+source = "Omron data sheet G2R-S, E 1.7, page 6, internal connections: coil 1-5 (5 is plus on DC types with a lamp or diode), common 4, normally closed 2, normally open 3"
+part = [
+  { symbol = "coil", pins = "5 1" },
+  { ways = [ { symbol = "contact_co", pins = "4 2 3" }, { symbol = "contact_no", pins = "4 3" }, { symbol = "contact_nc", pins = "4 2" } ] },
+]
+
+[[type]]
+checked = true
+name = "RELAY-2CO-3"
+text = "Plug-in relay, 2 changeover contacts, blades numbered 1 to 8"
+source = "Omron data sheet G2R-S, E 1.7, page 6, internal connections: coil 1-8 (8 is plus on DC types with a lamp or diode), commons 3 and 6, normally closed 2 and 7, normally open 4 and 5"
+part = [
+  { symbol = "coil", pins = "8 1" },
+  { ways = [ { symbol = "contact_co", pins = "3 2 4" }, { symbol = "contact_no", pins = "3 4" }, { symbol = "contact_nc", pins = "3 2" } ] },
+  { ways = [ { symbol = "contact_co", pins = "6 7 5" }, { symbol = "contact_no", pins = "6 5" }, { symbol = "contact_nc", pins = "6 7" } ] },
+]
+
+[[type]]
+checked = true
+name = "PSU-24V-1PH-DCOK"
+text = "Power supply, 1-phase in, 24 V DC out, DC OK contact"
+source = "ifm data sheets DN4013-00 and DN4014-00, page 3, connection: N L PE, + and - (two terminals each), DC OK contact 13-14"
+part = [
+  { box = "psu_1ph_contact", name = "Power supply box with DC OK contact, 5 terminals (L N PE, + -)", title = "AC / DC", kind = "coil", top = "L N PE", bottom = "+ -" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+checked = true
+name = "FUSE-HEAD-IO-LINK"
+text = "Supply module for electronic fuses, IO-Link"
+source = "ifm data sheet DF2101-00, page 2, connection: 24 V DC, 0 V, IO-Link L+ C/Q L-; the fuses plug on at the side, that link is not drawn"
+part = [
+  { box = "fuse_head_io_link", name = "Electronic fuse supply box, 5 terminals (24VDC 0V, L+ C/Q L-)", title = "FUSE SUPPLY", top = "24VDC 0V", bottom = "L+ C/Q L-" },
+]
+
+[[type]]
+checked = true
+name = "FUSE-HEAD-1NO"
+text = "Supply module for electronic fuses, signal contact"
+source = "ifm data sheet DF1220-00, page 2, connection drawing with DF1100: 24 V DC, 0 V, contact 13-14; the fuses plug on at the side, that link is not drawn"
+part = [
+  { box = "fuse_head", name = "Electronic fuse supply box, 2 terminals (24VDC 0V)", title = "SUPPLY", kind = "coil", top = "24VDC 0V", bottom = "" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+checked = true
+name = "FUSE-ELECTRONIC-1"
+text = "Electronic fuse, 1 channel, fed from the supply module"
+source = "ifm data sheet DF2210-00, page 2, connection: output O1; fed through the plug at the side"
+part = [
+  { box = "fuse_electronic_1", name = "Electronic fuse box, one terminal (O1)", title = "FUSE", top = "", bottom = "O1" },
+]
+
+[[type]]
+checked = true
+name = "FUSE-ELECTRONIC-2"
+text = "Electronic fuse, 2 channels, fed from the supply module"
+source = "ifm data sheets DF1220-00 and DF2220-00, page 2, connection: outputs O-1 and O-2; fed through the plug at the side"
+part = [
+  { box = "fuse_electronic_2", name = "Electronic fuse box, 2 terminals (O-1 O-2)", title = "FUSE", top = "", bottom = "O-1 O-2" },
+]
+
+[[type]]
+checked = true
+name = "TRANSMITTER-2W"
+text = "Two-wire transmitter, 4 to 20 mA, terminals"
+source = "VEGA operating instructions 58350, 58351, 57820 and 66190, wiring plan: 1 plus, 2 minus; shield and housing earth are not drawn"
+part = [
+  { box = "transmitter_2w", name = "Two-wire transmitter box, 2 terminals (1 2)", title = "mA", top = "1", bottom = "2" },
+]
+
+[[type]]
+checked = true
+name = "TRANSMITTER-2W-CABLE"
+text = "Two-wire transmitter, 4 to 20 mA, cable"
+source = "VEGA operating instructions 58340, chapter 5.2: brown plus, blue minus. Wire colours, no terminal numbers"
+part = [
+  { symbol = "transmitter_2w", pins = "BN BU" },
+]
+
+[[type]]
+checked = true
+name = "TRANSMITTER-2W-SHIELD"
+text = "Two-wire transmitter, 4 to 20 mA, shielded cable"
+source = "VEGA operating instructions 58341, 58344 and 58347, chapter 5.2: brown plus, blue minus, shield. Wire colours, no terminal numbers; SH is the shield"
+part = [
+  { box = "transmitter_2w_shield", name = "Two-wire transmitter box with shield, 3 terminals (BN BU SH)", title = "mA", top = "BN SH", bottom = "BU" },
+]

@@ -1,0 +1,64 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Omron,MY2N-GS-R DC24,"Plug-in relay, 2 changeover contacts, lamp, coil 24 V DC",,RELAY-2CO-9,Relays,24 V DC,10 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY2IN-GS-R DC24,"Plug-in relay, 2 changeover contacts, lamp and latching lever, coil 24 V DC",,RELAY-2CO-9,Relays,24 V DC,10 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY4N-GS-R DC24,"Plug-in relay, 4 changeover contacts, lamp, coil 24 V DC",,RELAY-4CO-9,Relays,24 V DC,6 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY4IN-GS-R DC24,"Plug-in relay, 4 changeover contacts, lamp and latching lever, coil 24 V DC",,RELAY-4CO-9,Relays,24 V DC,6 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY2N-GS-R AC220/240,"Plug-in relay, 2 changeover contacts, lamp, coil 220/240 V AC",,RELAY-2CO-9,Relays,220/240 V AC,10 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY2IN-GS-R AC220/240,"Plug-in relay, 2 changeover contacts, lamp and latching lever, coil 220/240 V AC",,RELAY-2CO-9,Relays,220/240 V AC,10 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY4N-GS-R AC220/240,"Plug-in relay, 4 changeover contacts, lamp, coil 220/240 V AC",,RELAY-4CO-9,Relays,220/240 V AC,6 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY4IN-GS-R AC220/240,"Plug-in relay, 4 changeover contacts, lamp and latching lever, coil 220/240 V AC",,RELAY-4CO-9,Relays,220/240 V AC,6 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY2N-D2-GS-R DC24,"Plug-in relay, 2 changeover contacts, lamp and diode (14 is plus), coil 24 V DC",,RELAY-2CO-9,Relays,24 V DC,10 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,MY4N-D2-GS-R DC24,"Plug-in relay, 4 changeover contacts, lamp and diode (14 is plus), coil 24 V DC",,RELAY-4CO-9,Relays,24 V DC,6 A,21.5,28,36,,"Omron data sheet MY-GS, E 10.2"
+Omron,G2R-1-SN 24 VDC (S),"Plug-in relay, 1 changeover contact, lamp, coil 24 V DC",,RELAY-1CO-4,Relays,24 V DC,10 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-1-SN 230 VAC (S),"Plug-in relay, 1 changeover contact, lamp, coil 230 V AC",,RELAY-1CO-4,Relays,230 V AC,10 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-1-SND 24 VDC (S),"Plug-in relay, 1 changeover contact, lamp and diode, coil 24 V DC",,RELAY-1CO-4,Relays,24 V DC,10 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-1-SNI 24 VDC (S),"Plug-in relay, 1 changeover contact, lamp and test button, coil 24 V DC",,RELAY-1CO-4,Relays,24 V DC,10 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-2-SN 24 VDC (S),"Plug-in relay, 2 changeover contacts, lamp, coil 24 V DC",,RELAY-2CO-3,Relays,24 V DC,5 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-2-SN 230 VAC (S),"Plug-in relay, 2 changeover contacts, lamp, coil 230 V AC",,RELAY-2CO-3,Relays,230 V AC,5 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-2-SND 24 VDC (S),"Plug-in relay, 2 changeover contacts, lamp and diode, coil 24 V DC",,RELAY-2CO-3,Relays,24 V DC,5 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+Omron,G2R-2-SNI 24 VDC (S),"Plug-in relay, 2 changeover contacts, lamp and test button, coil 24 V DC",,RELAY-2CO-3,Relays,24 V DC,5 A,13,35.5,29,,"Omron data sheet G2R-S, E 1.7"
+ifm,DN4011,"Power supply, 1-phase, 24 V DC, 3.3 A",,PSU-24V-1PH,Power supplies,100 to 240 V AC,3.3 A,40,124,122.5,,"ifm data sheet DN4011-00, January 2014"
+ifm,DN4012,"Power supply, 1-phase, 24 V DC, 5 A",,PSU-24V-1PH,Power supplies,100 to 240 V AC,5 A,40,124,122.5,,"ifm data sheet DN4012-00, January 2014"
+ifm,DN4013,"Power supply, 1-phase, 24 V DC, 10 A",,PSU-24V-1PH-DCOK,Power supplies,100 to 240 V AC,10 A,62,124,122.5,,"ifm data sheet DN4013-00, January 2014"
+ifm,DN4014,"Power supply, 1-phase, 24 V DC, 20 A",,PSU-24V-1PH-DCOK,Power supplies,100 to 240 V AC,20 A,65,124,132.5,,"ifm data sheet DN4014-00, January 2014"
+ifm,DF1100,"Supply module for electronic fuses, signal contact",,FUSE-HEAD-1NO,Electronic fuses,24 V DC,,,,,,"ifm data sheet DF1220-00, November 2020, connection drawing; its own data sheet was not seen"
+ifm,DF2101,"Supply module for electronic fuses, IO-Link",,FUSE-HEAD-IO-LINK,Electronic fuses,24 V DC,40 A,12.5,80,98,,"ifm data sheet DF2101-00, September 2017"
+ifm,DF1220,"Electronic fuse, 2 channels, 1 to 10 A each",,FUSE-ELECTRONIC-2,Electronic fuses,24 V DC,10 A,12.5,80,98,,"ifm data sheet DF1220-00, November 2020"
+ifm,DF2210,"Electronic fuse, 1 channel, 10 A, IO-Link",,FUSE-ELECTRONIC-1,Electronic fuses,24 V DC,10 A,12.5,80,98.5,,"ifm data sheet DF2210-00, September 2016"
+ifm,DF2220,"Electronic fuse, 2 channels, 1 to 10 A each, IO-Link",,FUSE-ELECTRONIC-2,Electronic fuses,24 V DC,10 A,12.5,80,98,,"ifm data sheet DF2220-00, November 2020"
+VEGA,VEGAPULS C 11,"Radar level sensor, two-wire 4 to 20 mA, fixed cable",,TRANSMITTER-2W-CABLE,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 58340, August 2020"
+VEGA,VEGAPULS C 21,"Radar level sensor, two-wire 4 to 20 mA, HART, fixed cable",,TRANSMITTER-2W-SHIELD,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 58341, August 2025"
+VEGA,VEGAPULS C 22,"Radar level sensor, two-wire 4 to 20 mA, HART, fixed cable",,TRANSMITTER-2W-SHIELD,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 58344, November 2024"
+VEGA,VEGAPULS C 23,"Radar level sensor, two-wire 4 to 20 mA, HART, fixed cable",,TRANSMITTER-2W-SHIELD,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 58347, October 2024"
+VEGA,VEGAPULS 11,"Radar level sensor, two-wire 4 to 20 mA",,TRANSMITTER-2W,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 58350, March 2021"
+VEGA,VEGAPULS 21,"Radar level sensor, two-wire 4 to 20 mA, HART",,TRANSMITTER-2W,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 58351, May 2020"
+VEGA,VEGAPULS 31,"Radar level sensor, two-wire 4 to 20 mA, HART",,TRANSMITTER-2W,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 57820, July 2025"
+VEGA,VEGAPULS 6X,"Radar level sensor, two-wire 4 to 20 mA, HART",,TRANSMITTER-2W,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 66190, December 2025"
+VEGA,VEGAPULS 42,"Radar level sensor, IO-Link, M12 plug",,IO-LINK-DEVICE,Level sensors,12 to 35 V DC,,,,,,"VEGA operating instructions 1016153, March 2023"
+Allen-Bradley,150-C16NBR,"Soft starter, 3-phase, 16 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,16 A,,,,,Rockwell cut sheet 150-C16NBR
+Allen-Bradley,150-C19NBD,"Soft starter, 3-phase, 19 A, up to 480 V AC, control 100 to 240 V AC",,SOFTSTARTER-SMC3,Drives,480 V AC,19 A,,,,,Rockwell cut sheet 150-C19NBD
+Allen-Bradley,150-C25NBD,"Soft starter, 3-phase, 25 A, up to 480 V AC, control 100 to 240 V AC",,SOFTSTARTER-SMC3,Drives,480 V AC,25 A,,,,,Rockwell cut sheet 150-C25NBD
+Allen-Bradley,150-C25NBR,"Soft starter, 3-phase, 25 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,25 A,,,,,Rockwell cut sheet 150-C25NBR
+Allen-Bradley,150-C30NBR,"Soft starter, 3-phase, 30 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,30 A,,,,,Rockwell cut sheet 150-C30NBR
+Allen-Bradley,150-C37NBD,"Soft starter, 3-phase, 37 A, up to 480 V AC, control 100 to 240 V AC",,SOFTSTARTER-SMC3,Drives,480 V AC,37 A,,,,,Rockwell cut sheet 150-C37NBD
+Allen-Bradley,150-C37NBR,"Soft starter, 3-phase, 37 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,37 A,,,,,Rockwell cut sheet 150-C37NBR
+Allen-Bradley,150-C3NBR,"Soft starter, 3-phase, 3 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,3 A,,,,,Rockwell cut sheet 150-C3NBR
+Allen-Bradley,150-C43NBD,"Soft starter, 3-phase, 43 A, up to 480 V AC, control 100 to 240 V AC",,SOFTSTARTER-SMC3,Drives,480 V AC,43 A,,,,,Rockwell cut sheet 150-C43NBD
+Allen-Bradley,150-C43NBR,"Soft starter, 3-phase, 43 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,43 A,,,,,Rockwell cut sheet 150-C43NBR
+Allen-Bradley,150-C60NBR,"Soft starter, 3-phase, 60 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,60 A,,,,,Rockwell cut sheet 150-C60NBR
+Allen-Bradley,150-C85NBD,"Soft starter, 3-phase, 85 A, up to 480 V AC, control 100 to 240 V AC",,SOFTSTARTER-SMC3,Drives,480 V AC,85 A,,,,,Rockwell cut sheet 150-C85NBD
+Allen-Bradley,150-C85NBR,"Soft starter, 3-phase, 85 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,85 A,,,,,Rockwell cut sheet 150-C85NBR
+Allen-Bradley,25A-D010N104,"Frequency converter, 3-phase, 4 kW normal duty, frame B, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,10.5 A,,,,,Rockwell cut sheet 25A-D010N104
+Allen-Bradley,25A-D013N104,"Frequency converter, 3-phase, 5.5 kW normal duty, frame C, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,13 A,,,,,Rockwell cut sheet 25A-D013N104
+Allen-Bradley,25A-D017N104,"Frequency converter, 3-phase, 7.5 kW normal duty, frame C, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,17 A,,,,,Rockwell cut sheet 25A-D017N104
+Allen-Bradley,25A-D024N104,"Frequency converter, 3-phase, 11 kW normal duty, frame D, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,24 A,,,,,Rockwell cut sheet 25A-D024N104
+Allen-Bradley,25A-D030N104,"Frequency converter, 3-phase, 15 kW normal duty, frame D, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,30 A,,,,,Rockwell cut sheet 25A-D030N104
+Allen-Bradley,25A-D1P4N104,"Frequency converter, 3-phase, 0.4 kW normal duty, frame A, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,1.4 A,,,,,Rockwell cut sheet 25A-D1P4N104
+Allen-Bradley,25B-D010N114,"Frequency converter, 3-phase, 4 kW normal duty, frame B, IP20, filter",,VFD-PF525,Drives,380 to 480 V AC,10.5 A,,,,,Rockwell cut sheet 25B-D010N114
+Allen-Bradley,25B-D017N104,"Frequency converter, 3-phase, 7.5 kW normal duty, frame C, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,17 A,,,,,Rockwell cut sheet 25B-D017N104
+Allen-Bradley,25B-D024N104,"Frequency converter, 3-phase, 11 kW normal duty, frame D, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,24 A,,,,,Rockwell cut sheet 25B-D024N104
+Allen-Bradley,25B-D030N104,"Frequency converter, 3-phase, 15 kW normal duty, frame D, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,30 A,,,,,Rockwell cut sheet 25B-D030N104
+Allen-Bradley,25B-D037N114,"Frequency converter, 3-phase, 18.5 kW normal duty, frame E, IP20, filter",,VFD-PF525,Drives,380 to 480 V AC,37 A,,,,,Rockwell cut sheet 25B-D037N114
+Allen-Bradley,25B-D043N114,"Frequency converter, 3-phase, 22 kW normal duty, frame E, IP20, filter",,VFD-PF525,Drives,380 to 480 V AC,43 A,,,,,Rockwell cut sheet 25B-D043N114
+Allen-Bradley,25B-D1P4N104,"Frequency converter, 3-phase, 0.4 kW normal duty, frame A, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,1.4 A,,,,,Rockwell cut sheet 25B-D1P4N104
+Allen-Bradley,25B-D4P0N114,"Frequency converter, 3-phase, 1.5 kW normal duty, frame A, IP20, filter",,VFD-PF525,Drives,380 to 480 V AC,4 A,,,,,Rockwell cut sheet 25B-D4P0N114
