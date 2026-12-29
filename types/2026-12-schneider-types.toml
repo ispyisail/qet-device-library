@@ -1,0 +1,72 @@
+[[type]]
+checked = true
+name = "VFD-ATV320"
+text = "Frequency converter, Altivar 320"
+source = "Schneider NVE41289.09, pages 117, 118, 174 to 177: power, control, relay R1 changeover, R2 normally open. COM is on the drive twice and drawn once. Brake and DC terminals differ by size: the compact size 1C has PO and no PBe"
+part = [
+  { box = "drive_power_3ph_br", name = "Frequency converter box, power side, 11 terminals (R/L1 to W/T3, PE, brake and DC)", title = "DRIVE", kind = "coil", top = "R/L1 S/L2 T/L3 PE", bottom = "U/T1 V/T2 W/T3 PBe PB PA/+ PC/-" },
+  { box = "drive_control_17", name = "Frequency converter box, control side, 17 terminals (DI1 to DI6, STO, P24, analog, DQ)", title = "DRIVE I/O", top = "P24 STO +24 DI1 DI2 DI3 DI4 DI5 DI6", bottom = "10V AI1 AI2 AI3 COM AQ1 DQ+ DQ-" },
+  { ways = [ { symbol = "contact_co", pins = "R1C R1B R1A" }, { symbol = "contact_no", pins = "R1C R1A" }, { symbol = "contact_nc", pins = "R1C R1B" } ] },
+  { symbol = "contact_no", pins = "R2C R2A" },
+]
+
+[[type]]
+checked = true
+name = "VFD-ATV630"
+text = "Frequency converter, Altivar 630"
+source = "Schneider EAV64301.11, pages 143, 152, 176, 198, 200 and 201: power, control, relay R1 changeover, R2 and R3 normally open. COM and 24V are on the drive twice and drawn once. PA/+ and PC/- are for measuring only and not drawn, network sockets are not drawn"
+part = [
+  { box = "drive_power_3ph_basic", name = "Frequency converter box, power side, 7 terminals (R/L1 to W/T3, PE)", title = "DRIVE", kind = "coil", top = "R/L1 S/L2 T/L3 PE", bottom = "U/T1 V/T2 W/T3" },
+  { box = "drive_control_18", name = "Frequency converter box, control side, 18 terminals (STOA STOB, DI1 to DI6, analog)", title = "DRIVE I/O", top = "STOA STOB 24V P24 0V DI1 DI2 DI3 DI4 DI5 DI6", bottom = "10V AI1 AI2 AI3 COM AQ1 AQ2" },
+  { ways = [ { symbol = "contact_co", pins = "R1C R1B R1A" }, { symbol = "contact_no", pins = "R1C R1A" }, { symbol = "contact_nc", pins = "R1C R1B" } ] },
+  { symbol = "contact_no", pins = "R2C R2A" },
+  { symbol = "contact_no", pins = "R3C R3A" },
+]
+
+[[type]]
+checked = true
+name = "SOFTSTARTER-ATS22"
+text = "Soft starter, Altistart 22"
+source = "Schneider BBV51330 09/2015, pages 29, 33 and 35: main 1/L1 to 6/T3, control supply CL1 CL2, inputs LI1 to LI3, PTC, relays R1 and R2 changeover. +24 stands for the terminal listed as +24 Vdc. Built-in bypass"
+part = [
+  { box = "soft_starter_power", name = "Soft starter box, power side, 9 terminals (1/L1 to 6/T3, PE, CL1 CL2)", title = "SOFT START", kind = "coil", top = "1/L1 3/L2 5/L3 PE CL1 CL2", bottom = "2/T1 4/T2 6/T3" },
+  { box = "soft_starter_control_7", name = "Soft starter box, control side, 7 terminals (LI1 to LI3, +24 COM, PTC1 PTC2)", title = "START I/O", top = "LI1 LI2 LI3 +24 COM", bottom = "PTC1 PTC2" },
+  { ways = [ { symbol = "contact_co", pins = "R1C R1B R1A" }, { symbol = "contact_no", pins = "R1C R1A" }, { symbol = "contact_nc", pins = "R1C R1B" } ] },
+  { ways = [ { symbol = "contact_co", pins = "R2C R2B R2A" }, { symbol = "contact_no", pins = "R2C R2A" }, { symbol = "contact_nc", pins = "R2C R2B" } ] },
+]
+
+[[type]]
+checked = true
+name = "SOFTSTARTER-ATS480"
+text = "Soft starter, Altistart 480"
+source = "Schneider NNZ85515.07, pages 47, 56 to 59 and 66: main 1/L1 to 6/T3, bypass contactor on A2 B2 C2, control supply CL1 CL2, inputs STOP RUN DI3 DI4, relays R1 to R3 normally open. PTC1 is also AI1"
+part = [
+  { box = "soft_starter_power_bypass", name = "Soft starter box, power side with bypass, 12 terminals (1/L1 to 6/T3, A2 B2 C2, PE, CL1 CL2)", title = "SOFT START", kind = "coil", top = "1/L1 3/L2 5/L3 PE CL1 CL2", bottom = "2/T1 4/T2 6/T3 A2 B2 C2" },
+  { box = "soft_starter_control_14", name = "Soft starter box, control side, 14 terminals (STOP RUN DI3 DI4, DQ, AQ1, PTC)", title = "START I/O", top = "STOP RUN DI3 DI4 +24 0V DQ+ DQ1 DQ2", bottom = "AQ1 COM PTC1 PTC2 PTC3" },
+  { symbol = "contact_no", pins = "R1C R1A" },
+  { symbol = "contact_no", pins = "R2C R2A" },
+  { symbol = "contact_no", pins = "R3C R3A" },
+]
+
+[[type]]
+checked = true
+name = "CB-3P-OF-SD"
+text = "Circuit breaker, 3 poles, on/off contact and trip contact"
+source = "Schneider wiring diagrams Compact NSX100 to 630, page D-3, indication contacts: OF 11-12-14, SD 91-92-94. The contacts are ordered separately from the breaker. Main circuit 1-6: usual marking"
+part = [
+  { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+  { ways = [ { symbol = "contact_co", pins = "91 92 94" }, { symbol = "contact_no", pins = "91 94" }, { symbol = "contact_nc", pins = "91 92" } ] },
+]
+
+[[type]]
+checked = true
+name = "CB-3P-OF-SD-SDE"
+text = "Circuit breaker, 3 poles, on/off, trip and fault contacts"
+source = "Schneider wiring diagrams Compact NSX100 to 630, page D-3, indication contacts: OF 11-12-14, SD 91-92-94, SDE 81-82-84. The contacts are ordered separately from the breaker. Main circuit 1-6: usual marking"
+part = [
+  { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+  { ways = [ { symbol = "contact_co", pins = "91 92 94" }, { symbol = "contact_no", pins = "91 94" }, { symbol = "contact_nc", pins = "91 92" } ] },
+  { ways = [ { symbol = "contact_co", pins = "81 82 84" }, { symbol = "contact_no", pins = "81 84" }, { symbol = "contact_nc", pins = "81 82" } ] },
+]
