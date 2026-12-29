@@ -11,17 +11,23 @@ symbols a device has and what its pins are called. A new device normally needs n
 - `test/`: QElectroTech places every part of every type, then draws a pump station from them.
 
 ## Install
-You need Python 3.11 or later, and a QElectroTech with device types and the fixes below. Close QElectroTech, then:
+You need Python 3.11 or later, and a QElectroTech with device types and the fixes below. Close QElectroTech, then, in
+this folder on Linux:
 
     python3 tools/qetlib.py build
+    mkdir -p ~/.local/share/QElectroTech/QElectroTech/elements-company ~/.config/QElectroTech/QElectroTech/devicetypes
+    cp -r build/elements/. ~/.local/share/QElectroTech/QElectroTech/elements-company/
+    cp build/devicetypes/*.qetdt ~/.config/QElectroTech/QElectroTech/devicetypes/
 
-On Linux, copy what is in `build/elements/` to `~/.local/share/QElectroTech/QElectroTech/elements-company/`
-and what is in `build/devicetypes/` to `~/.config/QElectroTech/QElectroTech/devicetypes/`. The symbols are then in
-QElectroTech under Company collection > QET device library.
+The symbols are then in QElectroTech under Company collection > QET device library.
 
-To use a device: place its first symbol, type its label and its device type (Parts tab) in its properties, and
-press "Set this symbol from the device type...". The Device Navigator then lists its other parts as free;
-double-click one to place it.
+To use a device:
+1. Place its first symbol and open its properties. Type its label (Information tab) and its device type (Parts tab).
+2. Press "Set this symbol from the device type...", choose the first line, and press Apply if the window stays open.
+3. Show the Device Navigator (Settings > Display > Device Navigator). It lists the other parts of the device as free;
+   double-click one, then click on the sheet to place it.
+
+The names of the device types are in `types/`, for example `SAFETY-PNOZ-X3P`.
 
 These fixes are waiting to be merged into QElectroTech:
 - [#2341](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2341): needed. Some symbols get another
