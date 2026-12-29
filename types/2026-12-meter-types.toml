@@ -1,0 +1,53 @@
+[[type]]
+checked = true
+name = "AMMETER"
+text = "Ammeter"
+source = "Rishabh EQ data sheet, page 4: terminals 17 and 18; on a current transformer 17 goes to k (s1), 18 to l (s2)"
+part = [
+  { symbol = "ammeter", pins = "17 18" },
+]
+
+[[type]]
+checked = true
+name = "VOLTMETER"
+text = "Voltmeter"
+source = "Rishabh EQ data sheet, page 4: terminals 17 and 18"
+part = [
+  { symbol = "voltmeter", pins = "17 18" },
+]
+
+[[type]]
+checked = true
+name = "CURRENT-TRANSFORMER"
+text = "Current transformer, one secondary winding"
+source = "MBS AG catalogue, page 24: secondary s1 (also k) and s2 (also l), dot = primary side P1 (also K); the conductor passes through, so it has no primary terminals"
+part = [
+  { symbol = "current_transformer", pins = "S1 S2" },
+]
+
+[[type]]
+checked = true
+name = "ENERGY-METER-1PH-PULSE"
+text = "Energy meter, 1-phase, direct, pulse output"
+source = "Carrel Electrade DDS-1Y-18L-40A data sheet: 1 L in, 3 L out, 4 and 6 N, pulse 20 (+) 21 (-)"
+part = [
+  { box = "energy_meter_1ph_6", name = "Energy meter box, 1-phase, 6 terminals (1 3 4 6 20 21)", title = "kWh", top = "1 4 20 21", bottom = "3 6" },
+]
+
+[[type]]
+checked = true
+name = "ENERGY-METER-1PH-MODBUS"
+text = "Energy meter, 1-phase, direct, RS-485 and pulse output"
+source = "Carrel Electrade DDS-1Y-36L-80A-M instructions: 1 L in, 2 L out, 3 and 4 N, pulse 20 (+) 21 (-), RS-485 23 A and 24 B"
+part = [
+  { box = "energy_meter_1ph_8", name = "Energy meter box, 1-phase, 8 terminals (1 to 4, 20 21, 23 24)", title = "kWh", top = "1 4 20 21 23 24", bottom = "2 3" },
+]
+
+[[type]]
+checked = true
+name = "ENERGY-METER-3PH-MODBUS"
+text = "Energy meter, 3-phase, direct, RS-485 and pulse output"
+source = "Carrel Electrade DTS-353-100A-M data sheet: L1 1 in 2 out, L2 3 in 4 out, L3 5 in 6 out, N 7, pulse 9 (+) 8 (-), RS-485 11 A and 10 B; 12 SET is not drawn, some meters do not have it"
+part = [
+  { box = "energy_meter_3ph_11", name = "Energy meter box, 3-phase, 11 terminals (1 to 11)", title = "kWh", top = "1 3 5 7 8 9 10 11", bottom = "2 4 6" },
+]

@@ -1,0 +1,32 @@
+[ammeter]
+en = "Ammeter"
+de = "Amperemeter"
+fr = "Ampèremètre"
+folder = "power"
+link = "simple"
+pole = ["circle 0 0 15", "text -4.5 5 12 A", "line 0 -30 0 -15", "line 0 15 0 30"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-22, -19]
+function = [-22, -4]
+
+[voltmeter]
+en = "Voltmeter"
+de = "Voltmeter"
+fr = "Voltmètre"
+folder = "power"
+link = "simple"
+pole = ["circle 0 0 15", "text -4.5 5 12 V", "line 0 -30 0 -15", "line 0 15 0 30"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-22, -19]
+function = [-22, -4]
+
+[current_transformer]
+en = "Current transformer, placed over the conductor"
+de = "Stromwandler, auf den Leiter gesetzt"
+fr = "Transformateur de courant, posé sur le conducteur"
+folder = "power"
+link = "simple"
+pole = ["circle 0 0 15", "line 0 -20 0 20", "circle 5 -18 1.5 filled", "line 11.18 -10 30 -10", "line 11.18 10 30 10"]
+pins = ["30 -10 e", "30 10 e"]
+label = [-22, -19]
+function = [-22, -4]
