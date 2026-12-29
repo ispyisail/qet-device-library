@@ -1,0 +1,7 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Allen-Bradley,813S-V3-230V,"Three-phase voltage monitoring relay, 2 changeover contacts, self-powered",,PHASE-MONITOR-2CO,Monitoring relays,208 to 240 V AC,,45,80,99.5,,"Rockwell cut sheet 813S-V3-230V; terminals and size: publication 809S-TD001A, page 9 and 10"
+Allen-Bradley,813S-V3-400V,"Three-phase voltage monitoring relay, 2 changeover contacts, self-powered",,PHASE-MONITOR-2CO,Monitoring relays,380 to 415 V AC,,45,80,99.5,,"Rockwell cut sheet 813S-V3-400V; terminals and size: publication 809S-TD001A, page 9 and 10"
+Allen-Bradley,817S-PTC-48,"Thermistor motor protection relay, 1 changeover contact",,THERMISTOR-RELAY-1CO,Monitoring relays,24 to 48 V AC/DC,,22.5,80,99.5,,"Rockwell cut sheet 817S-PTC-48; terminals and size: publication 809S-TD001A, page 7 and 14"
+Allen-Bradley,817S-PTC-230,"Thermistor motor protection relay, 1 changeover contact",,THERMISTOR-RELAY-1CO,Monitoring relays,230 V AC,,22.5,80,99.5,,"Rockwell cut sheet 817S-PTC-230; terminals and size: publication 809S-TD001A, page 7 and 14"
+Allen-Bradley,440K-T11174,"Safety door switch, tongue, 2 NC + 2 NO, M20",,DOOR-SWITCH-2NC2NO,Safety switches,,,,,,,"Rockwell cut sheet 440K-T11174; terminals: Safety Products Catalog S116, page 3-27"
+Allen-Bradley,440K-T11171,"Safety door switch, tongue, 3 NC + 1 NO, M20",,DOOR-SWITCH-3NC1NO,Safety switches,,,,,,,"Rockwell cut sheet 440K-T11171; terminals: Safety Products Catalog S116, page 3-27"

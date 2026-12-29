@@ -1,0 +1,44 @@
+[[type]]
+checked = true
+name = "PHASE-MONITOR-2CO"
+text = "Phase monitoring relay with neutral, 2 changeover contacts"
+source = "Rockwell publication 809S-TD001A, page 10, wiring diagram of the three-phase 813S: L1 L2 L3 N, contacts 15-16-18 and 25-26-28"
+part = [
+  { box = "phase_monitor_n", name = "Phase monitoring relay box, 4 terminals (L1 L2 L3 N)", title = "3~ U", kind = "coil", top = "L1 L2 L3", bottom = "N" },
+  { symbol = "contact_co", pins = "15 16 18" },
+  { symbol = "contact_co", pins = "25 26 28" },
+]
+
+[[type]]
+checked = true
+name = "THERMISTOR-RELAY-1CO"
+text = "Thermistor motor protection relay, reset input, 1 changeover contact"
+source = "Rockwell publication 809S-TD001A, page 14, wiring diagram of the 817S: supply A1-A2, thermistor T1-T2, reset Z1-Z2, contact 11-12-14"
+part = [
+  { box = "thermistor_relay", name = "Thermistor relay box, 6 terminals (A1 A2, T1 T2, Z1 Z2)", title = "PTC", kind = "coil", top = "A1 Z1 Z2", bottom = "A2 T1 T2" },
+  { symbol = "contact_co", pins = "11 12 14" },
+]
+
+[[type]]
+checked = true
+name = "DOOR-SWITCH-2NC2NO"
+text = "Safety door switch, 2 NC + 2 NO"
+source = "Rockwell Safety Products Catalog S116, page 3-27, Trojan 6: 11-12, 21-22, 33-34 and 43-44"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+checked = true
+name = "DOOR-SWITCH-3NC1NO"
+text = "Safety door switch, 3 NC + 1 NO"
+source = "Rockwell Safety Products Catalog S116, page 3-27, Trojan 6: 11-12, 21-22, 31-32 and 43-44"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_nc", pins = "31 32" },
+  { symbol = "contact_no", pins = "43 44" },
+]
