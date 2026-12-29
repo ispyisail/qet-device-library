@@ -1,0 +1,26 @@
+[[type]]
+checked = true
+name = "CABINET-NET-GATEWAY"
+text = "Gateway from Ethernet to the in-cabinet flat cable"
+source = "Rockwell 1834-UM001A, pages 27 and 28: 24 V DC input plug + - and functional earth, two RJ45 sockets, one flat cable. Terminal names: + and - as printed; FE, ETH-1, ETH-2 and FLAT are names by function"
+part = [
+  { box = "cabinet_net_gateway", name = "In-cabinet network gateway box, 6 terminals (+ - FE, ETH-1 ETH-2 FLAT)", title = "GATEWAY", top = "+ - FE", bottom = "ETH-1 ETH-2 FLAT" },
+]
+
+[[type]]
+checked = true
+name = "CABINET-NET-NODE"
+text = "Module on the in-cabinet flat cable"
+source = "Rockwell 1834-UM001A, page 16, and 1834-TD001A, pages 9 to 11: the flat cable carries network, module supply and coil supply, drawn as one connection. FLAT is a name by function"
+part = [
+  { box = "cabinet_net_node", name = "In-cabinet network module box, one terminal (FLAT)", title = "NODE", top = "FLAT", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "CABINET-NET-NODE-1IN"
+text = "Module on the in-cabinet flat cable, 1 input for a dry contact"
+source = "Rockwell 1834-UM001A, pages 31, 32, 37 and 38, and 1834-TD001A, page 4: flat cable drawn as one connection, two push-in terminals for a dry contact. The manual does not show how the terminals are marked: FLAT, IN-a and IN-b are names by function. The data port for the overload relay is not drawn"
+part = [
+  { box = "cabinet_net_node_in", name = "In-cabinet network module box with input, 3 terminals (FLAT, IN-a IN-b)", title = "NODE", top = "FLAT", bottom = "IN-a IN-b" },
+]
