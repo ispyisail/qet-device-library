@@ -1,0 +1,17 @@
+[[type]]
+checked = true
+name = "CONNECTOR-PLUG-5"
+text = "Data connector, plug, 5 contacts"
+source = "Contacts by number, as on the M12 A-coded 5-pole plug (ifm data sheet EVF571). In the maker's cables 1 is brown, 2 white, 3 blue, 4 black and 5 grey"
+part = [
+  { symbol = "plug_5p", pins = "1 2 3 4 5" },
+]
+
+[[type]]
+checked = true
+name = "CONNECTOR-SOCKET-5"
+text = "Data connector, socket, 5 contacts"
+source = "Contacts by number, as on the M12 A-coded 5-pole socket (ifm data sheet EVF569). In the maker's cables 1 is brown, 2 white, 3 blue, 4 black and 5 grey"
+part = [
+  { symbol = "socket_5p", pins = "1 2 3 4 5" },
+]
