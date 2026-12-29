@@ -1,0 +1,136 @@
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-4A"
+text = "IO-Link master, 4 ports class A, 2 network sockets"
+source = "ifm data sheet AL1120-00: supply X31: 1 +24 V, 3 GND; port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { box = "io_link_master_2eth", name = "IO-Link master box, 2 network sockets, 4 terminals", title = "IO-LINK", kind = "coil", top = "X31:1 X31:3", bottom = "X21 X22" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-8A"
+text = "IO-Link master, 8 ports class A, 2 network sockets"
+source = "ifm data sheet AL1122-00: supply X31: 1 +24 V, 3 GND; port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { symbol = "io_link_master_2eth", pins = "X31:1 X31:3 X21 X22" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+  { symbol = "io_link_port_a", pins = "X05:1 X05:2 X05:3 X05:4" },
+  { symbol = "io_link_port_a", pins = "X06:1 X06:2 X06:3 X06:4" },
+  { symbol = "io_link_port_a", pins = "X07:1 X07:2 X07:3 X07:4" },
+  { symbol = "io_link_port_a", pins = "X08:1 X08:2 X08:3 X08:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-4A-IOT"
+text = "IO-Link master, 4 ports class A, 2 network sockets and IoT socket"
+source = "ifm data sheets AL1324-00 and AL1325-00: supply X31: 1 +24 V, 3 GND; IoT socket X23; port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { box = "io_link_master_3eth", name = "IO-Link master box, 3 network sockets, 5 terminals", title = "IO-LINK", kind = "coil", top = "X31:1 X31:3", bottom = "X21 X22 X23" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-8A-IOT"
+text = "IO-Link master, 8 ports class A, 2 network sockets and IoT socket"
+source = "ifm data sheets AL1326-00 and AL1327-01: supply X31: 1 +24 V, 3 GND; IoT socket X23; port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { symbol = "io_link_master_3eth", pins = "X31:1 X31:3 X21 X22 X23" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+  { symbol = "io_link_port_a", pins = "X05:1 X05:2 X05:3 X05:4" },
+  { symbol = "io_link_port_a", pins = "X06:1 X06:2 X06:3 X06:4" },
+  { symbol = "io_link_port_a", pins = "X07:1 X07:2 X07:3 X07:4" },
+  { symbol = "io_link_port_a", pins = "X08:1 X08:2 X08:3 X08:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-4A-LOOP"
+text = "IO-Link master, 4 ports class A, supply looped through"
+source = "ifm data sheet AL1220-00: supply in X31 and out X32: 1 +24 V US, 2 GND UA, 3 GND US, 4 +24 V UA; port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { box = "io_link_master_4wire", name = "IO-Link master box, supply in and out, 4 wires, 10 terminals", title = "IO-LINK", kind = "coil", top = "X31:1 X31:2 X31:3 X31:4 X21", bottom = "X32:1 X32:2 X32:3 X32:4 X22" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-4A4B-LOOP"
+text = "IO-Link master, 4 ports class A and 4 class B, supply looped through"
+source = "ifm data sheet AL1222-01: supply in X31 and out X32: 1 +24 V US, 2 GND UA, 3 GND US, 4 +24 V UA; X01 to X04 port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q; X05 to X08 port class B: 1 L+, 2 actuator supply UA L+, 3 L-, 4 C/Q, 5 actuator supply UA L-"
+part = [
+  { symbol = "io_link_master_4wire", pins = "X31:1 X31:2 X31:3 X31:4 X21 X32:1 X32:2 X32:3 X32:4 X22" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+  { symbol = "io_link_port_b", pins = "X05:1 X05:2 X05:3 X05:4 X05:5" },
+  { symbol = "io_link_port_b", pins = "X06:1 X06:2 X06:3 X06:4 X06:5" },
+  { symbol = "io_link_port_b", pins = "X07:1 X07:2 X07:3 X07:4 X07:5" },
+  { symbol = "io_link_port_b", pins = "X08:1 X08:2 X08:3 X08:4 X08:5" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-4B-LOOP"
+text = "IO-Link master, 4 ports class B, supply looped through, earth"
+source = "ifm data sheets AL1420-01 and AL1421-00: supply in XD1 and out XD2: 1 +24 V US, 2 GND UA, 3 GND US, 4 +24 V UA, 5 functional earth; port class B: 1 L+, 2 actuator supply UA L+, 3 L-, 4 C/Q, 5 actuator supply UA L-"
+part = [
+  { box = "io_link_master_5wire", name = "IO-Link master box, supply in and out, 5 wires, 12 terminals", title = "IO-LINK", kind = "coil", top = "XD1:1 XD1:2 XD1:3 XD1:4 XD1:5 XF1", bottom = "XD2:1 XD2:2 XD2:3 XD2:4 XD2:5 XF2" },
+  { symbol = "io_link_port_b", pins = "X1:1 X1:2 X1:3 X1:4 X1:5" },
+  { symbol = "io_link_port_b", pins = "X2:1 X2:2 X2:3 X2:4 X2:5" },
+  { symbol = "io_link_port_b", pins = "X3:1 X3:2 X3:3 X3:4 X3:5" },
+  { symbol = "io_link_port_b", pins = "X4:1 X4:2 X4:3 X4:4 X4:5" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-4B4A-LOOP"
+text = "IO-Link master, 4 ports class B and 4 class A, supply looped through, earth"
+source = "ifm data sheets AL1422-01 and AL1423-00: supply in XD1 and out XD2: 1 +24 V US, 2 GND UA, 3 GND US, 4 +24 V UA, 5 functional earth; X1 to X4 port class B: 1 L+, 2 actuator supply UA L+, 3 L-, 4 C/Q, 5 actuator supply UA L-; X5 to X8 port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { symbol = "io_link_master_5wire", pins = "XD1:1 XD1:2 XD1:3 XD1:4 XD1:5 XF1 XD2:1 XD2:2 XD2:3 XD2:4 XD2:5 XF2" },
+  { symbol = "io_link_port_b", pins = "X1:1 X1:2 X1:3 X1:4 X1:5" },
+  { symbol = "io_link_port_b", pins = "X2:1 X2:2 X2:3 X2:4 X2:5" },
+  { symbol = "io_link_port_b", pins = "X3:1 X3:2 X3:3 X3:4 X3:5" },
+  { symbol = "io_link_port_b", pins = "X4:1 X4:2 X4:3 X4:4 X4:5" },
+  { symbol = "io_link_port_a", pins = "X5:1 X5:2 X5:3 X5:4" },
+  { symbol = "io_link_port_a", pins = "X6:1 X6:2 X6:3 X6:4" },
+  { symbol = "io_link_port_a", pins = "X7:1 X7:2 X7:3 X7:4" },
+  { symbol = "io_link_port_a", pins = "X8:1 X8:2 X8:3 X8:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MASTER-8A-CABINET"
+text = "IO-Link master for the cabinet, 8 ports class A, 2 network sockets and IoT socket"
+source = "ifm data sheet AL1920-00: supply X31: 1 and 2 GND, 3 and 4 +24 V; IoT socket X23; port class A: 1 L+, 2 digital input, 3 L-, 4 C/Q"
+part = [
+  { box = "io_link_master_cabinet", name = "IO-Link master box, cabinet, 3 network sockets, 7 terminals", title = "IO-LINK", kind = "coil", top = "X31:1 X31:2 X31:3 X31:4", bottom = "X21 X22 X23" },
+  { symbol = "io_link_port_a", pins = "X01:1 X01:2 X01:3 X01:4" },
+  { symbol = "io_link_port_a", pins = "X02:1 X02:2 X02:3 X02:4" },
+  { symbol = "io_link_port_a", pins = "X03:1 X03:2 X03:3 X03:4" },
+  { symbol = "io_link_port_a", pins = "X04:1 X04:2 X04:3 X04:4" },
+  { symbol = "io_link_port_a", pins = "X05:1 X05:2 X05:3 X05:4" },
+  { symbol = "io_link_port_a", pins = "X06:1 X06:2 X06:3 X06:4" },
+  { symbol = "io_link_port_a", pins = "X07:1 X07:2 X07:3 X07:4" },
+  { symbol = "io_link_port_a", pins = "X08:1 X08:2 X08:3 X08:4" },
+]
