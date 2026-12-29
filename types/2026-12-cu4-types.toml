@@ -1,0 +1,11 @@
+[[type]]
+checked = true
+name = "SAFETY-DELAY-CU4"
+text = "Safety timing relay, off-delay, 2 NO + 1 NC, CU4"
+source = "Rockwell publication 440R-TD001A, page 23, block diagram: A1 A2, inputs B11 B12 and B21 B22, delayed contacts 17-18, 27-28 and 35-36"
+part = [
+  { box = "safety_delay", name = "Safety timing relay box, 6 terminals (A1 A2, B11 B12, B21 B22)", title = "DELAY", kind = "coil", top = "A1 B11 B12", bottom = "A2 B21 B22" },
+  { symbol = "contact_no_off_delay", pins = "17 18" },
+  { symbol = "contact_no_off_delay", pins = "27 28" },
+  { symbol = "contact_nc_off_delay", pins = "35 36" },
+]

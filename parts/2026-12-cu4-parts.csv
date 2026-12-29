@@ -1,0 +1,4 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Allen-Bradley,440R-S23173,"Safety timing relay, off-delay 0.15 to 3 s, automatic reset, 2 NO + 1 NC",,SAFETY-DELAY-CU4,Safety relays,24 V AC/DC,,22.5,110,75,,"Rockwell cut sheet 440R-S23173; terminals and size: publication 440R-TD001A, page 23"
+Allen-Bradley,440R-S23174,"Safety timing relay, off-delay 0.5 to 10 s, automatic reset, 2 NO + 1 NC",,SAFETY-DELAY-CU4,Safety relays,24 V AC/DC,,22.5,110,75,,"Rockwell cut sheet 440R-S23174; terminals and size: publication 440R-TD001A, page 23"
+Allen-Bradley,440R-S23175,"Safety timing relay, off-delay 1.5 to 30 s, automatic reset, 2 NO + 1 NC",,SAFETY-DELAY-CU4,Safety relays,24 V AC/DC,,22.5,110,75,,"Rockwell cut sheet 440R-S23175; terminals and size: publication 440R-TD001A, page 23"
