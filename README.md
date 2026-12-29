@@ -40,6 +40,10 @@ To use a part, open the properties of the device's first symbol, Parts tab, "Cho
 the order number, choose the part and press Apply. It fills in the order number, the ratings and the device type; then
 go on with step 2 above. Do not add your own parts to that file: the next build overwrites it. See "Add a batch".
 
+Cables are in the same list, with the number of cores, the core colours (IEC 60757 codes, such as `BN|BU|GNYE`) and the
+section. They have no device type and no symbol: QElectroTech draws a cable across the wires. For it to offer them, also
+tick "Use the materials list file for cable types" on the same Collections page.
+
 ## Rules
 1. No symbol carries a maker's name.
 2. An odd device gets a box made from its table, not a drawing.
@@ -53,8 +57,8 @@ Put parts (`.csv`) or device types (`.toml`, written as in `types/`) in `inbox/`
     python3 tools/batch.py list
     python3 tools/batch.py accept <batch>   # only after a person has compared it with the source
 
-A part needs a manufacturer, an order number, a description and a source; device type, ratings, size and EAN are
-optional. Column names may be those QElectroTech shows. Prices, suppliers and stock numbers are left out. What passes
+A part needs a manufacturer, an order number, a description and a source; device type, ratings, size, EAN and, for a
+cable, cores, core colours and section are optional. Column names may be those QElectroTech shows. Prices, suppliers and stock numbers are left out. What passes
 waits in `review/<batch>/` with a page to look at; what does not is held there with the reason. `inbox/` and `review/`
 stay on your computer.
 

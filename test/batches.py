@@ -58,6 +58,13 @@ with tempfile.TemporaryDirectory() as tmp:
     ok("two good parts wait", "2 part(s) to check, 6 held" in said and good.count("Testmaker") == 2, said)
     for reason in ("already there with another", "no device type NO-SUCH-TYPE", "EAN is not valid", "width is not a number", "no source", "no order number"):
         ok(f"held: {reason}", reason in held, held)
+    (inbox / "cables.csv").write_text("\n".join(["manufacturer,order number,description,number of cores,core colors,section,source",
+        "Testmaker,C-1,Good cable,3,BN|BU|GNYE,1.5 mm²,made up", "Testmaker,C-2,Wrong colour,2,BN|MAUVE,1.5 mm²,made up",
+        "Testmaker,C-3,Wrong count,3,BN|BU,1.5 mm²,made up", "Testmaker,C-4,Wrong cores,three,,1.5 mm²,made up"]), encoding="utf-8")
+    said_cables = tool("run")[1]; held_cables = (review / "cables/held.csv").read_text(encoding="utf-8")
+    ok("a good cable waits", "1 part(s) to check, 3 held" in said_cables, said_cables)
+    for reason in ("not a colour code QElectroTech knows: MAUVE", "2 core colours for 3 cores", "cores is not a whole number"):
+        ok(f"held: {reason}", reason in held_cables, held_cables)
     ok("the price is left out, and said so", "12.50" not in good + held and "columns not taken: unit_price" in said, said)
     types = (review / "made-up-types/types.toml").read_text(encoding="utf-8")
     held = (review / "made-up-types/held.toml").read_text(encoding="utf-8")

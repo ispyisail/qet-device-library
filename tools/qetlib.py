@@ -17,7 +17,9 @@ OUT = ROOT / "build"
 PARTS = ROOT / "parts"
 # QElectroTech's names for the columns, and the source. No prices, suppliers or stock numbers: those are one company's own
 PART_COLUMNS = ["manufacturer", "manufacturer_reference", "description", "designation", "device_type", "category", "voltage_rating",
-                "current_rating", "width", "height", "depth", "ean", "source"]
+                "current_rating", "width", "height", "depth", "cores", "core_colors", "section", "ean", "source"]
+# The colour codes QElectroTech knows (IEC 60757), for the cores of a cable
+CORE_COLORS = {"BK", "BN", "GY", "BU", "GNYE", "GN", "RD", "OG", "YE", "VT", "WH", "PK", "TQ", "GD", "SR"}
 COLLECTION = "qet_device_library"                     # the folder in QElectroTech's company collection
 LOCATION = f"company://{COLLECTION}/"
 NAMESPACE = uuid.UUID("7c1f0a4e-3c1b-5d0e-9a55-0d9a3f6f2b10")
@@ -183,6 +185,11 @@ def part_problems(p, types):
     if p["device_type"] and p["device_type"] not in types: bad.append(f"there is no device type {p['device_type']}")
     for c in ("width", "height", "depth"):
         if p[c] and not re.fullmatch(r"\d+(\.\d+)?", p[c]): bad.append(f"{c} is not a number in mm: {p[c]}")
+    if p["cores"] and not re.fullmatch(r"[1-9]\d*", p["cores"]): bad.append(f"cores is not a whole number: {p['cores']}")
+    if p["core_colors"]:
+        colors = p["core_colors"].split("|")
+        if unknown := [c for c in colors if c not in CORE_COLORS]: bad.append(f"not a colour code QElectroTech knows: {', '.join(unknown)}")
+        if p["cores"] != str(len(colors)): bad.append(f"{len(colors)} core colours for {p['cores'] or 'an unknown number of'} cores")
     if p["ean"]:
         d = [int(c) for c in p["ean"]] if re.fullmatch(r"[0-9]{8}|[0-9]{12,14}", p["ean"]) else []
         if not d or sum(v * (3 if i % 2 else 1) for i, v in enumerate(reversed(d))) % 10: bad.append(f"the EAN is not valid: {p['ean']}")
@@ -194,7 +201,9 @@ def material_list(rows):
     columns = [c for c in PART_COLUMNS if c != "source"]
     shown = {"manufacturer_reference": "Order number", "description": "Textual description", "designation": "Article number",
              "device_type": "Device type", "voltage_rating": "Rated voltage", "current_rating": "Rated current",
-             "width": "Width [mm]", "height": "Height [mm]", "depth": "Depth [mm]", "ean": "EAN"}
+             "width": "Width [mm]", "height": "Height [mm]", "depth": "Depth [mm]", "ean": "EAN",
+             # "section" has no name of its own in QElectroTech's list: both header lines must then say the same
+             "cores": "Number of cores", "core_colors": "Core colors", "section": "section"}
     out = io.StringIO()
     w = csv.writer(out, delimiter=";", quoting=csv.QUOTE_ALL, lineterminator="\n")
     w.writerows([[shown.get(c, c.capitalize()) for c in columns], columns, *([p[c] for c in columns] for p in rows)])

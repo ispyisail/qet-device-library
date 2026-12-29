@@ -23,7 +23,7 @@ COLUMNS = qetlib.PART_COLUMNS
 ALIAS = {"textual description": "description", "article number": "designation", "order number": "manufacturer_reference",
          "part number": "manufacturer_reference", "catalog number": "manufacturer_reference", "device type": "device_type",
          "rated voltage": "voltage_rating", "rated current": "current_rating", "width [mm]": "width", "height [mm]": "height",
-         "depth [mm]": "depth", "gtin": "ean", "gtin/ean": "ean", "gtin / ean": "ean"}
+         "depth [mm]": "depth", "number of cores": "cores", "core colors": "core_colors", "gtin": "ean", "gtin/ean": "ean", "gtin / ean": "ean"}
 
 
 # ---------------------------------------------------------------- reading a batch
