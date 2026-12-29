@@ -7,6 +7,8 @@ symbols a device has and what its pins are called. A new device normally needs n
 
 - `types/`: the device types. Start here.
 - `symbols/`: the drawings.
+- `parts/`: real products, each with its order number and device type. The build makes one parts list of them for
+  QElectroTech, `build/qet_material_list.csv`.
 - `tools/qetlib.py`: `build` writes QElectroTech's files to `build/`, `check` tests the rules.
 - `test/`: QElectroTech places every part of every type, then draws a pump station from them.
 
@@ -43,8 +45,21 @@ These fixes are waiting to be merged into QElectroTech:
 3. Every type names the source of its pin names.
 4. `checked = false` until a person has confirmed the pin names. Do not build from unchecked types.
 
+## Add a batch
+Put parts (`.csv`) or device types (`.toml`, written as in `types/`) in `inbox/`, then:
+
+    python3 tools/batch.py run              # or: run --watch 10, to keep looking every 10 seconds
+    python3 tools/batch.py list
+    python3 tools/batch.py accept <batch>   # only after a person has compared it with the source
+
+A part needs a manufacturer, an order number, a description and a source; device type, ratings, size and EAN are
+optional. Column names may be those QElectroTech shows. Prices, suppliers and stock numbers are left out. What passes
+waits in `review/<batch>/` with a page to look at; what does not is held there with the reason. `inbox/` and `review/`
+stay on your computer.
+
 ## Test
     python3 tools/qetlib.py build && python3 tools/qetlib.py check
+    python3 test/batches.py
     python3 test/build_probe.py <QElectroTech build folder> <probe>
     python3 test/run.py --build <QElectroTech build folder> --probe <probe> --out <folder>
 

@@ -8,12 +8,16 @@
 
 Python 3.11 or later, standard library only.
 """
-import argparse, glob, html, math, os, re, shutil, subprocess, sys, tomllib, uuid
+import argparse, csv, glob, html, io, math, os, re, shutil, subprocess, sys, tomllib, uuid
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build"
+PARTS = ROOT / "parts"
+# QElectroTech's names for the columns, and the source. No prices, suppliers or stock numbers: those are one company's own
+PART_COLUMNS = ["manufacturer", "manufacturer_reference", "description", "designation", "device_type", "category", "voltage_rating",
+                "current_rating", "width", "height", "depth", "ean", "source"]
 COLLECTION = "qet_device_library"                     # the folder in QElectroTech's company collection
 LOCATION = f"company://{COLLECTION}/"
 NAMESPACE = uuid.UUID("7c1f0a4e-3c1b-5d0e-9a55-0d9a3f6f2b10")
@@ -132,16 +136,11 @@ def ways_of(part):
     return part.get("ways") or [part]
 
 
-def library():
+def library(types=None):
+    """The symbols and the device types: those of types/, or the given ones."""
     drawn = symbols()
-    types, boxes = [], {}
-    for file, table in load("types").items():
-        for t in table["type"]:
-            t["file"] = file
-            types.append(t)
-            for part in t["part"]:
-                if "box" in part:
-                    boxes[part["box"]] = box_symbol(t["name"], part)
+    if types is None: types = [dict(t, file=file) for file, table in load("types").items() for t in table["type"]]
+    boxes = {part["box"]: box_symbol(t["name"], part) for t in types for part in t["part"] if "box" in part}
     syms = {n: on_first_pin(s) for n, s in {**drawn, **boxes}.items()}
     clear_of_table(syms, types)
     return syms, types
@@ -160,6 +159,46 @@ def clear_of_table(syms, types):
             if s.get("moved") or "label" not in s or s["link"] in ("master plc", "master coil"): continue
             x, y = min(s["label"][0], left_edge(s) - 40), s["label"][1]
             s["label"], s["function"], s["moved"] = [x, y], [x - 2, y - 15], True
+
+
+# ---------------------------------------------------------------- parts
+
+def read_part_file(path):
+    with open(path, encoding="utf-8", newline="") as h:
+        return [{c: r.get(c) or "" for c in PART_COLUMNS} for r in csv.DictReader(h)]
+
+
+def parts():
+    return [p for f in sorted(PARTS.glob("*.csv")) for p in read_part_file(f)]
+
+
+def part_key(p):
+    """The same part, however its number is written: 100-C09 EJ10 is 100C09EJ10."""
+    return (p["manufacturer"].lower(), re.sub(r"[\s-]+", "", p["manufacturer_reference"]).lower())
+
+
+def part_problems(p, types):
+    bad = [f"no {what}" for c, what in (("manufacturer", "manufacturer"), ("manufacturer_reference", "order number"),
+                                         ("description", "description"), ("source", "source")) if not p[c]]
+    if p["device_type"] and p["device_type"] not in types: bad.append(f"there is no device type {p['device_type']}")
+    for c in ("width", "height", "depth"):
+        if p[c] and not re.fullmatch(r"\d+(\.\d+)?", p[c]): bad.append(f"{c} is not a number in mm: {p[c]}")
+    if p["ean"]:
+        d = [int(c) for c in p["ean"]] if re.fullmatch(r"[0-9]{8}|[0-9]{12,14}", p["ean"]) else []
+        if not d or sum(v * (3 if i % 2 else 1) for i, v in enumerate(reversed(d))) % 10: bad.append(f"the EAN is not valid: {p['ean']}")
+    return bad
+
+
+def material_list(rows):
+    """The parts as QElectroTech writes its own list: a line for people, a line with its names, then the parts."""
+    columns = [c for c in PART_COLUMNS if c != "source"]
+    shown = {"manufacturer_reference": "Order number", "description": "Textual description", "designation": "Article number",
+             "device_type": "Device type", "voltage_rating": "Rated voltage", "current_rating": "Rated current",
+             "width": "Width [mm]", "height": "Height [mm]", "depth": "Depth [mm]", "ean": "EAN"}
+    out = io.StringIO()
+    w = csv.writer(out, delimiter=";", quoting=csv.QUOTE_ALL, lineterminator="\n")
+    w.writerows([[shown.get(c, c.capitalize()) for c in columns], columns, *([p[c] for c in columns] for p in rows)])
+    return "\ufeff" + out.getvalue()
 
 
 # ---------------------------------------------------------------- writing
@@ -391,7 +430,9 @@ def build():
     of = lambda ts: {w.get("symbol") or w["box"] for t in ts for p in t["part"] for w in ways_of(p)}
     fresh = of(waiting) - of(t for t in types if t["checked"])
     (OUT / "to-check.html").write_text(page({n: s for n, s in syms.items() if n in fresh}, waiting, syms), encoding="utf-8")
-    print(f"{len(types)} device types, {len(syms)} symbols -> {OUT}")
+    rows = parts()
+    if rows: (OUT / "qet_material_list.csv").write_text(material_list(rows), encoding="utf-8")
+    print(f"{len(types)} device types, {len(syms)} symbols, {len(rows)} parts -> {OUT}")
 
 
 # ---------------------------------------------------------------- the rules
@@ -461,13 +502,22 @@ def expected(syms, types):
     return out
 
 
+def makers():
+    return set((ROOT / "tools" / "makers.txt").read_text(encoding="utf-8").split())
+
+
 def check(a):
     syms, types = library()
-    makers = set((ROOT / "tools" / "makers.txt").read_text(encoding="utf-8").split())
-    bad = rules(syms, types, makers)
+    bad = rules(syms, types, makers())
+    rows, seen = parts(), set()
+    for p in rows:
+        where = f"part {p['manufacturer']} {p['manufacturer_reference']}"
+        bad += [f"{where}: {b}" for b in part_problems(p, {t["name"] for t in types})]
+        if part_key(p) in seen: bad.append(f"{where}: is there twice")
+        seen.add(part_key(p))
     for b in bad: print("PROBLEM", b)
     unchecked = sum(not t["checked"] for t in types)
-    print(f"library rules: {len(types)} types, {len(syms)} symbols, {len(bad)} problem(s); {unchecked} type(s) with pin names no person has checked")
+    print(f"library rules: {len(types)} types, {len(syms)} symbols, {len(rows)} parts, {len(bad)} problem(s); {unchecked} type(s) with pin names no person has checked")
     status = bool(bad)
     if a.qet_source:
         r = subprocess.run([sys.executable, str(Path(a.qet_source) / "tools/elmt_schema/check_elmt.py"), "--warnings", str(OUT / "elements")])
