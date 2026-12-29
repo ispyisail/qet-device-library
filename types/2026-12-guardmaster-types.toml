@@ -1,0 +1,232 @@
+[[type]]
+checked = true
+name = "SAFETY-GSR-SI"
+text = "Safety relay, one input, 2 NO"
+source = "Rockwell publication 440R-UM013I, July 2024, page 14, figure 6 and table 2: A1 A2, S11 S21 test outputs, S12 S22 inputs, S34 reset, L11 single wire output, Y32 signal"
+part = [
+  { box = "safety_gsr_si", name = "Safety relay box, one input, 9 terminals", title = "SAFETY", kind = "coil", top = "A1 S11 S12 S21 S22", bottom = "A2 S34 L11 Y32" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+]
+
+[[type]]
+checked = true
+name = "SAFETY-GSR-DI"
+text = "Safety relay, two inputs, 2 NO"
+source = "Rockwell publication 440R-UM013I, July 2024, page 14, figure 6 and table 2: as SI, with S32 S42 second input and L12 single wire input"
+part = [
+  { box = "safety_gsr_di", name = "Safety relay box, two inputs, 12 terminals", title = "SAFETY", kind = "coil", top = "A1 S11 S12 S21 S22 S32 S42 L12", bottom = "A2 S34 L11 Y32" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+]
+
+[[type]]
+checked = true
+name = "SAFETY-GSR-DIS"
+text = "Safety relay, two inputs, 4 solid-state outputs"
+source = "Rockwell publication 440R-UM013I, July 2024, page 14, figure 6 and table 2: as DI, with solid-state outputs 14, 24, 34 and 44"
+part = [
+  { box = "safety_gsr_dis", name = "Safety relay box, two inputs, solid-state outputs, 16 terminals", title = "SAFETY", kind = "coil", top = "A1 S11 S12 S21 S22 S32 S42 L12", bottom = "A2 S34 L11 Y32 14 24 34 44" },
+]
+
+[[type]]
+checked = true
+name = "SAFETY-GSR-EM"
+text = "Safety relay expansion, 4 NO"
+source = "Rockwell publication 440R-UM013I, July 2024, page 14, figure 6 and table 2: A1 A2, L12 single wire input, L11 single wire output, X32 signal"
+part = [
+  { symbol = "transponder_sw_5", pins = "A1 L12 A2 L11 X32" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+checked = true
+name = "SAFETY-GSR-EMD"
+text = "Safety relay expansion, 4 NO delayed"
+source = "Rockwell publication 440R-UM013I, July 2024, page 14, figure 6 and table 2: as EM, with B1 jog input, B2 retrigger input. Contacts drawn off-delay; the relay can also be set to on-delay or jog"
+part = [
+  { box = "safety_gsr_emd", name = "Safety delay expansion relay box, 7 terminals", title = "DELAY", kind = "coil", top = "A1 L12 B1 B2", bottom = "A2 L11 X32" },
+  { symbol = "contact_no_off_delay", pins = "17 18" },
+  { symbol = "contact_no_off_delay", pins = "27 28" },
+  { symbol = "contact_no_off_delay", pins = "37 38" },
+  { symbol = "contact_no_off_delay", pins = "47 48" },
+]
+
+[[type]]
+checked = true
+name = "GUARD-LOCK-TLS1"
+text = "Guard locking switch, 2 NC + 1 NO door, 1 NC + 1 NO lock"
+source = "Rockwell Guardmaster catalogue, Interlock Switches, TLS-GD2, page 5: A1 A2 solenoid, door 11-12, 21-22 and 33-34, lock 41-42 and 53-54. A link 12-41 is fitted. The pin table calls 53-54 NC; the contact diagram and the ordering table say NO"
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_nc", pins = "41 42" },
+  { symbol = "contact_no", pins = "53 54" },
+]
+
+[[type]]
+checked = true
+name = "GUARD-LOCK-TLS1-M23"
+text = "Guard locking switch, M23, 12-pin, 2 NC + 2 NO"
+source = "Rockwell Guardmaster catalogue, Interlock Switches, TLS-GD2, page 5: 1 and 3 solenoid, 4-6 door and lock in series (11-42), 7-8 door (21-22), 9-10 door (33-34), 2-5 lock (53-54)"
+part = [
+  { symbol = "coil", pins = "1 3" },
+  { symbol = "contact_nc", pins = "4 6" },
+  { symbol = "contact_nc", pins = "7 8" },
+  { symbol = "contact_no", pins = "9 10" },
+  { symbol = "contact_no", pins = "2 5" },
+]
+
+[[type]]
+checked = true
+name = "GUARD-LOCK-TLS3"
+text = "Guard locking switch, 2 NC + 1 NO door, 2 NC lock"
+source = "Rockwell Guardmaster catalogue, Interlock Switches, TLS-GD2, page 5: A1 A2 solenoid, door 11-12, 21-22 and 33-34, lock 41-42 and 51-52. Links 12-41 and 22-51 are fitted"
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_nc", pins = "41 42" },
+  { symbol = "contact_nc", pins = "51 52" },
+]
+
+[[type]]
+checked = true
+name = "GUARD-LOCK-TLS3-M23"
+text = "Guard locking switch, M23, 12-pin, 2 NC + 1 NO"
+source = "Rockwell Guardmaster catalogue, Interlock Switches, TLS-GD2, page 5: 1 and 3 solenoid, 4-6 (11-42) and 7-8 (21-52) door and lock in series, 9-10 door (33-34)"
+part = [
+  { symbol = "coil", pins = "1 3" },
+  { symbol = "contact_nc", pins = "4 6" },
+  { symbol = "contact_nc", pins = "7 8" },
+  { symbol = "contact_no", pins = "9 10" },
+]
+
+[[type]]
+checked = true
+name = "RFID-SW-M12-8"
+text = "Non-contact safety switch, M12, 8-pin"
+source = "Rockwell publication S117-CA001A, page 3-60: 1 signal output, 2 +24 V, 4 In B, 5 OSSD A, 6 OSSD B, 7 0 V, 8 In A; 3 not used, or shield on stainless steel types"
+part = [
+  { box = "rfid_sw_7", name = "Non-contact switch box, 7 terminals", title = "SAFE", kind = "coil", top = "2 4 7 8", bottom = "1 5 6" },
+]
+
+[[type]]
+checked = true
+name = "RFID-SW-CABLE"
+text = "Non-contact safety switch, cable"
+source = "Rockwell publication S117-CA001A, page 3-60: BN +24 V, YE In B, BU 0 V, RD In A, WH signal output, GY OSSD A, PK OSSD B; GN not used, or shield on stainless steel types"
+part = [
+  { symbol = "rfid_sw_7", pins = "BN YE BU RD WH GY PK" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-2NC2NO"
+text = "Cable pull switch, 2 NC + 2 NO"
+source = "Rockwell publication 440E-TD001A, February 2020, page 11 and 17: 11-12 and 21-22 safety, 33-34 and 43-44 signal"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-3NC1NO"
+text = "Cable pull switch, 3 NC + 1 NO"
+source = "Rockwell publication 440E-TD001A, February 2020, page 11 and 17: 11-12, 21-22 and 31-32 safety, 43-44 signal"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_nc", pins = "31 32" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-2NC2NO-M23"
+text = "Cable pull switch, M23, 12-pin, 2 NC + 2 NO"
+source = "Rockwell publication 440E-TD001A, February 2020, page 11 and 17: 1-3 and 4-6 safety, 7-8 and 9-10 signal, 12 earth, not drawn"
+part = [
+  { symbol = "limit_nc", pins = "1 3" },
+  { symbol = "contact_nc", pins = "4 6" },
+  { symbol = "contact_no", pins = "7 8" },
+  { symbol = "contact_no", pins = "9 10" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-3NC1NO-M23"
+text = "Cable pull switch, M23, 12-pin, 3 NC + 1 NO"
+source = "Rockwell publication 440E-TD001A, February 2020, page 11 and 17: 1-3, 4-6 and 7-8 safety, 9-10 signal, 12 earth, not drawn"
+part = [
+  { symbol = "limit_nc", pins = "1 3" },
+  { symbol = "contact_nc", pins = "4 6" },
+  { symbol = "contact_nc", pins = "7 8" },
+  { symbol = "contact_no", pins = "9 10" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-2NC1NO-M12-8"
+text = "Cable pull switch, M12, 8-pin, 2 NC + 1 NO"
+source = "Rockwell publication 440E-TD001A, February 2020, page 11 and 17: 5-8 safety A, 4-6 safety B, 1-7 signal, 3 earth, not drawn; the second NO contact is not wired to the plug"
+part = [
+  { symbol = "limit_nc", pins = "5 8" },
+  { symbol = "contact_nc", pins = "4 6" },
+  { symbol = "contact_no", pins = "1 7" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-2NC-M12-5"
+text = "Cable pull switch, M12, 5-pin, 2 NC"
+source = "Rockwell publication 440E-TD001A, February 2020, page 11 and 17: 1-2 safety A, 4-5 safety B; the NO contacts are not wired to the plug"
+part = [
+  { symbol = "limit_nc", pins = "1 2" },
+  { symbol = "contact_nc", pins = "4 5" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-OSSD-M12-5"
+text = "Cable pull switch, 2 OSSD, M12, 5-pin"
+source = "Rockwell publication 440E-TD001A, February 2020, page 5: 1 +24 V, 2 OSSD 1, 3 0 V, 4 OSSD 2, 5 signal output"
+part = [
+  { symbol = "transponder_sw_5", pins = "1 3 2 4 5" },
+]
+
+[[type]]
+checked = true
+name = "CABLE-PULL-OSSD-M12-8"
+text = "Cable pull switch, 2 OSSD, M12, 8-pin"
+source = "Rockwell publication 440E-TD001A, February 2020, page 4: 1 signal output, 2 +24 V, 3 tension output, 4 In 2, 5 OSSD 1, 6 OSSD 2, 7 0 V, 8 In 1"
+part = [
+  { box = "cable_pull_8", name = "Cable pull switch box, 8 terminals", title = "SAFE", kind = "coil", top = "2 4 7 8", bottom = "1 3 5 6" },
+]
+
+[[type]]
+checked = true
+name = "LIGHT-CURTAIN-TX-M12-4"
+text = "Safety light curtain, sender, M12, 4-pin"
+source = "Rockwell publication 440L-IN012A, page 15: 1 +24 V, 2 not used, 3 0 V, 4 machine test"
+part = [
+  { box = "light_curtain_tx_4", name = "Light curtain sender box, 4 terminals", title = "SENDER", kind = "coil", top = "1 2 3 4", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "LIGHT-CURTAIN-RX-M12-8-RESET"
+text = "Safety light curtain, receiver, M12, 8-pin, with earth"
+source = "Rockwell publication 440L-IN012A, page 15: 1 signal output, 2 +24 V, 3 earth, 4 EDM, 5 OSSD 1, 6 OSSD 2, 7 0 V, 8 start/restart"
+part = [
+  { symbol = "light_curtain_rx8_8", pins = "2 3 4 7 8 1 5 6" },
+]
