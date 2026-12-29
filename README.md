@@ -31,6 +31,14 @@ To use a device:
 
 The names of the device types are in `types/`, for example `SAFETY-PNOZ-X3P`.
 
+To choose real products from the parts list, tell QElectroTech once where it is: Settings > Configure QElectroTech >
+General > Collections, "Materials list file", Browse, `build/qet_material_list.csv` in this folder, OK. QElectroTech uses
+one list at a time, so this takes the place of a list you already use.
+
+To use a part, open the properties of the device's first symbol, Parts tab, "Choose from materials list...". Search for
+the order number, choose the part and press Apply. It fills in the order number, the ratings and the device type; then
+go on with step 2 above. Do not add your own parts to that file: the next build overwrites it. See "Add a batch".
+
 These fixes are waiting to be merged into QElectroTech:
 - [#2341](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2341): needed. Some symbols get another
   symbol's drawing without it.
