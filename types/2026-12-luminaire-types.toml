@@ -1,0 +1,26 @@
+[[type]]
+checked = true
+name = "LUMINAIRE-2W"
+text = "Luminaire, safety class II"
+source = "Signify fact sheet WT035C: safety class II, 2-pole connection, no earth"
+part = [
+  { symbol = "luminaire_2w", pins = "L N" },
+]
+
+[[type]]
+checked = true
+name = "LUMINAIRE"
+text = "Luminaire with earth"
+source = "Signify fact sheets; mounting instructions BY698P G5 and BY570P, connect power cable: brown L, blue N, green-yellow earth"
+part = [
+  { symbol = "luminaire_3w", pins = "L N PE" },
+]
+
+[[type]]
+checked = true
+name = "LUMINAIRE-DALI"
+text = "Luminaire with earth and DALI"
+source = "Signify fact sheets; mounting instructions BY698P G5 and BY570P, connect power cable: brown L, blue N, green-yellow earth; control cable brown DALI+, black DALI-"
+part = [
+  { symbol = "luminaire_dali", pins = "L N PE DA+ DA-" },
+]

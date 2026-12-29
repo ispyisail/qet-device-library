@@ -1,0 +1,32 @@
+[luminaire_2w]
+en = "Luminaire, L and N"
+de = "Leuchte, L und N"
+fr = "Luminaire, L et N"
+folder = "power"
+link = "simple"
+pole = ["rect -10 -15 40 40", "circle 10 5 12", "line 1.51 -3.49 18.49 13.49", "line 1.51 13.49 18.49 -3.49", "line 0 -30 0 -15", "line 20 -30 20 -15"]
+pins = ["0 -30 n", "20 -30 n"]
+label = [-14, -19]
+function = [-16, -4]
+
+[luminaire_3w]
+en = "Luminaire, L, N and earth"
+de = "Leuchte, L, N und Schutzleiter"
+fr = "Luminaire, L, N et terre"
+folder = "power"
+link = "simple"
+pole = ["rect -10 -15 60 40", "circle 20 5 12", "line 11.51 -3.49 28.49 13.49", "line 11.51 13.49 28.49 -3.49", "line 0 -30 0 -15", "line 20 -30 20 -15", "line 40 -30 40 -15"]
+pins = ["0 -30 n", "20 -30 n", "40 -30 n"]
+label = [-14, -19]
+function = [-16, -4]
+
+[luminaire_dali]
+en = "Luminaire, L, N, earth and DALI"
+de = "Leuchte, L, N, Schutzleiter und DALI"
+fr = "Luminaire, L, N, terre et DALI"
+folder = "power"
+link = "simple"
+pole = ["rect -10 -15 100 40", "circle 40 5 12", "line 31.51 -3.49 48.49 13.49", "line 31.51 13.49 48.49 -3.49", "line 0 -30 0 -15", "line 20 -30 20 -15", "line 40 -30 40 -15", "line 60 -30 60 -15", "line 80 -30 80 -15"]
+pins = ["0 -30 n", "20 -30 n", "40 -30 n", "60 -30 n", "80 -30 n"]
+label = [-14, -19]
+function = [-16, -4]
