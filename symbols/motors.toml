@@ -1,0 +1,38 @@
+[motor_1ph]
+en = "Motor, 1-phase, main and start winding"
+de = "Motor, einphasig, Haupt- und Hilfswicklung"
+fr = "Moteur monophasé, enroulements principal et auxiliaire"
+folder = "power"
+link = "simple"
+pole = ["circle 30 0 20", "text 23.3 1 12 M", "text 23.8 13 8 1~",
+        "line 20 -30 20 -17.32", "line 40 -30 40 -17.32", "poly 60 -30 60 -10 47.32 -10",
+        "line 20 30 20 17.32", "line 40 30 40 17.32"]
+pins = ["20 -30 n", "40 -30 n", "60 -30 n", "20 30 s", "40 30 s"]
+label = [-8, -19]
+function = [-10, -4]
+
+[motor_1ph_6l]
+en = "Motor, 1-phase, dual voltage, 6 leads"
+de = "Motor, einphasig, zwei Spannungen, 6 Leitungen"
+fr = "Moteur monophasé, deux tensions, 6 fils"
+folder = "power"
+link = "simple"
+pole = ["circle 30 0 20", "text 23.3 1 12 M", "text 23.8 13 8 1~",
+        "poly 0 -30 0 -10 12.68 -10", "line 20 -30 20 -17.32", "line 40 -30 40 -17.32", "poly 60 -30 60 -10 47.32 -10",
+        "line 20 30 20 17.32", "line 40 30 40 17.32", "poly 60 30 60 10 47.32 10"]
+pins = ["0 -30 n", "20 -30 n", "40 -30 n", "60 -30 n", "20 30 s", "40 30 s", "60 30 s"]
+label = [-8, -19]
+function = [-10, -4]
+
+[motor_3ph_9l]
+en = "Motor, 3-phase, dual voltage, 9 leads"
+de = "Motor, dreiphasig, zwei Spannungen, 9 Leitungen"
+fr = "Moteur triphasé, deux tensions, 9 fils"
+folder = "power"
+link = "simple"
+pole = ["circle 30 0 20", "text 23.3 1 12 M", "text 23.8 13 8 3~",
+        "poly 0 -30 0 -10 12.68 -10", "line 20 -30 20 -17.32", "line 40 -30 40 -17.32", "poly 60 -30 60 -10 47.32 -10",
+        "poly -20 30 -20 5 10.64 5", "poly 0 30 0 13 14.8 13", "line 20 30 20 17.32", "line 40 30 40 17.32", "poly 60 30 60 13 45.2 13", "poly 80 30 80 5 49.36 5"]
+pins = ["0 -30 n", "20 -30 n", "40 -30 n", "60 -30 n", "-20 30 s", "0 30 s", "20 30 s", "40 30 s", "60 30 s", "80 30 s"]
+label = [-8, -19]
+function = [-10, -4]

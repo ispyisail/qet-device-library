@@ -1,0 +1,140 @@
+[[type]]
+checked = true
+name = "MOTOR-1PH"
+text = "Motor, 1-phase, main and start winding"
+source = "Brook Crompton 2227E issue 1.1e, page 4: supply on U1 and U2 (main winding), start winding Z1-Z2 with its capacitor; swap Z1 and Z2 to reverse"
+part = [
+  { symbol = "motor_1ph", pins = "U1 U2 PE Z1 Z2" },
+]
+
+[[type]]
+checked = true
+name = "MOTOR-1PH-6L"
+text = "Motor, 1-phase, two voltages, 6 leads (NEMA)"
+source = "Baldor drawings CD0001 and CD0055, leads numbered 1 to 5 and 8. High voltage: line on T1 and T4+T5, join T2 T3 T8. Low voltage: line on T1+T3+T8 and T2+T4+T5. Swap T5 and T8 to reverse"
+part = [
+  { symbol = "motor_1ph_6l", pins = "T1 T2 T3 T4 T5 T8 PE" },
+]
+
+[[type]]
+checked = true
+name = "MOTOR-3PH-9L"
+text = "Motor, 3-phase, two voltages, 9 leads (NEMA)"
+source = "Baldor drawings CD0005 (star) and CD0180 (delta), leads numbered 1 to 9. High voltage, both: line on T1 T2 T3, join T4-T7, T5-T8, T6-T9. Low voltage differs: star joins T4 T5 T6 and T1-T7, T2-T8, T3-T9; delta joins T1-T6-T7, T2-T4-T8, T3-T5-T9. Follow the nameplate"
+part = [
+  { symbol = "motor_3ph_9l", pins = "T1 T2 T3 PE T4 T5 T6 T7 T8 T9" },
+]
+
+[[type]]
+checked = true
+name = "MOTOR-3PH-6W-PTC"
+text = "Motor, 3-phase, 6 terminals, with thermistor"
+source = "SEW catalogue 08, 12-2025, pages 459 and 464: U1 V1 W1, W2 U2 V2, thermistor TF on 1b 2b"
+part = [
+  { symbol = "motor_3ph_6w", pins = "U1 V1 W1 PE W2 U2 V2" },
+  { symbol = "thermistor", pins = "1b 2b" },
+]
+
+[[type]]
+checked = true
+name = "MOTOR-3PH-6W-BRAKE"
+text = "Motor, 3-phase, 6 terminals, with brake and rectifier in the terminal box"
+source = "SEW catalogue 08, 12-2025, pages 459 and 461: U1 V1 W1, W2 U2 V2; rectifier: AC supply on 2 and 3, brake coil white 1, red 3, blue 5 (4 for fast stop)"
+part = [
+  { symbol = "motor_3ph_6w", pins = "U1 V1 W1 PE W2 U2 V2" },
+  { box = "brake_rectifier_5", name = "Brake rectifier box, 5 terminals (1 to 5)", title = "BRAKE", kind = "coil", top = "1 2 3 4 5", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "MOTOR-3PH-6W-BRAKE-PTC"
+text = "Motor, 3-phase, 6 terminals, with brake, rectifier in the terminal box and thermistor"
+source = "SEW catalogue 08, 12-2025, pages 459, 461 and 464: as the brake motor, thermistor TF on 1b 2b"
+part = [
+  { symbol = "motor_3ph_6w", pins = "U1 V1 W1 PE W2 U2 V2" },
+  { box = "brake_rectifier_5", name = "Brake rectifier box, 5 terminals (1 to 5)", title = "BRAKE", kind = "coil", top = "1 2 3 4 5", bottom = "" },
+  { symbol = "thermistor", pins = "1b 2b" },
+]
+
+[[type]]
+checked = true
+name = "BRAKE-COIL-3W"
+text = "Motor brake coil, 3 wires"
+source = "SEW catalogue 08, 12-2025, page 435: white to red is the release coil, white to blue the holding coil"
+part = [
+  { box = "brake_coil_3w", name = "Motor brake coil box, 3 wires (white, red, blue)", title = "COIL", kind = "coil", top = "WH RD BU", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "BRAKE-RECTIFIER-5"
+text = "Brake rectifier, 5 terminals, for the motor terminal box"
+source = "SEW technical note B-103-07, pages 4 to 6: supply on 2 and 3, coil white 1, red 3, blue 5; a contact between 4 and 5 gives a fast stop"
+part = [
+  { box = "brake_rectifier_5", name = "Brake rectifier box, 5 terminals (1 to 5)", title = "BRAKE", kind = "coil", top = "1 2 3 4 5", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "BRAKE-RECTIFIER-7"
+text = "Brake rectifier, 7 terminals, for DIN rail"
+source = "SEW technical note B-103-07, pages 8, 9 and 12: supply on 1 and 2, coil red 13, white 14, blue 15; 3 and 4 as the wiring drawing for the type"
+part = [
+  { box = "brake_rectifier_7", name = "Brake rectifier box, 7 terminals (1 to 4, 13 to 15)", title = "BRAKE", kind = "coil", top = "1 2 3 4", bottom = "13 14 15" },
+]
+
+[[type]]
+checked = true
+name = "BRAKE-RECTIFIER-7-DC24"
+text = "Brake rectifier with 24 V DC control input, 7 terminals, for DIN rail"
+source = "SEW technical note B-103-07, pages 10 and 11: brake supply on 1 and 2, 24 V DC control on 3 (+) and 4 (-), coil on 13 14 15"
+part = [
+  { box = "brake_rectifier_7", name = "Brake rectifier box, 7 terminals (1 to 4, 13 to 15)", title = "BRAKE", kind = "coil", top = "1 2 3 4", bottom = "13 14 15" },
+]
+
+[[type]]
+checked = true
+name = "MOVIMOT-D"
+text = "Frequency inverter on the motor, MOVIMOT D"
+source = "SEW manual 21214190, 10/2014, page 41: X1 L1 L2 L3, brake coil 13 red 14 white 15 blue; X6 1-3 +24 V, 4-6 0 V, 7-8 f1/f2, 9-10 L (CCW), 11-12 R (CW); X5 21-22 HT1, 23-24 HT2, 25-26 K1a, 27-28 K1b, 29-30 RS-, 31-32 RS+"
+part = [
+  { box = "motor_inverter_power", name = "Inverter on the motor box, power side, 7 terminals (L1 L2 L3 PE, brake 13 to 15)", title = "INVERTER", kind = "coil", top = "L1 L2 L3 PE", bottom = "13 14 15" },
+  { box = "motor_inverter_control", name = "Inverter on the motor box, control side, 9 terminals (24 V, inputs, RS-485)", title = "INVERTER I/O", top = "X6:1 X6:4 X6:11 X6:9 X6:7", bottom = "X5:21 X5:23 X5:29 X5:31" },
+  { symbol = "contact_no", pins = "X5:25 X5:27" },
+]
+
+[[type]]
+checked = true
+name = "MOVIMOT-MWA21A"
+text = "Setpoint converter, 0-10 V or 4-20 mA to RS-485"
+source = "SEW manual 21214190, 10/2014, pages 54 and 107: 1 and 2 +24 V, 3 0 V, 4 R (CW), 5 L (CCW), 6 10 V out, 7 signal +, 8 signal -, 9 and 10 0 V, 11 RS+, 12 RS-"
+part = [
+  { box = "setpoint_converter_12", name = "Setpoint converter box, 12 terminals (1 to 12)", title = "mA / RS-485", kind = "coil", top = "1 2 3 4 5 6 7 8", bottom = "9 10 11 12" },
+]
+
+[[type]]
+checked = true
+name = "MOVIMOT-MWF11A"
+text = "Setpoint converter, analog or frequency to RS-485"
+source = "SEW manual 21214190, 10/2014, page 55: X1 RS-485 and screen, X2 frequency input, X3 24 V supply, X4 control inputs and fault output, X5 analog input"
+part = [
+  { box = "setpoint_converter_23", name = "Setpoint converter box, 23 terminals (X1 to X5)", title = "f / mA / RS-485", kind = "coil", top = "X3:1 X3:2 X3:3 X4:1 X4:2 X4:3 X4:4 X4:5 X4:6 X4:7 X4:8 X4:9", bottom = "X1:1 X1:2 X1:3 X1:4 X2:1 X2:2 X2:3 X5:1 X5:2 X5:3 X5:4" },
+]
+
+[[type]]
+checked = true
+name = "MOVIMOT-MBG11A"
+text = "Keypad for inverter speed, 24 V DC, RS-485"
+source = "SEW manual 21214190, 10/2014, page 53: +24 V, 0 V, RS+, RS-"
+part = [
+  { box = "keypad_rs485_4", name = "Keypad box, 4 terminals (24 V, RS-485)", title = "KEYPAD", kind = "coil", top = "24V 0V RS+ RS-", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "MOVIMOT-MLG"
+text = "Keypad for inverter speed with 24 V supply, RS-485"
+source = "SEW manual 21214190, 10/2014, page 48: mains on L1 L2; out: 24 V red, 0 V blue, RS+ orange, RS- green"
+part = [
+  { box = "keypad_rs485_6", name = "Keypad box with mains supply, 6 terminals (L1 L2, 24 V, RS-485)", title = "KEYPAD", kind = "coil", top = "L1 L2", bottom = "24V 0V RS+ RS-" },
+]
