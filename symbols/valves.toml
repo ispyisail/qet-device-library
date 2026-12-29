@@ -1,0 +1,32 @@
+[valve_pe]
+en = "Solenoid valve with earth"
+de = "Magnetventil mit Schutzleiter"
+fr = "Électrovanne avec terre"
+folder = "power"
+link = "simple"
+pole = ["rect -14 -8 28 16", "line 0 -30 0 -8", "line 0 8 0 30", "line 14 0 32 0 dashed thin", "shape 22 -5 22 5 32 0", "shape 42 -5 42 5 32 0", "line 20 30 20 14", "line 20 14 8 14", "line 8 14 8 8"]
+pins = ["0 -30 n", "0 30 s", "20 30 s"]
+label = [-22, -19]
+function = [-24, -4]
+
+[valve_double]
+en = "Solenoid valve, 2 coils with common"
+de = "Magnetventil, 2 Spulen mit gemeinsamem Anschluss"
+fr = "Électrovanne, 2 bobines avec commun"
+folder = "power"
+link = "simple"
+pole = ["rect -14 -8 28 16", "rect 46 -8 28 16", "line 0 -30 0 -8", "line 60 -30 60 -8", "line 0 8 0 18", "line 60 8 60 18", "line 0 18 60 18", "line 30 18 30 30", "line 14 0 46 0 dashed thin", "shape 20 -5 20 5 30 0", "shape 40 -5 40 5 30 0"]
+pins = ["0 -30 n", "60 -30 n", "30 30 s"]
+label = [-22, -19]
+function = [-24, -4]
+
+[valve_double_pe]
+en = "Solenoid valve, 2 coils with common, with earth"
+de = "Magnetventil, 2 Spulen mit gemeinsamem Anschluss, mit Schutzleiter"
+fr = "Électrovanne, 2 bobines avec commun, avec terre"
+folder = "power"
+link = "simple"
+pole = ["rect -14 -8 28 16", "rect 46 -8 28 16", "line 0 -30 0 -8", "line 60 -30 60 -8", "line 0 8 0 18", "line 60 8 60 18", "line 0 18 60 18", "line 30 18 30 30", "line 14 0 46 0 dashed thin", "shape 20 -5 20 5 30 0", "shape 40 -5 40 5 30 0", "line 80 30 80 12", "line 80 12 68 12", "line 68 12 68 8"]
+pins = ["0 -30 n", "60 -30 n", "30 30 s", "80 30 s"]
+label = [-22, -19]
+function = [-24, -4]
