@@ -44,6 +44,9 @@ with tempfile.TemporaryDirectory() as tmp:
         f'[[type]]\nname = "TEST-DRAWING"\n{head}part = [ {{ symbol = "no_such_symbol", pins = "1 2" }} ]\n\n'
         f'[[type]]\nname = "TEST-BROKEN\n{head}\n'
         f'[[type]]\nname = "TEST-BOX"\n{head}part = [ {{ box = "safety_relay_2ch", name = "Other", title = "OTHER", top = "1", bottom = "2" }} ]\n', encoding="utf-8")
+    with open(inbox / "made up types.toml", "a", encoding="utf-8") as h:
+        h.write(f'\n[[type]]\nname = "TEST-REUSE"\n{head}part = [ {{ symbol = "safety_relay_2ch", pins = "A1 S11 S12 S33 S21 S22 S34 A2" }} ]\n\n'
+                f'[[type]]\nname = "TEST-REUSE-SHORT"\n{head}part = [ {{ symbol = "safety_relay_2ch", pins = "A1 A2" }} ]\n')
     (inbox / "empty.csv").write_text("", encoding="utf-8")
     code, said = tool("run")
     ok("a file that cannot be read is refused and stays", code == 1 and (inbox / "empty.csv").exists() and "empty.csv: refused" in said, said)
@@ -57,9 +60,10 @@ with tempfile.TemporaryDirectory() as tmp:
     ok("the price is left out, and said so", "12.50" not in good + held and "columns not taken: unit_price" in said, said)
     types = (review / "made-up-types/types.toml").read_text(encoding="utf-8")
     held = (review / "made-up-types/held.toml").read_text(encoding="utf-8")
-    ok("one good type waits, unchecked whatever the file says", types.count("[[type]]") == 1 and "checked = false" in types and "checked = true" not in types, types)
+    ok("two good types wait, unchecked whatever the file says", types.count("[[type]]") == 2 and "checked = false" in types and "checked = true" not in types, types)
     for reason in ("already has a type with this name", "pin A1 is there twice", "needs a new drawing", "cannot be read", "already there with other contents"):
         ok(f"held: {reason}", reason in held, held)
+    ok("a box that is there is used again with other pins, if their number is right", "TEST-REUSE\"" in types and "TEST-REUSE-SHORT" in held, types + held)
     ok("there are pages to look at", (review / "made-up/parts.html").exists() and (review / "made-up-types/types.html").exists())
     ok("nothing is in the library yet", not (lib / "parts").exists() and "made-up" not in " ".join(p.name for p in (lib / "types").iterdir()))
 

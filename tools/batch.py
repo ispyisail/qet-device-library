@@ -82,8 +82,8 @@ def type_problems(t, known, makers):
     for key in ("name", "text", "source", "part"):
         if not t.get(key): return [f"no {key}"]
     if t["name"].lower() in {k["name"].lower() for k in known}: return ["the library already has a type with this name"]
-    drawn = qetlib.symbols()
     boxes = {p["box"]: p for k in known for p in k["part"] if "box" in p}
+    drawn = {*qetlib.symbols(), *boxes}  # a box that is there can be used again, with other pin names
     bad = []
     for part in t["part"]:
         for w in qetlib.ways_of(part):
