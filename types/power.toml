@@ -1,0 +1,64 @@
+# Motors, supplies, controllers, terminals and connectors.
+
+[[type]]
+name = "MOTOR-3PH"
+text = "Motor, 3-phase"
+source = "IEC 60034-8: U1 V1 W1; IEC 60445: PE"
+checked = false
+part = [ { symbol = "motor_3ph", pins = "U1 V1 W1 PE" } ]
+
+# A box: no IEC symbol says more than the terminals do, so the symbol is made from this list.
+[[type]]
+name = "PSU-24V-1PH"
+text = "Power supply, 1-phase in, 24 V DC out"
+source = "IEC 60445: L N PE; output + and -"
+checked = false
+part = [ { box = "psu_1ph", title = "AC / DC", top = "L N PE", bottom = "+ -" } ]
+
+# The card is a box made from this list; each input and output is a symbol of its own, linked to it.
+[[type]]
+name = "PLC-1764-24BWA"
+text = "PLC base unit, 12 DC inputs, 12 relay outputs"
+source = "Rockwell publication 1764-IN001B, page 13, terminal block layout, row 1764-24BWA. PE is the earth symbol there; +24V and COM are the DC power output"
+checked = false
+part = [
+  { box = "plc_12di_12do", title = "PLC", kind = "plc", top = "L1 L2 PE +24V COM DCCOM0 DCCOM1 DCCOM2", bottom = "VACVDC0 VACVDC1 VACVDC2 VACVDC3 VACVDC4 VACVDC5", inputs = "I/0 I/1 I/2 I/3 I/4 I/5 I/6 I/7 I/8 I/9 I/10 I/11", outputs = "O/0 O/1 O/2 O/3 O/4 O/5 O/6 O/7 O/8 O/9 O/10 O/11" },
+]
+
+[[type]]
+name = "TB-FEED"
+text = "Terminal, feed-through"
+source = "Numbered by its strip, not by the product"
+checked = false
+part = [ { symbol = "terminal" } ]
+
+[[type]]
+name = "TB-PE"
+text = "Terminal, protective earth"
+source = "Numbered by its strip, not by the product"
+checked = false
+part = [ { symbol = "terminal_pe" } ]
+
+[[type]]
+name = "PLUG-3P+E-2C"
+text = "Plug, 3 phases + earth, 2 control pins"
+source = "reference-library (public)"
+checked = false
+connector = "plug"
+part = [
+  { symbol = "plug_4p", pins = "1 2 3 PE" },
+  { symbol = "plug_1p", pins = "C1" },
+  { symbol = "plug_1p", pins = "C2" },
+]
+
+[[type]]
+name = "SOCKET-3P+E-2C"
+text = "Socket, 3 phases + earth, 2 control pins"
+source = "reference-library (public)"
+checked = false
+connector = "socket"
+part = [
+  { symbol = "socket_4p", pins = "1 2 3 PE" },
+  { symbol = "socket_1p", pins = "C1" },
+  { symbol = "socket_1p", pins = "C2" },
+]

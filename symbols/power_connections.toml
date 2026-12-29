@@ -1,0 +1,103 @@
+[motor_3ph]
+en = "Motor, 3-phase"
+de = "Motor, dreiphasig"
+fr = "Moteur triphasé"
+folder = "power"
+link = "simple"
+pole = ["circle 30 0 20", "text 23.3 1 12 M", "text 23.8 13 8 3~",
+        "poly 0 -30 0 -10 12.68 -10", "line 20 -30 20 -17.32", "line 40 -30 40 -17.32", "poly 60 -30 60 -10 47.32 -10"]
+pins = ["0 -30 n", "20 -30 n", "40 -30 n", "60 -30 n"]
+label = [-8, -19]
+function = [-10, -4]
+
+# Sheet references show the other sheet in place of the label, so the wire's name goes in the function.
+# Terminals: the number is part of the label (-X1:3), so the pin names stay hidden.
+[terminal]
+en = "Terminal"
+de = "Klemme"
+fr = "Borne"
+folder = "connections"
+link = "terminal generic"
+pole = ["circle 0 0 3", "line 0 -30 0 -3", "line 0 3 0 30"]
+pins = ["0 -30 n hidden", "0 30 s hidden"]
+label_up = [-19, 18]
+
+[terminal_pe]
+en = "Terminal, protective earth"
+de = "Schutzleiterklemme"
+fr = "Borne de terre"
+folder = "connections"
+link = "terminal ground"
+pole = ["circle 0 0 3", "line 0 -30 0 -3", "line 0 3 0 30", "line 3 0 8 0", "line 8 -7 8 7", "line 11 -4.5 11 4.5", "line 14 -2 14 2"]
+pins = ["0 -30 n hidden", "0 30 s hidden"]
+label_up = [-19, 18]
+
+[socket]
+en = "Socket contact"
+de = "Buchsenkontakt"
+fr = "Contact femelle"
+folder = "connections"
+link = "simple"
+poles = [1, 4]
+pole = ["line 0 -20 0 -5", "arc -5 -5 10 10 0 180"]
+pins = ["0 -20 n"]
+label = [-14, -19]
+
+[plug]
+en = "Plug contact"
+de = "Steckerkontakt"
+fr = "Contact mâle"
+folder = "connections"
+link = "simple"
+poles = [1, 4]
+pole = ["rect -1.5 -1 3 9 filled", "line 0 8 0 20"]
+pins = ["0 20 s"]
+label = [-14, 1]
+
+[plc_input]
+en = "PLC input"
+de = "SPS-Eingang"
+fr = "Entrée API"
+folder = "plc"
+link = "slave plc Other"
+standalone = "drawn for an input of a PLC card"
+pole = ["rect -15 -10 30 20", "line 0 -20 0 -10"]
+pins = ["0 -20 n hidden"]
+label = [-24, -12]
+channel = true
+
+[plc_output]
+en = "PLC output"
+de = "SPS-Ausgang"
+fr = "Sortie API"
+folder = "plc"
+link = "slave plc Other"
+standalone = "drawn for an output of a PLC card"
+pole = ["rect -15 -10 30 20", "line 0 10 0 20"]
+pins = ["0 20 s hidden"]
+label = [-24, -12]
+channel = true
+
+[arrow_out]
+en = "To another sheet"
+de = "Zum nächsten Blatt"
+fr = "Vers un autre folio"
+folder = "sheet_references"
+link = "next_report"
+standalone = "sheet reference"
+pole = ["shape 0 -4 0 4 10 0", "line -10 0 0 0"]
+pins = ["-10 0 w hidden"]
+label_right = [14, -11.5]
+function_right = [-12, -19]
+
+[arrow_in]
+en = "From another sheet"
+de = "Vom vorherigen Blatt"
+fr = "D'un autre folio"
+folder = "sheet_references"
+link = "previous_report"
+standalone = "sheet reference"
+pole = ["shape -10 -4 -10 4 0 0", "line 0 0 10 0"]
+pins = ["10 0 e hidden"]
+label = [-18, -11.5]
+function_right = [-8, -19]

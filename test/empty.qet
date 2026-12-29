@@ -1,0 +1,14 @@
+<project title="qet-library test" version="0.100.0">
+    <properties/>
+    <newdiagrams>
+        <border cols="26" colsize="60" rows="9" rowsize="80" displaycols="true" displayrows="true"/>
+        <inset title="" author="" date="null" filename="" folio="%id/%total" locmach="" indexrev="" plant="" displayAt="bottom"/>
+        <conductors type="multi" num="" displaytext="0" numsize="7" condsize="1"/>
+        <report label="%f-%l%c"/>
+        <xrefs/>
+        <conductors_autonums/>
+    </newdiagrams>
+    <diagram order="1" title="Sheet 1" cols="26" colsize="60" rows="9" rowsize="80" displaycols="true" displayrows="true" height="720">
+        <defaultconductor type="multi" num="" displaytext="0" numsize="7" condsize="1"/>
+    </diagram>
+</project>

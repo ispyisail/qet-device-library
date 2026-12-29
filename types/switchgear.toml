@@ -1,0 +1,89 @@
+# Contactors, breakers and overload relays.
+# A type is a list of parts; a part is a symbol and the pin names it takes, in the symbol's order.
+# checked = false: the pin names are a draft, not yet compared with the source by a person.
+
+[[type]]
+name = "CB-1P"
+text = "Circuit breaker, 1 pole"
+source = "IEC 60947-1 annex on terminal marking: main circuit 1-2"
+checked = false
+part = [ { symbol = "breaker_1p", pins = "1 2" } ]
+
+[[type]]
+name = "CB-2P"
+text = "Circuit breaker, 2 poles"
+source = "IEC 60947-1 annex on terminal marking: main circuit 1-4"
+checked = false
+part = [ { symbol = "breaker_2p", pins = "1 2 3 4" } ]
+
+[[type]]
+name = "CB-3P"
+text = "Circuit breaker, 3 poles"
+source = "IEC 60947-1 annex on terminal marking: main circuit 1-6"
+checked = false
+part = [ { symbol = "breaker_3p", pins = "1 2 3 4 5 6" } ]
+
+[[type]]
+name = "MPCB-3P"
+text = "Motor protection circuit breaker, 3 poles"
+source = "IEC 60947-1 annex on terminal marking: main circuit 1-6"
+checked = false
+part = [ { symbol = "breaker_3p", pins = "1 2 3 4 5 6" } ]
+
+[[type]]
+name = "MPCB-3P-1NO1NC"
+text = "Motor protection circuit breaker, 3 poles, auxiliary 1 NO + 1 NC"
+source = "IEC 60947-1 / EN 50005: main circuit 1-6, auxiliary 13-14 and 21-22"
+checked = false
+part = [
+  { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+name = "CONTACTOR-3P-1NO"
+text = "Contactor, 3 main contacts, auxiliary 1 NO"
+source = "IEC 60947-4-1 / EN 50012: coil A1-A2, main 1-6, auxiliary 13-14"
+checked = false
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+name = "CONTACTOR-3P-1NC"
+text = "Contactor, 3 main contacts, auxiliary 1 NC"
+source = "IEC 60947-4-1 / EN 50012: coil A1-A2, main 1-6, auxiliary 21-22"
+checked = false
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+name = "CONTACTOR-3P-2NO2NC"
+text = "Contactor, 3 main contacts, auxiliary 2 NO + 2 NC"
+source = "IEC 60947-4-1 / EN 50012: coil A1-A2, main 1-6, auxiliary 13-14 21-22 31-32 43-44"
+checked = false
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_nc", pins = "31 32" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+name = "OVERLOAD-3P"
+text = "Thermal overload relay, 3 poles, auxiliary 1 NC + 1 NO"
+source = "IEC 60947-4-1: main 1-6, trip contacts NC 95-96 and NO 97-98"
+checked = false
+part = [
+  { symbol = "overload_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_nc", pins = "95 96" },
+  { symbol = "contact_no", pins = "97 98" },
+]

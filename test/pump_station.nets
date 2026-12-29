@@ -1,0 +1,24 @@
+# The circuit, one net a line: every labelled pin that must be joined, and no other.
+# Contacts of a contactor carry no label of their own in QElectroTech's list, so they are not named here.
+-Q0/2 -Q1/1 -Q2/1 -T1/L -K10/L1
+-Q0/4 -Q1/3 -Q2/3
+-Q0/6 -Q1/5 -Q2/5
+-X0:N/1 -X0:N/2 -T1/N -K10/L2
+-X0:PE/1 -X0:PE/2 -X1:PE/1 -X1:PE/2 -X2:PE/1 -X2:PE/2 -XS1/PE -XS2/PE -T1/PE -K10/PE
+-XP1/1 -M1/U1
+-XP1/2 -M1/V1
+-XP1/3 -M1/W1
+-XP1/PE -M1/PE
+-XP2/1 -M2/U1
+-XP2/2 -M2/V1
+-XP2/3 -M2/W1
+-XP2/PE -M2/PE
+-T1/+ -B1/13 -K10/VACVDC0 -K10/VACVDC1
+-T1/- -K10/DCCOM0 -XS1/C2 -XS2/C2
+-B1/14 -K10/I/0
+-K10/O/0 -QA1/A1
+-K10/O/1 -QA2/A1
+-QA1/A2 -XS1/C1
+-QA2/A2 -XS2/C1
+-XP1/C1 -XP1/C2
+-XP2/C1 -XP2/C2

@@ -1,0 +1,49 @@
+# Function above, label below: QElectroTech draws the table of contacts under the label.
+[coil]
+en = "Coil"
+de = "Spule"
+fr = "Bobine"
+folder = "coils"
+link = "master coil"
+pole = ["rect -14 -8 28 16", "line 0 -30 0 -8", "line 0 8 0 30"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-22, -12]
+function = [-24, -24]
+
+[coil_on_delay]
+en = "Coil, on-delay"
+de = "Spule, anzugsverzögert"
+fr = "Bobine, temporisation travail"
+folder = "coils"
+link = "master coil"
+pole = ["rect -14 -8 28 16", "rect -24 -8 10 16", "line -24 -8 -14 8", "line -24 8 -14 -8", "line 0 -30 0 -8", "line 0 8 0 30"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-32, -12]
+function = [-34, -24]
+
+[breaker]
+en = "Circuit breaker, thermal-magnetic"
+de = "Leistungsschalter, thermisch-magnetisch"
+fr = "Disjoncteur magnéto-thermique"
+folder = "protection"
+link = "master protection"
+poles = [1, 2, 3]
+pole = ["line 0 -30 0 -10", "line -3 -13 3 -7", "line -3 -7 3 -13",
+        "poly -7 -12 0 6 0 9 5 9 5 14 0 14 0 17", "arc -4 17 8 5 270 180", "line 0 22 0 30"]
+once = ["line -3.5 -3 {last-3.5} -3 dashed thin"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-15, -19]
+function = [-17, -4]
+
+[overload]
+en = "Thermal overload relay"
+de = "Thermisches Überlastrelais"
+fr = "Relais thermique"
+folder = "protection"
+link = "master protection"
+poles = [3]
+pole = ["poly 0 -30 0 -4 5 -4 5 4 0 4 0 30"]
+once = ["rect -10 -10 {last+20} 20"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-18, -19]
+function = [-20, -4]

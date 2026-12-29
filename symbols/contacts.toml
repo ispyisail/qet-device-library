@@ -1,0 +1,65 @@
+# Drawings, one function each. Units are QElectroTech pixels, 10 = one grid step.
+# Straight-through symbols run from y = -30 to y = 30 with the first pole at x = 0.
+#   line x1 y1 x2 y2 | poly x y x y ... | shape x y x y ... (closed) | rect x y w h
+#   circle x y r | arc x y w h start angle | text x y size words
+# A line may end in: thin, dashed, filled.
+# pole = drawn once for each pole, 20 apart; once = drawn once; pins = x y side, for each pole.
+# {last} is the x of the last pole.
+
+[contact_no]
+en = "Contact, NO"
+de = "Schließer"
+fr = "Contact à fermeture (NO)"
+folder = "contacts"
+link = "slave simple NO"
+pole = ["line 0 -30 0 -10", "poly -7 -10 0 10 0 30"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-15, -28]
+function = [-17, 7]
+
+[contact_nc]
+en = "Contact, NC"
+de = "Öffner"
+fr = "Contact à ouverture (NF)"
+folder = "contacts"
+link = "slave simple NC"
+pole = ["poly 0 -30 0 -9 7 -9", "poly 6 -12 0 10 0 30"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-15, -28]
+function = [-17, 7]
+
+[contact_co]
+en = "Contact, changeover"
+de = "Wechsler"
+fr = "Contact inverseur"
+folder = "contacts"
+link = "slave simple SW"
+pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30"]
+pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
+label = [-15, -28]
+function = [-17, 7]
+
+[contact_co_on_delay]
+en = "Contact, changeover, on-delay"
+de = "Wechsler, anzugsverzögert"
+fr = "Contact inverseur, temporisation travail"
+folder = "contacts"
+link = "slave delayOn SW"
+pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30",
+        "arc -20 -4 8 8 90 180", "line -19.9 -1 8.25 -1 thin", "line -19.9 1 6.75 1 thin"]
+pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
+label = [-28, -28]
+function = [-30, 7]
+
+[contact_main]
+en = "Main contact of a contactor"
+de = "Hauptkontakt eines Schützes"
+fr = "Contact principal de contacteur"
+folder = "contacts"
+link = "slave power NO"
+poles = [3]
+pole = ["line 0 -30 0 -10", "arc -3 -16 6 6 270 180", "poly -7 -10 0 10 0 30"]
+once = ["line -3.5 0 {last-3.5} 0 dashed thin"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-15, -28]
+function = [-17, 7]
