@@ -168,7 +168,7 @@ text = "Time relay, multifunction, with control input, 1 changeover contact"
 source = "ABB 2CDC111058D0201, CT-D range: supply A1-A2, control input Y1/B1, contact 15-16-18"
 checked = true
 part = [
-  { box = "timer_multi", title = "TIMER", kind = "coil", top = "A1 Y1/B1", bottom = "A2" },
+  { box = "timer_multi", name = "Time relay box, 3 terminals (A1 A2, control input Y1/B1)", title = "TIMER", kind = "coil", top = "A1 Y1/B1", bottom = "A2" },
   { symbol = "contact_co", pins = "15 16 18" },
 ]
 
@@ -178,7 +178,7 @@ text = "Phase monitoring relay, 1 changeover contact"
 source = "Depends on the product, compare with yours: L1 L2 L3, contact 11-12-14; others use 15-16-18"
 checked = true
 part = [
-  { box = "phase_monitor", title = "3~ U", kind = "coil", top = "L1 L2 L3", bottom = "" },
+  { box = "phase_monitor", name = "Phase monitoring relay box, 3 terminals (L1 L2 L3)", title = "3~ U", kind = "coil", top = "L1 L2 L3", bottom = "" },
   { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
 ]
 

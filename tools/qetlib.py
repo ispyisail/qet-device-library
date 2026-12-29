@@ -107,7 +107,7 @@ def box_symbol(type_name, part):
           [("sortie_digitale", a) for a in part.get("outputs", "").split()]
     kind = part.get("kind", "")
     text = part["title"] + ", " + type_name
-    return dict(name=part["box"], names={"en": f"Box: {part['title']} ({part['box']})"}, folder="boxes", shapes=shapes, pins=pins,
+    return dict(name=part["box"], names={"en": part.get("name", "")}, folder="boxes", shapes=shapes, pins=pins,
                 link=f"master {kind}" if kind else "simple", label=[x0 - 8, -29], function=[x0 - 10, -14],
                 ios=ios, table_x=x0 + width + 40, poles=1, file="types", made_from=text)
 
@@ -150,16 +150,15 @@ def library():
 def clear_of_table(syms, types):
     """QElectroTech centres the table of contacts under the label of the symbol that owns them. Where a type has
     such contacts, move the label left by about half that table, and the function text above the label.
-    Not for a coil: coils stand close together, and the table would cover the wire next to it. In a project,
-    let QElectroTech put the tables of the coils at the bottom of the sheet (see README.md)."""
+    Not for a coil, nor a box, which QElectroTech counts as a coil: coils stand close together, and the table would
+    cover the wire next to it. In a project, let QElectroTech put their tables at the bottom of the sheet (see README.md)."""
     for t in types:
         links = [syms[w.get("symbol") or w["box"]]["link"] for p in t["part"][1:] for w in ways_of(p)]
         if not any(l.startswith("slave") for l in links): continue
         for w in ways_of(t["part"][0]):
             s = syms[w.get("symbol") or w["box"]]
-            box = s["folder"] == "boxes"
-            if s.get("moved") or "label" not in s or s["link"] == "master plc" or (s["link"] == "master coil" and not box): continue
-            x, y = min(s["label"][0], left_edge(s) - (50 if box else 40)), s["label"][1]
+            if s.get("moved") or "label" not in s or s["link"] in ("master plc", "master coil"): continue
+            x, y = min(s["label"][0], left_edge(s) - 40), s["label"][1]
             s["label"], s["function"], s["moved"] = [x, y], [x - 2, y - 15], True
 
 
@@ -423,7 +422,7 @@ def rules(syms, types, makers):
             bad.append(f"type {t['name']}: pin {p} is there twice")
         links = [syms[(ways_of(p)[0]).get("symbol") or ways_of(p)[0]["box"]]["link"].split()[0] for p in t["part"]]
         if "slave" in links and links[0] != "master": bad.append(f"type {t['name']}: has contacts, but its first part is not a master")
-    drawings = {}
+    drawings, shown = {}, {}
     for n, s in syms.items():
         where = f"symbol {n}"
         for p in s["pins"]:
@@ -436,7 +435,13 @@ def rules(syms, types, makers):
         if key in drawings: bad.append(f"{where}: the same drawing as {drawings[key]}")
         drawings[key] = n
         if n not in used and not s.get("standalone"): bad.append(f"{where}: no device type needs it")
-        if not all(s["names"].get(k) for k in ("en",)): bad.append(f"{where}: no English name")
+        name = s["names"].get("en")
+        if not name: bad.append(f"{where}: no English name")
+        elif name in shown: bad.append(f"{where}: the same name as {shown[name]}")
+        shown[name] = n
+        count = re.search(r"(\d+) (?:supply )?terminals", name or "")
+        if s["folder"] == "boxes" and count and int(count[1]) != len(s["pins"]):
+            bad.append(f"{where}: its name says {count[1]} terminals, it has {len(s['pins'])}")
     return bad
 
 

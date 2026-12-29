@@ -42,5 +42,5 @@ text = "IO-Link device, port class A"
 source = "Beckhoff EP622x M12 table, port class A: 1 L+, 2 digital input or free, 3 L-, 4 C/Q"
 checked = true
 part = [
-  { box = "io_link_device", title = "IO-Link", top = "1", bottom = "4 2 3" },
+  { box = "io_link_device", name = "IO-Link device box, 4 terminals (1 to 4)", title = "IO-Link", top = "1", bottom = "4 2 3" },
 ]
