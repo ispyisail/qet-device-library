@@ -1,0 +1,21 @@
+[light_switch_2way]
+en = "Light switch, 2-way"
+de = "Lichtschalter, Wechselschaltung"
+fr = "Interrupteur va-et-vient"
+folder = "contacts"
+link = "simple"
+pole = ["line 0 30 0 10", "line 0 10 8 -10", "line 10 -30 10 -10", "poly -10 -30 -10 -10 -6 -10", "line -14 0 4 0 dashed", "line -14 -4 -14 4"]
+pins = ["0 30 s", "10 -30 n", "-10 -30 n"]
+label = [-32, -28]
+function = [-32, 7]
+
+[light_switch_intermediate]
+en = "Light switch, intermediate"
+de = "Lichtschalter, Kreuzschaltung"
+fr = "Interrupteur permutateur"
+folder = "contacts"
+link = "simple"
+pole = ["rect -10 -15 40 30", "line 0 -30 0 -15", "line 20 -30 20 -15", "line 0 15 0 30", "line 20 15 20 30", "line 0 -15 0 15", "line 20 -15 20 15", "line 0 -15 20 15 dashed", "line 20 -15 0 15 dashed"]
+pins = ["0 -30 n", "20 -30 n", "0 30 s", "20 30 s"]
+label = [-32, -28]
+function = [-32, 7]

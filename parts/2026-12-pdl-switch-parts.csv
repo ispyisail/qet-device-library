@@ -1,0 +1,59 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,cores,core_colors,section,ean,source
+PDL,3041VA-XW,"Light switch Iconic (30 series) 2-way, extra white",,,Light switches,230/240 V AC,10 AX,78,116,38,,,,,pdl.co.nz product page
+PDL,3042VA-XW,"Light switch Iconic (30 series) 2-way, 2 gang, extra white",,,Light switches,230/240 V AC,10 AX,78,116,38,,,,,pdl.co.nz product page
+PDL,3043VA-XW,"Light switch Iconic (30 series) 2-way, 3 gang, extra white",,,Light switches,230/240 V AC,10 AX,78,116,38,,,,,pdl.co.nz product page
+PDL,3044VA-XW,"Light switch Iconic (30 series) 2-way, 4 gang, extra white",,,Light switches,230/240 V AC,10 AX,78,116,38,,,,,pdl.co.nz product page
+PDL,PDL378M10L,"Light switch module, intermediate, LED ready",,SWITCH-INTERMEDIATE,Light switches,250 V AC,10 A,23,23,32,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL378M10PBI-VW,"Light switch module, push-button, intermediate, with LED, vivid white",,,Light switches,230/240 V AC,10 AX,22,22,42,,,,,pdl.co.nz product page
+PDL,PDL380M20DP,"Switch module, double pole, 1-way",,,Light switches,230/240 V AC,20 AX,23,23,32,,,,,pdl.co.nz product page
+PDL,PDL380M32-VW,"Switch module, 1-way, vivid white",,,Light switches,250 V AC,32 A,23,23,32,,,,,pdl.co.nz product page
+PDL,PDL381-VW,"Light switch Iconic 2-way, vivid white",,SWITCH-2WAY,Light switches,250 V AC,20 A,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL381GM10,"Light switch Iconic 2-way, with grid, without cover",,SWITCH-2WAY,Light switches,230/240 V AC,10 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL381L-VW,"Light switch Iconic 2-way, with LED, vivid white",,SWITCH-2WAY,Light switches,250 V AC,20 A/16 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL381M10PB-VW,"Light switch module, push-button, latching, with LED, vivid white",,,Light switches,230/240 V AC,10 A,22,22,42,,,,,pdl.co.nz product page
+PDL,PDL381M10PBM-VW,"Push-button module, bell press, with LED, vivid white",,,Light switches,230/240 V AC,10 A,22,22,42,,,,,pdl.co.nz product page
+PDL,PDL381M10PML-VW,"Push switch module, spring return, for bell or timer, LED ready, vivid white",,,Light switches,250 V AC,10 A,23,23,32,,,,,pdl.co.nz product page
+PDL,PDL381M20L,"Light switch module, 2-way, with LED",,SWITCH-2WAY,Light switches,250 V AC,20 A/16 AX,23,23,32,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL381VWP-VW,"Light switch Iconic 2-way, IP44, vivid white",,SWITCH-2WAY,Light switches,250 V AC,20 A/16 AX,82,124,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL382-VW,"Light switch Iconic 2-way, 2 gang, vivid white",,SWITCH-2WAY-2G,Light switches,250 V AC,20 A,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL382GM10,"Light switch Iconic 2-way, 2 gang, with grid, without cover",,SWITCH-2WAY-2G,Light switches,230/240 V AC,10 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL382L-VW,"Light switch Iconic 2-way, 2 gang, with LED, vivid white",,SWITCH-2WAY-2G,Light switches,250 V AC,20 A/16 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL382VWP-VW,"Light switch Iconic 2-way, 2 gang, IP44, vivid white",,SWITCH-2WAY-2G,Light switches,250 V AC,20 A/16 AX,82,124,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL383-VW,"Light switch Iconic 2-way, 3 gang, vivid white",,SWITCH-2WAY-3G,Light switches,250 V AC,20 A,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL383GM10,"Light switch Iconic 2-way, 3 gang, with grid, without cover",,SWITCH-2WAY-3G,Light switches,230/240 V AC,10 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL383L-VW,"Light switch Iconic 2-way, 3 gang, with LED, vivid white",,SWITCH-2WAY-3G,Light switches,250 V AC,20 A/16 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL383VWP-VW,"Light switch Iconic 2-way, 3 gang, IP44, vivid white",,SWITCH-2WAY-3G,Light switches,250 V AC,20 A/16 AX,82,124,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL384-VW,"Light switch Iconic 2-way, 4 gang, vivid white",,SWITCH-2WAY-4G,Light switches,250 V AC,20 A,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL384GM10,"Light switch Iconic 2-way, 4 gang, with grid, without cover",,SWITCH-2WAY-4G,Light switches,230/240 V AC,10 AX,78,120,39,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL384VWP-VW,"Light switch Iconic 2-way, 4 gang, IP44, vivid white",,SWITCH-2WAY-4G,Light switches,250 V AC,20 A/16 AX,82,124,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDL387M3T-VW,"Switch module, 3 positions, vivid white",,,Light switches,250 V AC,10 A,23,23,50,,,,,pdl.co.nz product page
+PDL,PDL387M4R,"Rotary switch module, 4 positions",,,Light switches,230/240 V AC,10 A,,,,,,,,pdl.co.nz product page
+PDL,PDL56SS10LE,"Sunset switch 56 Series, light sensor, IP66, without enclosure, grey and opal",,,Light switches,230/240 V AC,10 A,95,95,43,,,,,pdl.co.nz product page
+PDL,PDL56SS10WE,"Sunset switch 56 Series, light sensor, IP66, with enclosure, grey and opal",,,Light switches,230/240 V AC,10 A,95,95,43,,,,,pdl.co.nz product page
+PDL,PDL56SW1102ILEGY,"Rotary light switch 56 Series, intermediate, IP66, without enclosure, grey",,,Light switches,240 V AC,10 A,95,95,49,,,,,pdl.co.nz product page
+PDL,PDL56SW1102ILERO,"Rotary light switch 56 Series, intermediate, IP66, without enclosure, orange",,,Light switches,240 V AC,10 A,95,95,49,,,,,pdl.co.nz product page
+PDL,PDL56SW1102ILERW,"Rotary light switch 56 Series, intermediate, IP66, without enclosure, white",,,Light switches,240 V AC,10 A,95,95,49,,,,,pdl.co.nz product page
+PDL,PDL56SW1102LECG,"Rotary light switch 56 Series, 2-way, IP66, without enclosure, chemical resistant grey",,,Light switches,250 V AC,10 A,95,95,62,,,,,pdl.co.nz product page
+PDL,PDL56SW1102LEGY,"Rotary light switch 56 Series, 2-way, IP66, without enclosure, grey",,,Light switches,240 V AC,10 A,95,95,49,,,,,pdl.co.nz product page
+PDL,PDL56SW1102LERO,"Rotary light switch 56 Series, 2-way, IP66, without enclosure, orange",,,Light switches,240 V AC,10 A,95,95,49,,,,,pdl.co.nz product page
+PDL,PDL56SW1102LERW,"Rotary light switch 56 Series, 2-way, IP66, without enclosure, white",,,Light switches,240 V AC,10 A,95,95,49,,,,,pdl.co.nz product page
+PDL,PDLE381-AG,"Light switch Iconic Essence 2-way, ash grey",,SWITCH-2WAY,Light switches,230/240 V AC,20 A/16 AX,,,,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE381-AW,"Light switch Iconic Essence 2-way, arctic white",,SWITCH-2WAY,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE382-AG,"Light switch Iconic Essence 2-way, 2 gang, ash grey",,SWITCH-2WAY-2G,Light switches,230/240 V AC,20 A/16 AX,,,,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE382-AW,"Light switch Iconic Essence 2-way, 2 gang, arctic white",,SWITCH-2WAY-2G,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE383-AG,"Light switch Iconic Essence 2-way, 3 gang, ash grey",,SWITCH-2WAY-3G,Light switches,230/240 V AC,20 A/16 AX,,,,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE383-AW,"Light switch Iconic Essence 2-way, 3 gang, arctic white",,SWITCH-2WAY-3G,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE384-AG,"Light switch Iconic Essence 2-way, 4 gang, ash grey",,SWITCH-2WAY-4G,Light switches,230/240 V AC,20 A/16 AX,,,,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLE384-AW,"Light switch Iconic Essence 2-way, 4 gang, arctic white",,SWITCH-2WAY-4G,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS381-CE,"Light switch Iconic Styl 2-way, crowne",,SWITCH-2WAY,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS381-SH,"Light switch Iconic Styl 2-way, silver shadow",,SWITCH-2WAY,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS381-SV,"Light switch Iconic Styl 2-way, silver",,SWITCH-2WAY,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS382-CE,"Light switch Iconic Styl 2-way, 2 gang, crowne",,SWITCH-2WAY-2G,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS382-SH,"Light switch Iconic Styl 2-way, 2 gang, silver shadow",,SWITCH-2WAY-2G,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS382-SV,"Light switch Iconic Styl 2-way, 2 gang, silver",,SWITCH-2WAY-2G,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS383-CE,"Light switch Iconic Styl 2-way, 3 gang, crowne",,SWITCH-2WAY-3G,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS383-SH,"Light switch Iconic Styl 2-way, 3 gang, silver shadow",,SWITCH-2WAY-3G,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS383-SV,"Light switch Iconic Styl 2-way, 3 gang, silver",,SWITCH-2WAY-3G,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS384-CE,"Light switch Iconic Styl 2-way, 4 gang, crowne",,SWITCH-2WAY-4G,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS384-SH,"Light switch Iconic Styl 2-way, 4 gang, silver shadow",,SWITCH-2WAY-4G,Light switches,230/240 V AC,20 A/16 AX,85,131,40,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
+PDL,PDLS384-SV,"Light switch Iconic Styl 2-way, 4 gang, silver",,SWITCH-2WAY-4G,Light switches,230/240 V AC,20 A/16 AX,82,126,39.5,,,,,"pdl.co.nz product page; PDL pocket book 2020, page 230 (Iconic wiring)"
