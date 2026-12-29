@@ -66,6 +66,19 @@ pins = ["0 -30 n", "0 30 s"]
 label = [-32, -19]
 function = [-34, -4]
 
+[level_switch_co]
+en = "Level switch, changeover"
+de = "Niveauschalter, Wechsler"
+fr = "Détecteur de niveau, inverseur"
+folder = "operators"
+link = "simple"
+pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30",
+        "arc -24 -4.5 12 7 200 140", "arc -24 -2.5 12 7 20 140",
+        "line -18 -6 -18 -2.5", "line -12 0 7.5 0 dashed thin"]
+pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
+label = [-32, -19]
+function = [-34, -4]
+
 [selector_key_no]
 en = "Key switch, 2 positions, NO"
 de = "Schlüsselschalter, 2 Stellungen, Schließer"

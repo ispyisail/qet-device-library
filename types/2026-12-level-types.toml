@@ -1,0 +1,90 @@
+[[type]]
+checked = true
+name = "VOLTAGE-MONITOR-1CO"
+text = "Voltage monitoring relay, 1-phase, 1 changeover contact"
+source = "Finder 70 series data sheet S70EN, V-2026, page 15, wiring diagram 70.11: L N, contact 11-12-14"
+part = [
+  { box = "voltage_monitor", name = "Voltage monitoring relay box, 2 terminals (L N)", title = "U", kind = "coil", top = "L N", bottom = "" },
+  { symbol = "contact_co", pins = "11 12 14" },
+]
+
+[[type]]
+checked = true
+name = "PHASE-MONITOR-2CO-11"
+text = "Phase monitoring relay, 2 changeover contacts from 11"
+source = "Finder 70 series data sheet S70EN, V-2026, page 15, wiring diagram 70.62: L1 L2 L3, contacts 11-12-14 and 21-22-24"
+part = [
+  { symbol = "phase_monitor", pins = "L1 L2 L3" },
+  { symbol = "contact_co", pins = "11 12 14" },
+  { symbol = "contact_co", pins = "21 22 24" },
+]
+
+[[type]]
+checked = true
+name = "PHASE-MONITOR-N-1CO"
+text = "Phase monitoring relay with neutral, 1 changeover contact"
+source = "Finder 70 series data sheet S70EN, V-2026, page 15, wiring diagram 70.41: L1 L2 L3 N, contact 11-12-14; the neutral may be left open"
+part = [
+  { symbol = "phase_monitor_n", pins = "L1 L2 L3 N" },
+  { symbol = "contact_co", pins = "11 12 14" },
+]
+
+[[type]]
+checked = true
+name = "PHASE-MONITOR-N-2CO-11"
+text = "Phase monitoring relay with neutral, 2 changeover contacts from 11"
+source = "Finder 70 series data sheet S70EN, V-2026, page 15, wiring diagram 70.42: N L1 L2 L3 (printed L1/R L2/S L3/T), contacts 11-12-14 and 21-22-24"
+part = [
+  { symbol = "phase_monitor_n", pins = "L1 L2 L3 N" },
+  { symbol = "contact_co", pins = "11 12 14" },
+  { symbol = "contact_co", pins = "21 22 24" },
+]
+
+[[type]]
+checked = true
+name = "LEVEL-RELAY-1CO"
+text = "Level control relay for electrodes, 1 changeover contact"
+source = "Finder 72 series data sheet, VII-2025, page 3 and 4, wiring diagrams 72.01 and 72.51: supply A1-A2, electrodes B1 (max) B2 (min) B3 (common), contact 11-12-14"
+part = [
+  { box = "level_relay", name = "Level control relay box, 5 terminals (A1 A2, B1 B2 B3)", title = "LEVEL", kind = "coil", top = "A1 B1 B2 B3", bottom = "A2" },
+  { symbol = "contact_co", pins = "11 12 14" },
+]
+
+[[type]]
+checked = true
+name = "LEVEL-RELAY-LINK-1CO"
+text = "Level control relay for electrodes, function by a link, 1 changeover contact"
+source = "Finder 72 series data sheet, VII-2025, page 3, wiring diagram 72.11: supply A1-A2, electrodes B1 (max) B2 (min) B3 (common), link Z1-Z2 for emptying, contact 11-12-14"
+part = [
+  { box = "level_relay_link", name = "Level control relay box, 7 terminals (A1 A2, B1 B2 B3, Z1 Z2)", title = "LEVEL", kind = "coil", top = "A1 B1 B2 B3", bottom = "A2 Z1 Z2" },
+  { symbol = "contact_co", pins = "11 12 14" },
+]
+
+[[type]]
+checked = true
+name = "PUMP-ALTERNATING-2NO"
+text = "Alternating relay for two pumps, 2 NO"
+source = "Finder 72 series data sheet, VII-2025, page 5 and 14, wiring diagram 72.42: supply A1-A2, control signals B1-B2 and B3-B2 (B2 is the common), contacts 11-14 and 21-24"
+part = [
+  { box = "pump_alternating", name = "Alternating relay box, 5 terminals (A1 A2, B1 B2 B3)", title = "1 <> 2", kind = "coil", top = "A1 B1 B2 B3", bottom = "A2" },
+  { symbol = "contact_no", pins = "11 14" },
+  { symbol = "contact_no", pins = "21 24" },
+]
+
+[[type]]
+checked = true
+name = "LEVEL-SWITCH-1CO"
+text = "Float switch with cable, common brown"
+source = "Finder 72 series data sheet, VII-2025, page 22: brown-black closes when the float is up, brown-blue closes when it is down. Wire colours, no terminal numbers"
+part = [
+  { symbol = "level_switch_co", pins = "BN BU BK" },
+]
+
+[[type]]
+checked = true
+name = "LEVEL-SWITCH-1CO-BK"
+text = "Float switch with cable, common black"
+source = "Finder 72 series data sheet, VII-2025, page 23, type 72.C1: black-brown closes when the float is up, black-blue (or grey) closes when it is down. Wire colours, no terminal numbers; the earth wire is not drawn"
+part = [
+  { symbol = "level_switch_co", pins = "BK BU BN" },
+]
