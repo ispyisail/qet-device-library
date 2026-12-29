@@ -62,6 +62,8 @@ cable, cores, core colours and section are optional. Column names may be those Q
 waits in `review/<batch>/` with a page to look at; what does not is held there with the reason. `inbox/` and `review/`
 stay on your computer.
 
+To send your additions or corrections to this library, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Test
     python3 tools/qetlib.py build && python3 tools/qetlib.py check
     python3 test/batches.py
