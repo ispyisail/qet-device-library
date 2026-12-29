@@ -1,0 +1,89 @@
+[[type]]
+checked = true
+name = "SOCKET-3P"
+text = "Socket outlet or connector, 3 pins"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function"
+part = [
+  { symbol = "socket_3p", pins = "L N PE" },
+]
+
+[[type]]
+checked = true
+name = "PLUG-3P"
+text = "Plug or appliance inlet, 3 pins"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function"
+part = [
+  { symbol = "plug_3p", pins = "L N PE" },
+]
+
+[[type]]
+checked = true
+name = "SOCKET-4P"
+text = "Socket outlet or connector, 4 pins"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function"
+part = [
+  { symbol = "socket_4p", pins = "L1 L2 L3 PE" },
+]
+
+[[type]]
+checked = true
+name = "PLUG-4P"
+text = "Plug or appliance inlet, 4 pins"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function"
+part = [
+  { symbol = "plug_4p", pins = "L1 L2 L3 PE" },
+]
+
+[[type]]
+checked = true
+name = "SOCKET-5P"
+text = "Socket outlet or connector, 5 pins"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function"
+part = [
+  { symbol = "socket_5p", pins = "L1 L2 L3 N PE" },
+]
+
+[[type]]
+checked = true
+name = "PLUG-5P"
+text = "Plug or appliance inlet, 5 pins"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function"
+part = [
+  { symbol = "plug_5p", pins = "L1 L2 L3 N PE" },
+]
+
+[[type]]
+checked = true
+name = "SOCKET-SWITCHED-3P-1"
+text = "Switched socket outlet, 3 pins, 1-pole switch"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function. Which poles the switch breaks: the number of poles on the PDL product page, phases first"
+part = [
+  { symbol = "socket_switched_3p_1", pins = "L N PE" },
+]
+
+[[type]]
+checked = true
+name = "SOCKET-SWITCHED-3P-2"
+text = "Switched socket outlet, 3 pins, 2-pole switch"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function. Which poles the switch breaks: the number of poles on the PDL product page, phases first"
+part = [
+  { symbol = "socket_switched_3p_2", pins = "L N PE" },
+]
+
+[[type]]
+checked = true
+name = "SOCKET-SWITCHED-4P"
+text = "Switched socket outlet, 4 pins, 3-pole switch"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function. Which poles the switch breaks: the number of poles on the PDL product page, phases first"
+part = [
+  { symbol = "socket_switched_4p", pins = "L1 L2 L3 PE" },
+]
+
+[[type]]
+checked = true
+name = "SOCKET-SWITCHED-5P"
+text = "Switched socket outlet, 5 pins, 3-pole switch"
+source = "Clipsal industrial switchgear catalogue, pages 41 and 42: 3 pins are 1P+N+E, 4 pins 3P+E, 5 pins 3P+N+E. The marking on the terminals is not shown there: L, N and PE are names by function. Which poles the switch breaks: the number of poles on the PDL product page, phases first"
+part = [
+  { symbol = "socket_switched_5p", pins = "L1 L2 L3 N PE" },
+]
