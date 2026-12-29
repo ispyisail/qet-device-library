@@ -45,11 +45,11 @@ de = "Wechsler, anzugsverzögert"
 fr = "Contact inverseur, temporisation travail"
 folder = "contacts"
 link = "slave delayOn SW"
-pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30",
-        "arc -20 -4 8 8 90 180", "line -19.9 -1 8.25 -1 thin", "line -19.9 1 6.75 1 thin"]
-pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
-label = [-28, -28]
-function = [-30, 7]
+pole = ["poly -20 -30 -20 -8 -12 -8", "line 0 -30 0 -10", "poly -15 -10 0 10 0 30",
+        "arc -32 -4 8 8 90 180", "line -31.9 -1 -8.25 -1 thin", "line -31.9 1 -6.75 1 thin"]
+pins = ["0 30 s Common", "-20 -30 n Nc", "0 -30 n No"]
+label = [-40, -28]
+function = [-42, 7]
 
 [contact_main]
 en = "Main contact of a contactor"
@@ -70,11 +70,11 @@ de = "Wechsler, abfallverzögert"
 fr = "Contact inverseur, temporisation repos"
 folder = "contacts"
 link = "slave delayOff SW"
-pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30",
-        "arc -24 -4 8 8 270 180", "line -16.1 -1 8.25 -1 thin", "line -16.1 1 6.75 1 thin"]
-pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
-label = [-28, -28]
-function = [-30, 7]
+pole = ["poly -20 -30 -20 -8 -12 -8", "line 0 -30 0 -10", "poly -15 -10 0 10 0 30",
+        "arc -36 -4 8 8 270 180", "line -28.1 -1 -8.25 -1 thin", "line -28.1 1 -6.75 1 thin"]
+pins = ["0 30 s Common", "-20 -30 n Nc", "0 -30 n No"]
+label = [-40, -28]
+function = [-42, 7]
 
 [contact_no_off_delay]
 en = "Contact, NO, off-delay"
