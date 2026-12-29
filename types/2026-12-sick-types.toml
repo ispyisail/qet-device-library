@@ -1,0 +1,212 @@
+[[type]]
+checked = true
+name = "LIGHT-CURTAIN-TX-M12-5"
+text = "Safety light curtain, sender, M12, 5-pin"
+source = "SICK deTec4 operating instructions 8021645, pages 144 and 145: 1 +24 V, 2 In2, 3 0 V, 4 In1, 5 sender communication"
+part = [
+  { box = "light_curtain_tx_5", name = "Light curtain sender box, 5 terminals", title = "SENDER", kind = "coil", top = "1 2 3 4 5", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "LIGHT-CURTAIN-RX-M12-5"
+text = "Safety light curtain, receiver, M12, 5-pin"
+source = "SICK deTec4 operating instructions 8021645, pages 144 and 145: 1 +24 V, 2 OSSD1, 3 0 V, 4 OSSD2, 5 sender communication"
+part = [
+  { box = "light_curtain_rx_5", name = "Light curtain receiver box, 5 terminals", title = "RECEIVER", kind = "coil", top = "1 2 3 4 5", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "LIGHT-CURTAIN-TX-M12-8"
+text = "Safety light curtain, sender, M12, 8-pin"
+source = "SICK deTec4 operating instructions 8021645, pages 144 and 145: 2 +24 V, 5 In2, 6 In1, 7 0 V, 8 sender communication; 1, 3 and 4 not used"
+part = [
+  { symbol = "light_curtain_tx_5", pins = "2 5 6 7 8" },
+]
+
+[[type]]
+checked = true
+name = "LIGHT-CURTAIN-RX-M12-8"
+text = "Safety light curtain, receiver, M12, 8-pin"
+source = "SICK deTec4 operating instructions 8021645, pages 144 and 145: 1 In3 reset, 2 +24 V, 3 ADO, 4 In4 EDM, 5 OSSD1, 6 OSSD2, 7 0 V, 8 sender communication"
+part = [
+  { box = "light_curtain_rx8_8", name = "Light curtain receiver box, 8 terminals", title = "RECEIVER", kind = "coil", top = "1 2 4 7 8", bottom = "3 5 6" },
+]
+
+[[type]]
+checked = true
+name = "SCANNER-M12-8"
+text = "Safety laser scanner, M12, 8-pin"
+source = "SICK microScan3 Core I/O operating instructions 8016346, page 76: 1 +24 V, 2 OSSD 1.A, 3 0 V, 4 OSSD 1.B, 5 to 7 universal I/O 1 to 3, 8 functional earth"
+part = [
+  { box = "scanner_m12_8", name = "Laser scanner box, 8 terminals", title = "SCANNER", kind = "coil", top = "1 3 8", bottom = "2 4 5 6 7" },
+]
+
+[[type]]
+checked = true
+name = "SCANNER-S300"
+text = "Safety laser scanner S300, system plug"
+source = "SICK S300 operating instructions 8010948, pages 67 and 68: 1 +24 V, 2 0 V, 3 OSSD1, 4 OSSD2, 5 reset, 6 EDM, 17 and 18 EFI; uses of the rest depend on the variant"
+part = [
+  { box = "scanner_s300_25", name = "Laser scanner box, 25 terminals", title = "SCANNER", kind = "coil", top = "FE 1 2 3 4 5 6 7 8 9 10 11 12", bottom = "13 14 15 16 17 18 19 20 21 22 23 24" },
+]
+
+[[type]]
+checked = true
+name = "TRANSPONDER-SW-M12-5"
+text = "Transponder safety switch, M12, 5-pin"
+source = "SICK STR1 operating instructions 8025890, page 22: 1 +24 V, 2 OSSD 1, 3 0 V, 4 OSSD 2, 5 signal output"
+part = [
+  { box = "transponder_sw_5", name = "Transponder switch box, 5 terminals", title = "SAFE", kind = "coil", top = "1 3", bottom = "2 4 5" },
+]
+
+[[type]]
+checked = true
+name = "LOCK-SW-M12-8"
+text = "Safety locking switch, M12, 8-pin"
+source = "SICK TR10 Lock operating instructions 8019972, pages 23 and 24: 1 signal output, 2 +24 V, 3 lock input, 4 In 2, 5 OSSD 1, 6 OSSD 2, 7 0 V, 8 In 1"
+part = [
+  { box = "lock_sw_8", name = "Locking switch box, 8 terminals", title = "SAFE LOCK", kind = "coil", top = "2 3 4 7 8", bottom = "1 5 6" },
+]
+
+[[type]]
+checked = true
+name = "LOCK-SW-CABLE"
+text = "Safety locking switch, cable"
+source = "SICK TR10 Lock operating instructions 8019972, page 24: BN +24 V, GN lock input, YE In 2, BU 0 V, RD In 1, WH signal output, GY OSSD 1, PK OSSD 2"
+part = [
+  { symbol = "lock_sw_8", pins = "BN GN YE BU RD WH GY PK" },
+]
+
+[[type]]
+checked = true
+name = "MAGNET-SW-2NO-M8"
+text = "Magnetic safety switch, 2 NO, M8 plug"
+source = "SICK RE1, RE2 operating instructions 8022551, page 8: 1-2 and 3-4"
+part = [
+  { symbol = "limit_no", pins = "1 2" },
+  { symbol = "contact_no", pins = "3 4" },
+]
+
+[[type]]
+checked = true
+name = "MAGNET-SW-2NO-CABLE"
+text = "Magnetic safety switch, 2 NO, cable"
+source = "SICK RE1, RE2 operating instructions 8022551, page 8: BN-WH and BU-BK"
+part = [
+  { symbol = "limit_no", pins = "BN WH" },
+  { symbol = "contact_no", pins = "BU BK" },
+]
+
+[[type]]
+checked = true
+name = "MAGNET-SW-3NO-CABLE"
+text = "Magnetic safety switch, 2 NO + 1 NO signal, cable"
+source = "SICK RE1, RE2 operating instructions 8022551, page 9: BN-WH and BU-BK safe, PK-GY signal with LED"
+part = [
+  { symbol = "limit_no", pins = "BN WH" },
+  { symbol = "contact_no", pins = "BU BK" },
+  { symbol = "contact_no", pins = "PK GY" },
+]
+
+[[type]]
+checked = true
+name = "MAGNET-SW-3NO-M12"
+text = "Magnetic safety switch, 2 NO + 1 NO signal, M12, 8-pin"
+source = "SICK RE1, RE2 operating instructions 8022551, page 9: 7-1 and 4-6 safe, 5-8 signal with LED"
+part = [
+  { symbol = "limit_no", pins = "7 1" },
+  { symbol = "contact_no", pins = "4 6" },
+  { symbol = "contact_no", pins = "5 8" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-CPU0"
+text = "Safety controller, main module"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 51: A1 24 V, A2 GND, on the system plug"
+part = [
+  { box = "safety_cpu_2", name = "Safety controller CPU box, 2 terminals", title = "CPU", kind = "coil", top = "A1", bottom = "A2" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-CPU1"
+text = "Safety controller, main module with EFI"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 53: A1, A2 and EFI terminals as printed"
+part = [
+  { box = "safety_cpu_efi_6", name = "Safety controller CPU box, 6 terminals", title = "SAFETY CPU", kind = "coil", top = "A1 A2", bottom = "EFI1_A EFI1_B EFI2_A EFI2_B" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-CPU3"
+text = "Safety controller, main module with EFI and Flexi Line"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 55: EFI and Line terminals; PRE and NEXT are Line_PRE and Line_NEXT"
+part = [
+  { box = "safety_cpu_line_10", name = "Safety controller CPU box, 10 terminals", title = "SAFETY CPU", kind = "coil", top = "A1 A2 PRE_A PRE_B NEXT_A NEXT_B", bottom = "EFI1_A EFI1_B EFI2_A EFI2_B" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-XTIO"
+text = "Safety controller, 8 safe inputs, 4 safe outputs"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 55: X1 and X2 test outputs"
+part = [
+  { box = "safety_xtio_16", name = "Safety I/O module box, 16 terminals", title = "SAFETY I/O", kind = "coil", top = "A1 X1 X2 I1 I2 I3 I4 I5 I6 I7 I8", bottom = "A2 Q1 Q2 Q3 Q4" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-XTDI"
+text = "Safety controller, 8 safe inputs"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 56: X1 to X8 test outputs"
+part = [
+  { box = "safety_xtdi_16", name = "Safety input module box, 16 terminals", title = "SAFETY INPUTS", kind = "coil", top = "I1 I2 I3 I4 I5 I6 I7 I8", bottom = "X1 X2 X3 X4 X5 X6 X7 X8" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-XTDS"
+text = "Safety controller, 8 safe inputs, non-safe outputs"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 57: XY1 and XY2 test or non-safe outputs, Y3 to Y6 non-safe outputs"
+part = [
+  { box = "safety_xtds_16", name = "Safety input module with outputs box, 16 terminals", title = "SAFETY I/O", kind = "coil", top = "A1 I1 I2 I3 I4 I5 I6 I7 I8", bottom = "A2 XY1 XY2 Y3 Y4 Y5 Y6" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-STIO"
+text = "Safety controller, non-safe inputs and outputs"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 58: IY7 and IY8 input or output"
+part = [
+  { box = "nonsafe_stio_16", name = "Non-safe I/O module box, 16 terminals", title = "I/O", kind = "coil", top = "A1 I1 I2 I3 I4 I5 I6 IY7 IY8", bottom = "A2 Y1 Y2 Y3 Y4 Y5 Y6" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-2RO"
+text = "Safety relay module, 2 NO"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 74: B1 control, 13-14 and 23-24, feedback Y1-Y2 NC, Y14 signal"
+part = [
+  { box = "safety_relay_ro_2", name = "Safety relay module box, 2 terminals", title = "SAFE", kind = "coil", top = "B1", bottom = "Y14" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_nc", pins = "Y1 Y2" },
+]
+
+[[type]]
+checked = true
+name = "FLEXI-4RO"
+text = "Safety relay module, 4 NO"
+source = "SICK Flexi Soft hardware operating instructions 8012478, page 74: B1 and B2 control, 13-14 to 43-44, feedback Y1-Y2 and Y3-Y4 NC, Y14 and Y24 signals"
+part = [
+  { symbol = "safety_relay_x1x2", pins = "B1 B2 Y14 Y24" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_no", pins = "43 44" },
+  { symbol = "contact_nc", pins = "Y1 Y2" },
+  { symbol = "contact_nc", pins = "Y3 Y4" },
+]
