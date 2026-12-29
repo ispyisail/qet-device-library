@@ -74,7 +74,7 @@ contacts stand further left, so their tables fit under the label.
 ## Licence
 The same as QElectroTech's:
 
-- Symbols and device types (`symbols/`, `types/`, and the files built from them): the terms of
+- Symbols, device types and parts (`symbols/`, `types/`, `parts/`, and the files built from them): the terms of
   QElectroTech's own symbol collection, in `ELEMENTS.LICENSE`. Free to use in any drawing;
   CC BY 3.0 when passed on outside a drawing.
 - Programs (`tools/`, `test/`): GNU GPL, version 2 or later, in `LICENSE`.
