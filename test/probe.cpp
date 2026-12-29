@@ -106,7 +106,7 @@ public:
 int main(int argc, char **argv)
 {
 	QApplication app(argc, argv);
-	QCoreApplication::setOrganizationName("qet-library-test");
+	QCoreApplication::setOrganizationName("qet-device-library-test");
 	QCoreApplication::setApplicationName("probe");
 	const QStringList args = app.arguments();
 	if (args.size() != 5) { qCritical("usage: probe <types> <elements> <script.js> <empty.qet>"); return 2; }

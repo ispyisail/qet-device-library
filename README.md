@@ -1,4 +1,6 @@
-# QElectroTech symbol and device type library (pilot)
+# qet-device-library
+
+A symbol and device type library for [QElectroTech](https://qelectrotech.org).
 
 Few symbols, many device types. A symbol is only a drawing. A device type is a table: which
 symbols a device has and what its pins are called. A new device normally needs no new drawing.
@@ -7,6 +9,27 @@ symbols a device has and what its pins are called. A new device normally needs n
 - `symbols/`: the drawings.
 - `tools/qetlib.py`: `build` writes QElectroTech's files to `build/`, `check` tests the rules.
 - `test/`: QElectroTech places every part of every type, then draws a pump station from them.
+
+## Install
+You need Python 3.11 or later, and a QElectroTech with device types and the fixes below. Close QElectroTech, then:
+
+    python3 tools/qetlib.py build
+
+On Linux, copy what is in `build/elements/` to `~/.local/share/QElectroTech/QElectroTech/elements-company/`
+and what is in `build/devicetypes/` to `~/.config/QElectroTech/QElectroTech/devicetypes/`. The symbols are then in
+QElectroTech under Company collection > QET device library.
+
+To use a device: place its first symbol, type its label and its device type (Parts tab) in its properties, and
+press "Set this symbol from the device type...". The Device Navigator then lists its other parts as free;
+double-click one to place it.
+
+These fixes are waiting to be merged into QElectroTech:
+- [#2341](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2341): needed. Some symbols get another
+  symbol's drawing without it.
+- [#2342](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2342): needed. A symbol whose pins already
+  match does not take its type without it.
+- [#2343](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2343): without it, apply the label before you
+  press "Set this symbol from the device type...", or it is lost.
 
 ## Rules
 1. No symbol carries a maker's name.
@@ -19,17 +42,12 @@ symbols a device has and what its pins are called. A new device normally needs n
     python3 test/build_probe.py <QElectroTech build folder> <probe>
     python3 test/run.py --build <QElectroTech build folder> --probe <probe> --out <folder>
 
-The pilot needs two QElectroTech fixes:
-[#2341](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2341) (some symbols got another
-symbol's drawing) and [#2342](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2342)
-(a symbol whose pins already match did not take its type).
-
 ## Contact tables
 
 In the project's cross-reference settings, put the tables of the coils at the bottom of the sheet. Relay, drive
-and soft starter boxes follow the same setting. Under the label
-(QElectroTech's own choice when nothing is set) the table lies over the coil, the box or the wire next to it. The labels of
-breakers, overloads and switches with extra contacts stand further left, so their tables fit under the label.
+and soft starter boxes follow the same setting. Under the label (QElectroTech's own choice when nothing is set) the
+table lies over the coil, the box or the wire next to it. The labels of breakers, overloads and switches with extra
+contacts stand further left, so their tables fit under the label.
 
 ## Licence
 The same as QElectroTech's:

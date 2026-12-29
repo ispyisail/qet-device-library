@@ -1,4 +1,4 @@
-<project title="qet-library test" version="0.100.0">
+<project title="qet-device-library test" version="0.100.0">
     <properties/>
     <newdiagrams>
         <border cols="26" colsize="60" rows="9" rowsize="80" displaycols="true" displayrows="true"/>

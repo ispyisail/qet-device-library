@@ -4,7 +4,7 @@
 var SHEETS = ["400 V feeder", "Motor starter 1", "Motor starter 2", "24 V supply and PLC"];
 for (var s = 1; s < SHEETS.length; s++) qet.addFolio();
 SHEETS.forEach((t, i) => qet.setFolioTitle(i, t));
-var C = "company://qet_library/";
+var C = "company://qet_device_library/";
 
 function put(sheet, symbol, x, y, what) {                        // a symbol that is no device
     var id = qet.addElement(sheet, C + symbol + ".elmt", x, y);

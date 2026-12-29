@@ -14,11 +14,11 @@ from xml.sax.saxutils import escape, quoteattr
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build"
-COLLECTION = "qet_library"                     # the folder in QElectroTech's company collection
+COLLECTION = "qet_device_library"                     # the folder in QElectroTech's company collection
 LOCATION = f"company://{COLLECTION}/"
 NAMESPACE = uuid.UUID("7c1f0a4e-3c1b-5d0e-9a55-0d9a3f6f2b10")
 PITCH = 20                                     # between two poles
-INFO = "Author: The qet-library contributors\nLicense: see ELEMENTS.LICENSE (CC BY 3.0; free to use in any drawing)"
+INFO = "Author: The qet-device-library contributors\nLicense: see ELEMENTS.LICENSE (CC BY 3.0; free to use in any drawing)"
 FOLDERS = {"contacts": "Contacts", "coils": "Coils", "protection": "Protection", "operators": "Operators, lamps and sensors",
            "power": "Power", "connections": "Terminals and connectors", "plc": "PLC", "sheet_references": "Sheet references",
            "boxes": "Boxes (made from the device types)"}
@@ -349,12 +349,12 @@ def page(syms, types, all_syms=None):
         for part in t["part"]:
             for w in ways_of(part):
                 used.setdefault(w.get("symbol") or w["box"], set()).add(t["name"])
-    out = ['<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>QET library</title>',
+    out = ['<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>QET device library</title>',
            '<style>body{font:15px/1.45 system-ui,sans-serif;margin:2rem auto;max-width:70rem;padding:0 1rem;color:#1c2126;background:#fff}'
            'h1{font-size:1.6rem}h2{margin-top:2.5rem}.t{border-top:1px solid #ccd2d8;padding:.8rem 0}.t h3{margin:0;font-size:1rem}.t p{margin:.1rem 0;color:#56606a}'
            '.row{display:flex;flex-wrap:wrap;gap:1.8rem;align-items:flex-end}figure{margin:.4rem 0;text-align:center}figcaption{font-size:.78rem;color:#56606a;max-width:11rem}'
            '@media(prefers-color-scheme:dark){body{background:#15181b;color:#e4e8eb}.t p,figcaption{color:#a3adb6}.t{border-color:#3a4249}}</style>',
-           f'<h1>QET library</h1><p>{len(types)} device types drawn with {len(syms)} symbols. {sum(t["checked"] for t in types)} of {len(types)} types have pin names a person has checked.</p>']
+           f'<h1>QET device library</h1><p>{len(types)} device types drawn with {len(syms)} symbols. {sum(t["checked"] for t in types)} of {len(types)} types have pin names a person has checked.</p>']
     out.append('<h2>Symbols</h2><div class="row">')
     for number, (n, s) in enumerate(syms.items(), 1):
         who = len(used.get(n, ()))
@@ -377,7 +377,7 @@ def build():
     def directory(path, name):
         path.mkdir(parents=True, exist_ok=True)
         (path / "qet_directory").write_text(f'<qet-directory>\n    <names>\n        <name lang="en">{escape(name)}</name>\n    </names>\n</qet-directory>\n', encoding="utf-8")
-    directory(base, "QET library")
+    directory(base, "QET device library")
     for s in syms.values():
         if not (base / s["folder"]).exists():
             directory(base / s["folder"], FOLDERS[s["folder"]])
