@@ -1,0 +1,35 @@
+[[type]]
+checked = true
+name = "CONNECTOR-PLUG-4"
+text = "Data connector, plug, 4 contacts"
+source = "Contacts by number: the 4 contacts of an M12 D-coded connector for 2 pairs (LAPP flyer Industrial Ethernet Cables, 02/24, page 6). The sources do not print which wire goes to which contact, so check the maker's wiring sheet"
+part = [
+  { symbol = "plug_4p", pins = "1 2 3 4" },
+]
+
+[[type]]
+checked = true
+name = "CONNECTOR-SOCKET-4"
+text = "Data connector, socket, 4 contacts"
+source = "Contacts by number: the 4 contacts of an M12 D-coded connector for 2 pairs (LAPP flyer Industrial Ethernet Cables, 02/24, page 6). The sources do not print which wire goes to which contact, so check the maker's wiring sheet"
+part = [
+  { symbol = "socket_4p", pins = "1 2 3 4" },
+]
+
+[[type]]
+checked = true
+name = "CONNECTOR-PLUG-8"
+text = "Data connector, plug, 8 contacts"
+source = "Contacts by number. RJ45 has 8 contacts (METZ CONNECT data sheet 130E405032-E, page 3: 8P/8C). The sources do not print which wire goes to which contact, so check the maker's wiring sheet"
+part = [
+  { symbol = "plug_8p", pins = "1 2 3 4 5 6 7 8" },
+]
+
+[[type]]
+checked = true
+name = "CONNECTOR-SOCKET-8"
+text = "Data connector, socket, 8 contacts"
+source = "Contacts by number. RJ45 has 8 contacts (METZ CONNECT data sheet 130E405032-E, page 3: 8P/8C). The sources do not print which wire goes to which contact, so check the maker's wiring sheet"
+part = [
+  { symbol = "socket_8p", pins = "1 2 3 4 5 6 7 8" },
+]
