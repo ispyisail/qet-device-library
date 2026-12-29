@@ -1,0 +1,119 @@
+[[type]]
+checked = true
+name = "ETH-SWITCH-5P"
+text = "Network switch, 5 ports, one supply"
+source = "Moxa quick installation guide EDS-205, pages 6 and 7: V-, V+ and ground on one plug. FE is a name by function. P1 to P5 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { box = "switch_supply_3", name = "Network switch box, supply side, 3 terminals (V+ V- FE)", title = "SWITCH", top = "V+ V- FE", bottom = "" },
+  { box = "switch_ports_5", name = "Network switch box, network side, 5 ports, 5 terminals (P1 to P5)", title = "PORTS", top = "", bottom = "P1 P2 P3 P4 P5" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-8P"
+text = "Network switch, 8 ports, one supply"
+source = "Moxa quick installation guide EDS-G2008-EL/ELP, pages 3 and 10: V- and V+ on the plug, ground on the plug (ELP) or on a screw (EL). FE is a name by function. P1 to P8 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_3", pins = "V+ V- FE" },
+  { box = "switch_ports_8", name = "Network switch box, network side, 8 ports, 8 terminals (P1 to P8)", title = "PORTS", top = "", bottom = "P1 P2 P3 P4 P5 P6 P7 P8" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-5P-2PSU"
+text = "Network switch, 5 ports, two supplies"
+source = "Moxa quick installation guide EDS-205A/208A, pages 3 and 11: plug printed V2+ V2- V1+ V1-, ground on a screw. EDS-G205A-4PoE, pages 3 and 7: two plugs P1 and P2, each - and +. FE is a name by function. P1 to P5 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { box = "switch_supply_5", name = "Network switch box, supply side, two supplies, 5 terminals (V1+ V1- V2+ V2- FE)", title = "SWITCH", top = "V1+ V1- V2+ V2- FE", bottom = "" },
+  { symbol = "switch_ports_5", pins = "P1 P2 P3 P4 P5" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-8P-2PSU"
+text = "Network switch, 8 ports, two supplies"
+source = "Moxa quick installation guide EDS-205A/208A, pages 5, 6 and 11: plug printed V2+ V2- V1+ V1-, ground on a screw. FE is a name by function. P1 to P8 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_5", pins = "V1+ V1- V2+ V2- FE" },
+  { symbol = "switch_ports_8", pins = "P1 P2 P3 P4 P5 P6 P7 P8" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-5P-US"
+text = "Network switch, 5 ports, one 24 V DC supply"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 11 and 20: plug numbered 1 to 5, 1 is US, 2 is GND, the drawing shows nothing on 3 to 5. Earth through the DIN rail. P1 to P5 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { box = "switch_supply_2", name = "Network switch box, supply side, 2 terminals (1 2)", title = "ETH", top = "1 2", bottom = "" },
+  { symbol = "switch_ports_5", pins = "P1 P2 P3 P4 P5" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-8P-US"
+text = "Network switch, 8 ports, one 24 V DC supply"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 11 and 20: plug numbered 1 to 5, 1 is US, 2 is GND, the drawing shows nothing on 3 to 5. Earth through the DIN rail. P1 to P8 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_2", pins = "1 2" },
+  { symbol = "switch_ports_8", pins = "P1 P2 P3 P4 P5 P6 P7 P8" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-16P-US"
+text = "Network switch, 16 ports, one 24 V DC supply"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 11 and 20: plug numbered 1 to 5, 1 is US, 2 is GND, the drawing shows nothing on 3 to 5. Earth through the DIN rail. P1 to P16 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_2", pins = "1 2" },
+  { box = "switch_ports_16", name = "Network switch box, network side, 16 ports, 16 terminals (P1 to P16)", title = "PORTS", top = "", bottom = "P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P14 P15 P16" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-5P-ALARM"
+text = "Network switch, 5 ports, two 24 V DC supplies, alarm output"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 20: 1 is US1, 2 GND, 3 US2, 4 GND, 5 the alarm output, joined to GND while all is well. Earth through the DIN rail. P1 to P5 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_5", pins = "1 2 3 4 5" },
+  { symbol = "switch_ports_5", pins = "P1 P2 P3 P4 P5" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-8P-ALARM"
+text = "Network switch, 8 ports, two 24 V DC supplies, alarm output"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 20: 1 is US1, 2 GND, 3 US2, 4 GND, 5 the alarm output, joined to GND while all is well. Earth through the DIN rail. P1 to P8 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_5", pins = "1 2 3 4 5" },
+  { symbol = "switch_ports_8", pins = "P1 P2 P3 P4 P5 P6 P7 P8" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-16P-ALARM"
+text = "Network switch, 16 ports, two 24 V DC supplies, alarm output"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 20: 1 is US1, 2 GND, 3 US2, 4 GND, 5 the alarm output, joined to GND while all is well. Earth through the DIN rail. P1 to P16 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_5", pins = "1 2 3 4 5" },
+  { symbol = "switch_ports_16", pins = "P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P14 P15 P16" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-8P-CONTACT"
+text = "Network switch, 8 ports, two 24 V DC supplies, signal contact"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 22: XD1 1 is US1, 2 GND, 3 US2, 4 GND; XG1 1 and 2 are the signal contact F1 F2, open on a fault. P1 to P8 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { box = "switch_supply_6", name = "Network switch box, supply side, two supplies and signal contact, 6 terminals (XD1:1 to XG1:2)", title = "SWITCH", top = "XD1:1 XD1:2 XD1:3 XD1:4 XG1:1 XG1:2", bottom = "" },
+  { symbol = "switch_ports_8", pins = "P1 P2 P3 P4 P5 P6 P7 P8" },
+]
+
+[[type]]
+checked = true
+name = "ETH-SWITCH-16P-CONTACT"
+text = "Network switch, 16 ports, two 24 V DC supplies, signal contact"
+source = "Phoenix Contact manual UM EN HW FL SWITCH 2000, revision 00, page 22: XD1 1 is US1, 2 GND, 3 US2, 4 GND; XG1 1 and 2 are the signal contact F1 F2, open on a fault. P1 to P16 are the network ports by number; fibre ports are not marked as such"
+part = [
+  { symbol = "switch_supply_6", pins = "XD1:1 XD1:2 XD1:3 XD1:4 XG1:1 XG1:2" },
+  { symbol = "switch_ports_16", pins = "P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P14 P15 P16" },
+]
