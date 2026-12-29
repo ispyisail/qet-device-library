@@ -1,0 +1,140 @@
+[[type]]
+checked = true
+name = "LOAD-CELL-4W"
+text = "Load cell, 4 wires"
+source = "PT Limited data sheets: red EXC+, black EXC-, green SIG+, white SIG-; model LCBB differs, see the part. Join sense to excitation at the indicator"
+part = [
+  { symbol = "load_cell_4w", pins = "EXC+ EXC- SIG+ SIG- SHD" },
+]
+
+[[type]]
+checked = true
+name = "LOAD-CELL-6W"
+text = "Load cell, 6 wires with sense"
+source = "PT Limited data sheets: red EXC+, brown SEN+, black EXC-, blue SEN-, green SIG+, white SIG-; model HPC IP67 has blue SEN+ and yellow SEN-"
+part = [
+  { symbol = "load_cell_6w", pins = "EXC+ SEN+ EXC- SEN- SIG+ SIG- SHD" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-PT210"
+text = "Weighing indicator, panel mount, 4 inputs, 5 relays, serial"
+source = "PT Limited PT210 manual, pages 10 and 11: names as printed on the rear panel; IN and OUT stand for the Inputs and Outputs rows, INC and OUTC for their Com"
+part = [
+  { box = "weigh_ind_main_17", name = "Weighing indicator box, 17 terminals (load cell, supply, serial)", title = "WEIGHING", kind = "coil", top = "+Exc +Sen +Sin SH -Sin -Sen -Exc", bottom = "+24V 0V PE TXD RXD GND A B E Z" },
+  { box = "weigh_ind_io_11", name = "Weighing indicator box, inputs and relays, 11 terminals", title = "WEIGHING I/O", top = "IN1 IN2 IN3 IN4 INC", bottom = "OUT1 OUT2 OUT3 OUT4 OUT5 OUTC" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-PT210-AN"
+text = "Weighing indicator, panel mount, 4 inputs, 5 relays, analog output"
+source = "PT Limited PT210 manual, pages 10 and 11: as PT210, plus analog output I, V and AGND (printed GND)"
+part = [
+  { box = "weigh_ind_main_17", name = "Weighing indicator box, 17 terminals (load cell, supply, serial)", title = "WEIGHING", kind = "coil", top = "+Exc +Sen +Sin SH -Sin -Sen -Exc", bottom = "+24V 0V PE TXD RXD GND A B E Z" },
+  { box = "weigh_ind_io_11", name = "Weighing indicator box, inputs and relays, 11 terminals", title = "WEIGHING I/O", top = "IN1 IN2 IN3 IN4 INC", bottom = "OUT1 OUT2 OUT3 OUT4 OUT5 OUTC" },
+  { box = "analog_out_3", name = "Analog output box, 3 terminals (I AGND V)", title = "OUT", top = "I AGND V", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-PT200MB"
+text = "Weighing indicator, panel mount, RS-485 Modbus"
+source = "PT Limited PT200MB manual, page 8: names as printed on the rear panel; IO1 and IO2 are I/O 1 and I/O 2"
+part = [
+  { symbol = "weigh_ind_main_17", pins = "+Exc +Sen +Sin SH -Sin -Sen -Exc +24V 0V PE TXD RXD GND A B IO1 IO2" },
+]
+
+[[type]]
+checked = true
+name = "LOAD-CELL-TX-PT110LC"
+text = "Load cell transmitter, 4-20 mA or 0-10 V"
+source = "PT Limited PT110LC manual, pages 4 and 5: load cell -Ex -Si +Si +Ex and screen; out I, V, G; supply 24V 0V"
+part = [
+  { box = "load_cell_tx_10", name = "Load cell transmitter box, 10 terminals", title = "LOAD CELL TX", kind = "coil", top = "+Ex -Ex +Si -Si SH", bottom = "24V 0V I V G" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-K3HB"
+text = "Weighing indicator, base unit"
+source = "Omron K3HB-V data sheet, pages 9 and 10: supply A1 A2; input common E6, E2 to E5 for ranges A to D (range B, 0 to 19.999 mV, on E3)"
+part = [
+  { box = "weigh_ind_k3hb_7", name = "Weighing indicator box, 7 terminals (A1 A2, E2 to E6)", title = "WEIGHING", kind = "coil", top = "A1 A2", bottom = "E2 E3 E4 E5 E6" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-K3HB-B1"
+text = "Weighing indicator with load cell supply and event inputs"
+source = "Omron K3HB-V data sheet, pages 9 and 10: as the base unit; load cell supply B5 (+) B6 (-); D1 timing, D2 S-TMR, D3 hold, D4 reset, D5 zero, D6 common"
+part = [
+  { box = "weigh_ind_k3hb_7", name = "Weighing indicator box, 7 terminals (A1 A2, E2 to E6)", title = "WEIGHING", kind = "coil", top = "A1 A2", bottom = "E2 E3 E4 E5 E6" },
+  { box = "board_b_supply_2", name = "Load cell supply box, 2 terminals (B5 B6)", title = "10V", top = "B5 B6", bottom = "" },
+  { box = "board_d_6", name = "Event input box, terminals D1 to D6", title = "EVENT", top = "D1 D2 D3 D4 D5 D6", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-K3HB-CPBC11"
+text = "Weighing indicator with 3 changeover relays and event inputs"
+source = "Omron K3HB-V data sheet, pages 9 and 10: as -B1; PASS B3 common, B1 NC, B2 NO; H C3 common, C1 NC, C2 NO; L C6 common, C4 NC, C5 NO"
+part = [
+  { box = "weigh_ind_k3hb_7", name = "Weighing indicator box, 7 terminals (A1 A2, E2 to E6)", title = "WEIGHING", kind = "coil", top = "A1 A2", bottom = "E2 E3 E4 E5 E6" },
+  { box = "board_b_supply_2", name = "Load cell supply box, 2 terminals (B5 B6)", title = "10V", top = "B5 B6", bottom = "" },
+  { box = "board_d_6", name = "Event input box, terminals D1 to D6", title = "EVENT", top = "D1 D2 D3 D4 D5 D6", bottom = "" },
+  { symbol = "contact_co", pins = "B3 B1 B2" },
+  { symbol = "contact_co", pins = "C3 C1 C2" },
+  { symbol = "contact_co", pins = "C6 C4 C5" },
+]
+
+[[type]]
+checked = true
+name = "WEIGH-IND-K3HB-CPBC21"
+text = "Weighing indicator with PASS relay, 4 NO relays and event inputs"
+source = "Omron K3HB-V data sheet, pages 9 and 10: as -B1; PASS B3 common, B1 NC, B2 NO; C1 HH, C2 H, C3 common, C4 L, C5 LL, C6 common"
+part = [
+  { box = "weigh_ind_k3hb_7", name = "Weighing indicator box, 7 terminals (A1 A2, E2 to E6)", title = "WEIGHING", kind = "coil", top = "A1 A2", bottom = "E2 E3 E4 E5 E6" },
+  { box = "board_b_supply_2", name = "Load cell supply box, 2 terminals (B5 B6)", title = "10V", top = "B5 B6", bottom = "" },
+  { box = "board_d_6", name = "Event input box, terminals D1 to D6", title = "EVENT", top = "D1 D2 D3 D4 D5 D6", bottom = "" },
+  { symbol = "contact_co", pins = "B3 B1 B2" },
+  { box = "board_c_6", name = "Output board box, terminals C1 to C6", title = "OUTPUTS", top = "C1 C2 C3 C4 C5 C6", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "K3HB-BOARD-CPB"
+text = "Indicator board, PASS relay and load cell supply"
+source = "Omron K3HB-V data sheet, pages 9 and 10: PASS B3 common, B1 NC, B2 NO; supply B5 (+) B6 (-)"
+part = [
+  { box = "board_b_supply_2c", name = "Load cell supply board box, 2 terminals (B5 B6)", title = "10 V", kind = "coil", top = "B5 B6", bottom = "" },
+  { symbol = "contact_co", pins = "B3 B1 B2" },
+]
+
+[[type]]
+checked = true
+name = "K3HB-BOARD-B"
+text = "Indicator board, outputs or serial, and load cell supply"
+source = "Omron K3HB-V data sheet, pages 9 and 10: supply B5 (+) B6 (-); L2B voltage out B1 (+) B2 (-); L1B current out B3 (+) B4 (-); FLK1B B1 SD, B2 RD, B3 SG; FLK3B B1 and B3 B(+), B2 and B4 A(-)"
+part = [
+  { box = "board_b_6", name = "Indicator board box, terminals B1 to B6", title = "BOARD B", kind = "coil", top = "B1 B2 B3 B4 B5 B6", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "K3HB-BOARD-C"
+text = "Indicator board, relay or transistor outputs"
+source = "Omron K3HB-V data sheet, pages 9 and 10: board C1: H C3 common, C1 NC, C2 NO, L C6 common, C4 NC, C5 NO; board C2: C1 HH, C2 H, C3 common, C4 L, C5 LL, C6 common; boards T1 and T2: C1 HH, C2 H, C3 PASS, C4 L, C5 LL, C6 common"
+part = [
+  { box = "board_c_6m", name = "Output board (own part) box, terminals C1 to C6", title = "OUTPUTS", kind = "coil", top = "C1 C2 C3 C4 C5 C6", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "K3HB-BOARD-D"
+text = "Indicator board, 5 event inputs"
+source = "Omron K3HB-V data sheet, pages 9 and 10: D1 timing, D2 S-TMR, D3 hold, D4 reset, D5 zero, D6 common"
+part = [
+  { box = "board_d_6m", name = "Event input board box, terminals D1 to D6", title = "EVENT", kind = "coil", top = "D1 D2 D3 D4 D5 D6", bottom = "" },
+]
