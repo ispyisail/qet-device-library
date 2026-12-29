@@ -1,0 +1,7 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Allen-Bradley,440K-C21061,"Safety door switch, tongue, 90 degree actuator, 2 NC + 1 NO, M16",,DOOR-SWITCH-2NC1NO,Safety switches,,,,,,,"Rockwell cut sheet 440K-C21061; terminals: Safety Products Catalog S116, page 3-17"
+Allen-Bradley,700-HA32Z24,"Plug-in relay, 2 changeover contacts, coil 24 V DC",,RELAY-2CO,Relays,24 V DC,10 A,,,,,"Rockwell cut sheet 700-HA32Z24; terminals are those of socket 700-HN100: publication 700-TD552F, page 12"
+Allen-Bradley,700-HA33Z24,"Plug-in relay, 3 changeover contacts, coil 24 V DC",,RELAY-3CO,Relays,24 V DC,10 A,,,,,"Rockwell cut sheet 700-HA33Z24; terminals are those of socket 700-HN101: publication 700-TD552F, page 12"
+Allen-Bradley,700-HB33Z24,"Plug-in relay, 3 changeover contacts, coil 24 V DC",,RELAY-3CO,Relays,24 V DC,15 A,,,,,"Rockwell cut sheet 700-HB33Z24; terminals are those of socket 700-HN153: publication 700-TD552F, page 22"
+Allen-Bradley,700-HLT12Z24,"Terminal block relay, 2 changeover contacts, coil 24 V DC, screw terminals",,RELAY-2CO,Relays,24 V DC,10 A,14,87.7,75,,"Rockwell cut sheet 700-HLT12Z24; terminals and size: publication 700-TD552F, page 58"
+Allen-Bradley,700-HLT22Z24,"Terminal block relay, 2 changeover contacts, coil 24 V DC, spring terminals",,RELAY-2CO,Relays,24 V DC,10 A,14,92.8,75,,"Rockwell cut sheet 700-HLT22Z24; terminals and size: publication 700-TD552F, page 58"

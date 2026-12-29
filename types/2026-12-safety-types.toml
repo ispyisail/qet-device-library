@@ -1,0 +1,75 @@
+[[type]]
+checked = true
+name = "SAFETY-MSR126"
+text = "Safety relay, 2 NO, Minotaur MSR126"
+source = "Rockwell publication 440R-TD001A, page 10, block diagram and wiring diagrams: A1 A2, S11 S12 S21 S22 S33 S34, contacts 13-14 and 23-24"
+part = [
+  { symbol = "safety_relay_2ch", pins = "A1 S11 S12 S33 S21 S22 S34 A2" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+]
+
+[[type]]
+checked = true
+name = "SAFETY-MSR127"
+text = "Safety relay, 3 NO + 1 NC, Minotaur MSR127"
+source = "Rockwell publication 440R-TD001A, page 12, block diagram: A1 A2, S11 S12 S21 S22 S34 S52, contacts 13-14, 23-24, 33-34 and 41-42"
+part = [
+  { symbol = "safety_relay_2ch", pins = "A1 S11 S52 S12 S21 S22 S34 A2" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_nc", pins = "41 42" },
+]
+
+[[type]]
+checked = true
+name = "CURRENT-MONITOR-1CO"
+text = "Current monitoring relay, 1-phase, 1 changeover contact"
+source = "Rockwell publication 809S-TD001A, page 8, wiring diagram of the 809S: supply A1-A2 (115 V AC on A3-A2), current Y1-Y2, latch or inhibit Z1-Y1, contact 15-16-18"
+part = [
+  { box = "current_monitor", name = "Current monitoring relay box, 6 terminals (A1 A2 A3, Y1 Y2, Z1)", title = "I", kind = "coil", top = "A1 A3 Z1", bottom = "A2 Y1 Y2" },
+  { symbol = "contact_co", pins = "15 16 18" },
+]
+
+[[type]]
+checked = true
+name = "RELAY-2CO-41"
+text = "Plug-in relay, 2 changeover contacts, second contact numbered 41"
+source = "Rockwell publication 700-TD552F, page 39, 2-pole 700-HC, international marking: coil A1-A2, contacts 11-12-14 and 41-42-44"
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+  { ways = [ { symbol = "contact_co", pins = "41 42 44" }, { symbol = "contact_no", pins = "41 44" }, { symbol = "contact_nc", pins = "41 42" } ] },
+]
+
+[[type]]
+checked = true
+name = "DOOR-SWITCH-1NC1NO"
+text = "Safety door switch, 1 NC + 1 NO"
+source = "Rockwell Safety Products Catalog S116, page 3-21, Trojan T15: 11-12 and 23-24"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_no", pins = "23 24" },
+]
+
+[[type]]
+checked = true
+name = "DOOR-SWITCH-2NC"
+text = "Safety door switch, 2 NC"
+source = "Rockwell Safety Products Catalog S116, page 3-21, Trojan T15: 11-12 and 21-22"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+checked = true
+name = "DOOR-SWITCH-3NC"
+text = "Safety door switch, 3 NC"
+source = "Rockwell Safety Products Catalog S116, page 3-17, Cadet 3: 11-12, 21-22 and 31-32"
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_nc", pins = "31 32" },
+]
