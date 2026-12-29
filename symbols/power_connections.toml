@@ -139,6 +139,58 @@ pins = ["0 30 s", "40 30 s", "80 30 s", "120 30 s", "160 30 s"]
 label = [-28, -29]
 function = [-30, -14]
 
+[io_socket]
+en = "I/O module socket"
+de = "E/A-Modul-Buchse"
+fr = "Prise de module E/S"
+folder = "plc"
+link = "slave simple Other"
+pole = ["rect -20 -30 160 50", "text -14 -14 9 I/O",
+        "line 0 20 0 30", "line 40 20 40 30", "line 80 20 80 30", "line 120 20 120 30",
+        "text -10 14 6 L+", "text 30 14 6 I/O2", "text 70 14 6 L-", "text 110 14 6 I/O1"]
+pins = ["0 30 s", "40 30 s", "80 30 s", "120 30 s"]
+label = [-28, -29]
+function = [-30, -14]
+
+[io_socket_fe]
+en = "I/O module socket with functional earth"
+de = "E/A-Modul-Buchse mit Funktionserde"
+fr = "Prise de module E/S avec terre fonctionnelle"
+folder = "plc"
+link = "slave simple Other"
+pole = ["rect -20 -30 200 50", "text -14 -14 9 I/O",
+        "line 0 20 0 30", "line 40 20 40 30", "line 80 20 80 30", "line 120 20 120 30", "line 160 20 160 30",
+        "text -10 14 6 L+", "text 30 14 6 I/O2", "text 70 14 6 L-", "text 110 14 6 I/O1", "text 150 14 6 FE"]
+pins = ["0 30 s", "40 30 s", "80 30 s", "120 30 s", "160 30 s"]
+label = [-28, -29]
+function = [-30, -14]
+
+[io_socket_output]
+en = "I/O module socket, outputs only"
+de = "E/A-Modul-Buchse, nur Ausgänge"
+fr = "Prise de module E/S, sorties seulement"
+folder = "plc"
+link = "slave simple Other"
+pole = ["rect -20 -30 120 50", "text -14 -14 9 OUTPUTS",
+        "line 0 20 0 30", "line 40 20 40 30", "line 80 20 80 30",
+        "text -10 14 6 OUT2", "text 30 14 6 L-", "text 70 14 6 OUT1"]
+pins = ["0 30 s", "40 30 s", "80 30 s"]
+label = [-28, -29]
+function = [-30, -14]
+
+[io_socket_temperature]
+en = "I/O module socket for a temperature sensor"
+de = "E/A-Modul-Buchse für Temperaturfühler"
+fr = "Prise de module E/S pour sonde de température"
+folder = "plc"
+link = "slave simple Other"
+pole = ["rect -20 -30 200 50", "text -14 -14 9 TEMP",
+        "line 0 20 0 30", "line 40 20 40 30", "line 80 20 80 30", "line 120 20 120 30", "line 160 20 160 30",
+        "text -10 14 6 R+", "text 30 14 6 MP+", "text 70 14 6 R-", "text 110 14 6 MP-", "text 150 14 6 FE"]
+pins = ["0 30 s", "40 30 s", "80 30 s", "120 30 s", "160 30 s"]
+label = [-28, -29]
+function = [-30, -14]
+
 [arrow_out]
 en = "To another sheet"
 de = "Zum nächsten Blatt"

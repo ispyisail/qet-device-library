@@ -1,0 +1,225 @@
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-6S"
+text = "IO-Link I/O module, 6 sockets, 12 inputs"
+source = "ifm data sheet AL2340-01: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; sockets: 1 +24 V, 2 DI2, 3 GND, 4 DI1"
+part = [
+  { box = "io_module_class_a", name = "I/O module box, IO-Link class A, 3 terminals", title = "I/O MODULE", kind = "coil", top = "X1:1 X1:3 X1:4", bottom = "" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-4IN"
+text = "IO-Link I/O module, 4 sockets, 8 inputs"
+source = "ifm data sheet AL2400-00: IO-Link plug, not named by ifm: 1 UB+, 3 UB-, 4 IO-Link; sockets: 1 +24 V, 2 IN 2, 3 0 V, 4 IN 1"
+part = [
+  { symbol = "io_module_class_a", pins = "1 3 4" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8IN"
+text = "IO-Link I/O module, 8 sockets, 16 inputs"
+source = "ifm data sheet AL2401-00: IO-Link plug, not named by ifm: 1 UB+, 3 UB-, 4 IO-Link; sockets: 1 +24 V, 2 IN 2, 3 0 V, 4 IN 1"
+part = [
+  { symbol = "io_module_class_a", pins = "1 3 4" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4" },
+  { symbol = "io_socket", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4" },
+  { symbol = "io_socket", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-10S"
+text = "IO-Link I/O module, 10 sockets, 20 inputs"
+source = "ifm data sheet AL2341-01: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; sockets: 1 +24 V, 2 DI2, 3 GND, 4 DI1"
+part = [
+  { symbol = "io_module_class_a", pins = "X1:1 X1:3 X1:4" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4" },
+  { symbol = "io_socket", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4" },
+  { symbol = "io_socket", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4" },
+  { symbol = "io_socket", pins = "X1.8:1 X1.8:2 X1.8:3 X1.8:4" },
+  { symbol = "io_socket", pins = "X1.9:1 X1.9:2 X1.9:3 X1.9:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8S"
+text = "IO-Link I/O module, 8 sockets, supplied by the IO-Link port"
+source = "ifm data sheets AL2201-00, AL2221-00, AL2301-00 and AL2321-00: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; sockets: 1 +24 V, 2 I/O2, 3 GND, 4 I/O1"
+part = [
+  { symbol = "io_module_class_a", pins = "X1:1 X1:3 X1:4" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4" },
+  { symbol = "io_socket", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4" },
+  { symbol = "io_socket", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8S-XC1"
+text = "IO-Link I/O module, 8 sockets, supplied by the IO-Link port, plug XC1"
+source = "ifm data sheet AL2821-00: IO-Link plug XC1: 1 L+ US, 3 L- US, 4 IO-Link; sockets: 1 L+, 2 MP2, 3 L-, 4 MP1"
+part = [
+  { symbol = "io_module_class_a", pins = "XC1:1 XC1:3 XC1:4" },
+  { symbol = "io_socket", pins = "X1:1 X1:2 X1:3 X1:4" },
+  { symbol = "io_socket", pins = "X2:1 X2:2 X2:3 X2:4" },
+  { symbol = "io_socket", pins = "X3:1 X3:2 X3:3 X3:4" },
+  { symbol = "io_socket", pins = "X4:1 X4:2 X4:3 X4:4" },
+  { symbol = "io_socket", pins = "X5:1 X5:2 X5:3 X5:4" },
+  { symbol = "io_socket", pins = "X6:1 X6:2 X6:3 X6:4" },
+  { symbol = "io_socket", pins = "X7:1 X7:2 X7:3 X7:4" },
+  { symbol = "io_socket", pins = "X8:1 X8:2 X8:3 X8:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8S-B"
+text = "IO-Link I/O module, 8 sockets, for a class B port"
+source = "ifm data sheets AL2203-00, AL2223-00, AL2303-00 and AL2323-00: IO-Link plug X1: 1 +24 V US, 2 +24 V UA, 3 GND US, 4 IO-Link, 5 GND UA; sockets: 1 +24 V, 2 I/O2, 3 GND, 4 I/O1"
+part = [
+  { box = "io_module_class_b", name = "I/O module box, IO-Link class B, 5 terminals", title = "I/O MODULE", kind = "coil", top = "X1:1 X1:2 X1:3 X1:4 X1:5", bottom = "" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4" },
+  { symbol = "io_socket", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4" },
+  { symbol = "io_socket", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8S-AUX"
+text = "IO-Link I/O module, 8 sockets, auxiliary supply"
+source = "ifm data sheets AL2205-01, AL2225-00, AL2305-01 and AL2325-00: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; auxiliary supply X31: 1 +24 V UAi, 2 GND UA and UAi, 4 +24 V UA; sockets: 1 +24 V, 2 I/O2, 3 GND, 4 I/O1"
+part = [
+  { box = "io_module_class_a_3aux", name = "I/O module box, auxiliary supply with 3 wires, 6 terminals", title = "I/O MODULE", kind = "coil", top = "X1:1 X1:3 X1:4", bottom = "X31:1 X31:2 X31:4" },
+  { symbol = "io_socket", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4" },
+  { symbol = "io_socket", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4" },
+  { symbol = "io_socket", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8S-AUX-FE"
+text = "IO-Link I/O module, 8 sockets with functional earth, 16 A auxiliary supply"
+source = "ifm data sheets AL2507-00, AL2527-00, AL2607-00 and AL2627-00: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; auxiliary supply X31: 2 L- UA, 4 L+ UA, 5 functional earth; sockets: 1 L+, 2 MP2, 3 L-, 4 MP1, 5 functional earth"
+part = [
+  { symbol = "io_module_class_a_3aux", pins = "X1:1 X1:3 X1:4 X31:2 X31:4 X31:5" },
+  { symbol = "io_socket_fe", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4 X1.0:5" },
+  { symbol = "io_socket_fe", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4 X1.1:5" },
+  { symbol = "io_socket_fe", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4 X1.2:5" },
+  { symbol = "io_socket_fe", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4 X1.3:5" },
+  { symbol = "io_socket_fe", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4 X1.4:5" },
+  { symbol = "io_socket_fe", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4 X1.5:5" },
+  { symbol = "io_socket_fe", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4 X1.6:5" },
+  { symbol = "io_socket_fe", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4 X1.7:5" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-8S-AUX2-FE"
+text = "IO-Link I/O module, 8 sockets with functional earth, 16 A auxiliary supply, separate input supply"
+source = "ifm data sheet AL2605-02: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; auxiliary supply X31: 1 L+ UAi, 2 L- UA and UAi, 4 L+ UA, 5 functional earth; sockets: 1 L+, 2 MP2, 3 L-, 4 MP1, 5 functional earth"
+part = [
+  { box = "io_module_class_a_4aux", name = "I/O module box, auxiliary supply with 4 wires, 7 terminals", title = "I/O MODULE", kind = "coil", top = "X1:1 X1:3 X1:4", bottom = "X31:1 X31:2 X31:4 X31:5" },
+  { symbol = "io_socket_fe", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4 X1.0:5" },
+  { symbol = "io_socket_fe", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4 X1.1:5" },
+  { symbol = "io_socket_fe", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4 X1.2:5" },
+  { symbol = "io_socket_fe", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4 X1.3:5" },
+  { symbol = "io_socket_fe", pins = "X1.4:1 X1.4:2 X1.4:3 X1.4:4 X1.4:5" },
+  { symbol = "io_socket_fe", pins = "X1.5:1 X1.5:2 X1.5:3 X1.5:4 X1.5:5" },
+  { symbol = "io_socket_fe", pins = "X1.6:1 X1.6:2 X1.6:3 X1.6:4 X1.6:5" },
+  { symbol = "io_socket_fe", pins = "X1.7:1 X1.7:2 X1.7:3 X1.7:4 X1.7:5" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-6OUT"
+text = "IO-Link I/O module, 6 sockets, 12 outputs"
+source = "ifm data sheets AL2230-02, AL2236-00, AL2330-02 and AL2336-00: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; output supply X31: 1 +24 V UAL, 2 GND UAR, 3 GND UAL, 4 +24 V UAR; sockets: 2 DO2, 3 GND UA, 4 DO1"
+part = [
+  { symbol = "io_module_class_a_4aux", pins = "X1:1 X1:3 X1:4 X31:1 X31:2 X31:3 X31:4" },
+  { symbol = "io_socket_output", pins = "X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket_output", pins = "X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket_output", pins = "X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket_output", pins = "X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket_output", pins = "X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket_output", pins = "X1.5:2 X1.5:3 X1.5:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-10OUT"
+text = "IO-Link I/O module, 10 sockets, 20 outputs"
+source = "ifm data sheets AL2231-01 and AL2331-01: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; output supply X31: 1 +24 V UAL, 2 GND UAR, 3 GND UAL, 4 +24 V UAR; sockets: 2 DO2, 3 GND UA, 4 DO1"
+part = [
+  { symbol = "io_module_class_a_4aux", pins = "X1:1 X1:3 X1:4 X31:1 X31:2 X31:3 X31:4" },
+  { symbol = "io_socket_output", pins = "X1.0:2 X1.0:3 X1.0:4" },
+  { symbol = "io_socket_output", pins = "X1.1:2 X1.1:3 X1.1:4" },
+  { symbol = "io_socket_output", pins = "X1.2:2 X1.2:3 X1.2:4" },
+  { symbol = "io_socket_output", pins = "X1.3:2 X1.3:3 X1.3:4" },
+  { symbol = "io_socket_output", pins = "X1.4:2 X1.4:3 X1.4:4" },
+  { symbol = "io_socket_output", pins = "X1.5:2 X1.5:3 X1.5:4" },
+  { symbol = "io_socket_output", pins = "X1.6:2 X1.6:3 X1.6:4" },
+  { symbol = "io_socket_output", pins = "X1.7:2 X1.7:3 X1.7:4" },
+  { symbol = "io_socket_output", pins = "X1.8:2 X1.8:3 X1.8:4" },
+  { symbol = "io_socket_output", pins = "X1.9:2 X1.9:3 X1.9:4" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-4ANALOG"
+text = "IO-Link I/O module, 4 sockets, analogue"
+source = "ifm data sheets AL2250-00 and AL2350-00: IO-Link plug XC1: 1 L+ US, 3 L- US, 4 IO-Link; sockets: 1 L+, 2 analogue input, 3 L-, 4 analogue output, 5 functional earth"
+part = [
+  { symbol = "io_module_class_a", pins = "XC1:1 XC1:3 XC1:4" },
+  { symbol = "io_socket_fe", pins = "X1:1 X1:2 X1:3 X1:4 X1:5" },
+  { symbol = "io_socket_fe", pins = "X2:1 X2:2 X2:3 X2:4 X2:5" },
+  { symbol = "io_socket_fe", pins = "X3:1 X3:2 X3:3 X3:4 X3:5" },
+  { symbol = "io_socket_fe", pins = "X4:1 X4:2 X4:3 X4:4 X4:5" },
+]
+
+[[type]]
+checked = true
+name = "IO-LINK-MODULE-4TEMP"
+text = "IO-Link I/O module, 4 sockets for temperature sensors"
+source = "ifm data sheets AL2284-01 and AL2384-01: IO-Link plug X1: 1 +24 V US, 3 GND US, 4 IO-Link; sockets: 1 R+, 2 MP+, 3 R-, 4 MP-, 5 functional earth; a thermocouple uses 2 and 4"
+part = [
+  { symbol = "io_module_class_a", pins = "X1:1 X1:3 X1:4" },
+  { symbol = "io_socket_temperature", pins = "X1.0:1 X1.0:2 X1.0:3 X1.0:4 X1.0:5" },
+  { symbol = "io_socket_temperature", pins = "X1.1:1 X1.1:2 X1.1:3 X1.1:4 X1.1:5" },
+  { symbol = "io_socket_temperature", pins = "X1.2:1 X1.2:2 X1.2:3 X1.2:4 X1.2:5" },
+  { symbol = "io_socket_temperature", pins = "X1.3:1 X1.3:2 X1.3:3 X1.3:4 X1.3:5" },
+]
