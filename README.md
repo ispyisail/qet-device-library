@@ -13,8 +13,9 @@ symbols a device has and what its pins are called. A new device normally needs n
 - `test/`: QElectroTech places every part of every type, then draws a pump station from them.
 
 ## Install
-You need Python 3.11 or later, and a QElectroTech with device types and the fixes below. Close QElectroTech, then, in
-this folder on Linux:
+You need Python 3.11 or later, and a QElectroTech built from its `master` of 29 December 2026 or later (merge
+[8da0188](https://github.com/qelectrotech/qelectrotech-source-mirror/commit/8da0188c7)). Release 0.100 is too old. Close
+QElectroTech, then, in this folder on Linux:
 
     python3 tools/qetlib.py build
     mkdir -p ~/.local/share/QElectroTech/QElectroTech/elements-company ~/.config/QElectroTech/QElectroTech/devicetypes
@@ -38,14 +39,6 @@ one list at a time, so this takes the place of a list you already use.
 To use a part, open the properties of the device's first symbol, Parts tab, "Choose from materials list...". Search for
 the order number, choose the part and press Apply. It fills in the order number, the ratings and the device type; then
 go on with step 2 above. Do not add your own parts to that file: the next build overwrites it. See "Add a batch".
-
-These fixes are waiting to be merged into QElectroTech:
-- [#2341](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2341): needed. Some symbols get another
-  symbol's drawing without it.
-- [#2342](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2342): needed. A symbol whose pins already
-  match does not take its type without it.
-- [#2343](https://github.com/qelectrotech/qelectrotech-source-mirror/pull/2343): without it, apply the label before you
-  press "Set this symbol from the device type...", or it is lost.
 
 ## Rules
 1. No symbol carries a maker's name.
