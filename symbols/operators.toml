@@ -113,6 +113,17 @@ pins = ["0 -30 n", "0 30 s"]
 label = [-15, -19]
 function = [-17, -4]
 
+[limit_co]
+en = "Position switch, changeover"
+de = "Positionsschalter, Wechsler"
+fr = "Interrupteur de position, inverseur"
+folder = "operators"
+link = "simple"
+pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30", "shape 11.25 -5 3.75 5 1.9 -4.2"]
+pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
+label = [-15, -19]
+function = [-17, -4]
+
 [pressure_switch_co]
 en = "Pressure switch, changeover"
 de = "Druckschalter, Wechsler"

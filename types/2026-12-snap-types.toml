@@ -1,0 +1,17 @@
+[[type]]
+checked = true
+name = "SNAP-SWITCH-1CO"
+text = "Snap-action switch, 1 changeover contact"
+source = "Telemecanique Sensors, OsiSense XC Special catalogue (January 2014), page 46 and 48: terminal 1 is common, 1-2 is closed at rest, 1-4 closes when the switch is operated"
+part = [
+  { symbol = "limit_co", pins = "1 2 4" },
+]
+
+[[type]]
+checked = true
+name = "SNAP-SWITCH-1CO-WIRES"
+text = "Snap-action switch with cable, 1 changeover contact, common black"
+source = "Telemecanique Sensors, OsiSense XC Special catalogue (January 2014), page 46: terminal 1 is common, 1-2 is closed at rest, 1-4 closes when the switch is operated. Wires: 1 black, 2 grey, 4 blue"
+part = [
+  { symbol = "limit_co", pins = "BK GY BU" },
+]
