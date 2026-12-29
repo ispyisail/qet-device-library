@@ -1,0 +1,47 @@
+[[type]]
+checked = true
+name = "ESTOP-1NC"
+text = "Emergency stop, 1 NC"
+source = "Usual marking 11-12: the Schneider catalogue does not print the numbers"
+part = [
+  { symbol = "estop_nc", pins = "11 12" },
+]
+
+[[type]]
+checked = true
+name = "ESTOP-1NC1NO"
+text = "Emergency stop, 1 NC + 1 NO"
+source = "Schneider data sheet XB4BS8445: 13-14 normally open. Data sheet XB4BW33B5, same contact arrangement: 21-22 normally closed"
+part = [
+  { symbol = "estop_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+checked = true
+name = "PUSHBUTTON-LAMP-1NO1NC"
+text = "Illuminated pushbutton, 1 NO + 1 NC"
+source = "Schneider data sheet XB4BW33B5: 13-14 normally open, 21-22 normally closed. Lamp X1-X2: usual marking"
+part = [
+  { symbol = "pushbutton_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "lamp", pins = "X1 X2" },
+]
+
+[[type]]
+checked = true
+name = "HMI-24V-1ETH"
+text = "Operator panel, 24 V DC, 1 network socket"
+source = "Rockwell 2711P-UM007E, pages 12, 17 and 34: power plug marked + - GND, one Ethernet port. ETH-1 is a name by function, USB is not drawn"
+part = [
+  { box = "hmi_1eth", name = "Operator panel box, 4 terminals (+ - GND, ETH-1)", title = "PANEL", top = "+ - GND", bottom = "ETH-1" },
+]
+
+[[type]]
+checked = true
+name = "HMI-24V-2ETH"
+text = "Operator panel, 24 V DC, 2 network sockets"
+source = "Rockwell 2711P-UM008J, pages 14, 23 and 42, and 2711P-UM007E, page 12: power plug marked + - GND, two Ethernet ports. ETH-1 and ETH-2 are names by function, USB is not drawn"
+part = [
+  { box = "hmi_2eth", name = "Operator panel box, 5 terminals (+ - GND, ETH-1 ETH-2)", title = "PANEL", top = "+ - GND", bottom = "ETH-1 ETH-2" },
+]
