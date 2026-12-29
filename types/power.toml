@@ -42,7 +42,7 @@ part = [ { symbol = "terminal_pe" } ]
 [[type]]
 name = "PLUG-3P+E-2C"
 text = "Plug, 3 phases + earth, 2 control pins"
-source = "reference-library (public)"
+source = "Usual marking, confirmed by a person: 1 2 3 PE, control pins C1 and C2"
 checked = true
 connector = "plug"
 part = [
@@ -54,7 +54,7 @@ part = [
 [[type]]
 name = "SOCKET-3P+E-2C"
 text = "Socket, 3 phases + earth, 2 control pins"
-source = "reference-library (public)"
+source = "Usual marking, confirmed by a person: 1 2 3 PE, control pins C1 and C2"
 checked = true
 connector = "socket"
 part = [
