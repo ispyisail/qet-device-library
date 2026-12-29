@@ -1,0 +1,176 @@
+[[type]]
+checked = true
+name = "PLC-1756-IB16"
+text = "PLC card, 16 digital inputs, 24 V DC"
+source = "Rockwell 1756-UM058K, page 98: channels 0 to 7 on terminals 1 to 8, 8 to 15 on 11 to 18. GND-0 is terminals 9 and 10, GND-1 is 19 and 20"
+part = [
+  { symbol = "plc_16di", pins = "GND-0 GND-1" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IA16"
+text = "PLC card, 16 digital inputs, 120 V AC"
+source = "Rockwell 1756-UM058K, page 97: channels 0 to 7 on terminals 1 to 8, 8 to 15 on 11 to 18. L2-0 is terminals 9 and 10, L2-1 is 19 and 20"
+part = [
+  { symbol = "plc_16di", pins = "L2-0 L2-1" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IB32"
+text = "PLC card, 32 digital inputs, 24 V DC"
+source = "Rockwell 1756-UM058K, page 102: channels 0 to 15 on terminals 1 to 16, 16 to 31 on 19 to 34. GND-0 is terminals 17 and 18, GND-1 is 35 and 36"
+part = [
+  { box = "plc_32di", name = "PLC card box, 32 inputs, 2 supply terminals", title = "32 INPUTS", kind = "plc", top = "GND-0 GND-1", bottom = "", inputs = "IN0 IN1 IN2 IN3 IN4 IN5 IN6 IN7 IN8 IN9 IN10 IN11 IN12 IN13 IN14 IN15 IN16 IN17 IN18 IN19 IN20 IN21 IN22 IN23 IN24 IN25 IN26 IN27 IN28 IN29 IN30 IN31" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OB16E"
+text = "PLC card, 16 digital outputs, 24 V DC, electronic fuses"
+source = "Rockwell 1756-UM058K, page 112: channels 0 to 7 on terminals 1 to 8, 8 to 15 on 11 to 18. DC-0(+) is terminal 10, RTN OUT-0 9, DC-1(+) 20, RTN OUT-1 19"
+part = [
+  { box = "plc_16do_4", name = "PLC card box, 16 outputs, 4 supply terminals", title = "16 OUTPUTS", kind = "plc", top = "DC-0+ RTN-0 DC-1+ RTN-1", bottom = "", outputs = "OUT0 OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7 OUT8 OUT9 OUT10 OUT11 OUT12 OUT13 OUT14 OUT15" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OA16"
+text = "PLC card, 16 digital outputs, 120/240 V AC"
+source = "Rockwell 1756-UM058K, page 108: channels 0 to 7 on terminals 1 to 8, 8 to 15 on 11 to 18. L1-0 is terminal 10, L2-0 9, L1-1 20, L2-1 19"
+part = [
+  { symbol = "plc_16do_4", pins = "L1-0 L2-0 L1-1 L2-1" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OB32"
+text = "PLC card, 32 digital outputs, 24 V DC"
+source = "Rockwell 1756-UM058K, page 114: channels 0 to 15 on terminals 1 to 16, 16 to 31 on 19 to 34. DC-0(+) is terminal 18, RTN OUT-0 17, DC-1(+) 36, RTN OUT-1 35"
+part = [
+  { box = "plc_32do", name = "PLC card box, 32 outputs, 4 supply terminals", title = "32 OUTPUTS", kind = "plc", top = "DC-0+ RTN-0 DC-1+ RTN-1", bottom = "", outputs = "OUT0 OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7 OUT8 OUT9 OUT10 OUT11 OUT12 OUT13 OUT14 OUT15 OUT16 OUT17 OUT18 OUT19 OUT20 OUT21 OUT22 OUT23 OUT24 OUT25 OUT26 OUT27 OUT28 OUT29 OUT30 OUT31" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OW16I"
+text = "PLC card, 16 separate relay outputs, NO"
+source = "Rockwell 1756-UM058K, page 119: channel n has its signal on terminal 2n+1 and its supply on 2n+2, the last supply also on 34. Drawn as two halves of 8 channels"
+part = [
+  { box = "plc_iso_8ch", name = "PLC card box, 8 separate channels, 16 terminals", title = "8 CHANNELS", top = "L1-0 L1-1 L1-2 L1-3 L1-4 L1-5 L1-6 L1-7", bottom = "OUT-0 OUT-1 OUT-2 OUT-3 OUT-4 OUT-5 OUT-6 OUT-7" },
+  { symbol = "plc_iso_8ch", pins = "L1-8 L1-9 L1-10 L1-11 L1-12 L1-13 L1-14 L1-15 OUT-8 OUT-9 OUT-10 OUT-11 OUT-12 OUT-13 OUT-14 OUT-15" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OB16I"
+text = "PLC card, 16 separate digital outputs, 24 V DC"
+source = "Rockwell 1756-UM058K, page 112: channel n has its signal on terminal 2n+1 and its supply on 2n+2, the last supply also on 34. Drawn as two halves of 8 channels. DC-n+ is printed DC-n (+)"
+part = [
+  { symbol = "plc_iso_8ch", pins = "DC-0+ DC-1+ DC-2+ DC-3+ DC-4+ DC-5+ DC-6+ DC-7+ OUT-0 OUT-1 OUT-2 OUT-3 OUT-4 OUT-5 OUT-6 OUT-7" },
+  { symbol = "plc_iso_8ch", pins = "DC-8+ DC-9+ DC-10+ DC-11+ DC-12+ DC-13+ DC-14+ DC-15+ OUT-8 OUT-9 OUT-10 OUT-11 OUT-12 OUT-13 OUT-14 OUT-15" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IB16I"
+text = "PLC card, 16 separate digital inputs, 24 V DC"
+source = "Rockwell 1756-UM058K, page 100: channel n has its signal on terminal 2n+1 and its supply on 2n+2, the last supply also on 34. Drawn as two halves of 8 channels"
+part = [
+  { symbol = "plc_iso_8ch", pins = "GND-0 GND-1 GND-2 GND-3 GND-4 GND-5 GND-6 GND-7 IN-0 IN-1 IN-2 IN-3 IN-4 IN-5 IN-6 IN-7" },
+  { symbol = "plc_iso_8ch", pins = "GND-8 GND-9 GND-10 GND-11 GND-12 GND-13 GND-14 GND-15 IN-8 IN-9 IN-10 IN-11 IN-12 IN-13 IN-14 IN-15" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IF8"
+text = "PLC card, 8 analogue inputs, current or voltage"
+source = "Rockwell 1756-TD002M, page 51 and 52. The terminals printed RTN are joined inside and carry their terminal number here"
+part = [
+  { box = "plc_analog_18", name = "PLC card box, analogue, 18 terminals", title = "ANALOGUE", top = "IN-0 IN-1 IN-2 IN-3 RTN10 IN-4 IN-5 IN-6 IN-7", bottom = "iRTN-0 iRTN-1 iRTN-2 iRTN-3 RTN9 iRTN-4 iRTN-5 iRTN-6 iRTN-7" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IF16"
+text = "PLC card, 16 analogue inputs, current or voltage"
+source = "Rockwell 1756-TD002M, page 68 and 69. The terminals printed RTN are joined inside and carry their terminal number here. Drawn as two halves of 8 inputs"
+part = [
+  { symbol = "plc_analog_18", pins = "IN-0 IN-1 IN-2 IN-3 RTN10 IN-4 IN-5 IN-6 IN-7 iRTN-0 iRTN-1 iRTN-2 iRTN-3 RTN9 iRTN-4 iRTN-5 iRTN-6 iRTN-7" },
+  { symbol = "plc_analog_18", pins = "IN-8 IN-9 IN-10 IN-11 RTN28 IN-12 IN-13 IN-14 IN-15 iRTN-8 iRTN-9 iRTN-10 iRTN-11 RTN27 iRTN-12 iRTN-13 iRTN-14 iRTN-15" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IR6I"
+text = "PLC card, 6 separate RTD inputs"
+source = "Rockwell 1756-TD002M, page 96: channels 1, 3 and 5 on the even terminals, 0, 2 and 4 on the odd ones"
+part = [
+  { symbol = "plc_analog_18", pins = "IN-0/A IN-0/B RTN-0/C IN-2/A IN-2/B RTN-2/C IN-4/A IN-4/B RTN-4/C IN-1/A IN-1/B RTN-1/C IN-3/A IN-3/B RTN-3/C IN-5/A IN-5/B RTN-5/C" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OF8"
+text = "PLC card, 8 analogue outputs, current or voltage"
+source = "Rockwell 1756-TD002M, page 192. The terminals printed RTN are joined inside and carry their terminal number here"
+part = [
+  { box = "plc_analog_20", name = "PLC card box, analogue, 20 terminals", title = "ANALOGUE", top = "VOUT-0 IOUT-0 RTN5 VOUT-1 IOUT-1 VOUT-2 IOUT-2 RTN15 VOUT-3 IOUT-3", bottom = "VOUT-4 IOUT-4 RTN6 VOUT-5 IOUT-5 VOUT-6 IOUT-6 RTN16 VOUT-7 IOUT-7" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-IF8I"
+text = "PLC card, 8 separate analogue inputs, current or voltage"
+source = "Rockwell 1756-TD002M, page 59. IN_n/I is printed IN_n/I/SRC. Drawn as two halves of 4 inputs"
+part = [
+  { box = "plc_analog_4ch", name = "PLC card box, analogue, 4 separate channels, 12 terminals", title = "ANALOGUE", top = "IN_0/V IN_0/I RTN_0 IN_1/V IN_1/I RTN_1", bottom = "IN_2/V IN_2/I RTN_2 IN_3/V IN_3/I RTN_3" },
+  { symbol = "plc_analog_4ch", pins = "IN_4/V IN_4/I RTN_4 IN_5/V IN_5/I RTN_5 IN_6/V IN_6/I RTN_6 IN_7/V IN_7/I RTN_7" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1756-OF8I"
+text = "PLC card, 8 separate analogue outputs, current or voltage"
+source = "Rockwell 1756-TD002M, page 200. Drawn as two halves of 4 outputs. The V of OUT_n/V is cut off in that drawing and follows its voltage wiring"
+part = [
+  { symbol = "plc_analog_4ch", pins = "OUT_0/V OUT_0/I RTN_0 OUT_1/V OUT_1/I RTN_1 OUT_2/V OUT_2/I RTN_2 OUT_3/V OUT_3/I RTN_3" },
+  { symbol = "plc_analog_4ch", pins = "OUT_4/V OUT_4/I RTN_4 OUT_5/V OUT_5/I RTN_5 OUT_6/V OUT_6/I RTN_6 OUT_7/V OUT_7/I RTN_7" },
+]
+
+[[type]]
+checked = true
+name = "PLC-RACK-PSU-AC"
+text = "Power supply for a PLC rack, AC"
+source = "Rockwell 1756-IN619E, page 7: L1, L2 and protective earth, the third screw is not used. PE is a name by function"
+part = [
+  { box = "plc_rack_psu", name = "PLC rack power supply box, 3 terminals (L1 L2 PE)", title = "PSU", top = "L1 L2 PE", bottom = "" },
+]
+
+[[type]]
+checked = true
+name = "PLC-RACK-PSU-DC"
+text = "Power supply for a PLC rack, 24 V DC"
+source = "Rockwell 1756-IN619E, page 7: +, - and protective earth, the third screw is not used. PE is a name by function"
+part = [
+  { symbol = "plc_rack_psu", pins = "+ - PE" },
+]
+
+[[type]]
+checked = true
+name = "PLC-RACK-1ETH"
+text = "PLC rack module or controller, 1 network socket"
+source = "Rockwell cut sheets 1756-EN2T and 1756-L81E: one Ethernet port. ETH-1 is a name by function, USB is not drawn"
+part = [
+  { box = "plc_1eth", name = "PLC module box, one terminal (ETH-1)", title = "PLC", top = "", bottom = "ETH-1" },
+]
+
+[[type]]
+checked = true
+name = "PLC-RACK-2ETH"
+text = "PLC rack module, 2 network sockets"
+source = "Rockwell cut sheets 1756-EN2TR and 1756-EN4TR: two Ethernet ports. ETH-1 and ETH-2 are names by function, USB is not drawn"
+part = [
+  { box = "plc_2eth", name = "PLC module box, 2 terminals (ETH-1 ETH-2)", title = "PLC", top = "", bottom = "ETH-1 ETH-2" },
+]

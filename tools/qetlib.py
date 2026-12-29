@@ -343,14 +343,12 @@ def qetdt(t, syms):
     for part in t["part"]:
         if "box" in part:
             part_xml([(part["box"], " ".join(p["name"] for p in syms[part["box"]]["pins"]))])
-            for _ in part.get("inputs", "").split():
-                part_xml([("plc_input", "1")])
-            for _ in part.get("outputs", "").split():
-                part_xml([("plc_output", "1")])
         else:
             # Always the pin names, the symbol's own if the type gives none: with them QElectroTech
             # still knows the symbol on a computer where this library is not installed
             part_xml([(w["symbol"], w.get("pins") or " ".join(p["name"] for p in syms[w["symbol"]]["pins"])) for w in ways_of(part)])
+        for channel, _ in syms[part.get("box") or ways_of(part)[0]["symbol"]].get("ios", []):  # a PLC box brings its channels
+            part_xml([("plc_input" if channel == "entree_digitale" else "plc_output", "1")])
     out += ['    </parts>', '</devicetype>', '']
     return "\n".join(out)
 

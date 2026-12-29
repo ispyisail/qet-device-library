@@ -1,0 +1,49 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,ean,source
+Allen-Bradley,1756-IB16,"ControlLogix card, 16 digital inputs, 24 V DC",,PLC-1756-IB16,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 98"
+Allen-Bradley,1756-IB16K,"ControlLogix card, 16 digital inputs, 24 V DC, coated",,PLC-1756-IB16,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 98"
+Allen-Bradley,1756-IA16,"ControlLogix card, 16 digital inputs, 120 V AC",,PLC-1756-IA16,PLC,120 V AC,,,,,,"Rockwell 1756-UM058K, page 97"
+Allen-Bradley,1756-IA16K,"ControlLogix card, 16 digital inputs, 120 V AC, coated",,PLC-1756-IA16,PLC,120 V AC,,,,,,"Rockwell 1756-UM058K, page 97"
+Allen-Bradley,1756-IB32,"ControlLogix card, 32 digital inputs, 24 V DC",,PLC-1756-IB32,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 102"
+Allen-Bradley,1756-IB32K,"ControlLogix card, 32 digital inputs, 24 V DC, coated",,PLC-1756-IB32,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 102"
+Allen-Bradley,1756-OB16E,"ControlLogix card, 16 digital outputs, 24 V DC, electronic fuses",,PLC-1756-OB16E,PLC,24 V DC,1 A,,,,,"Rockwell 1756-UM058K, page 112"
+Allen-Bradley,1756-OB16EK,"ControlLogix card, 16 digital outputs, 24 V DC, electronic fuses, coated",,PLC-1756-OB16E,PLC,24 V DC,1 A,,,,,"Rockwell 1756-UM058K, page 112"
+Allen-Bradley,1756-OA16,"ControlLogix card, 16 digital outputs, 120/240 V AC",,PLC-1756-OA16,PLC,120/240 V AC,0.5 A,,,,,"Rockwell 1756-UM058K, page 108"
+Allen-Bradley,1756-OA16K,"ControlLogix card, 16 digital outputs, 120/240 V AC, coated",,PLC-1756-OA16,PLC,120/240 V AC,0.5 A,,,,,"Rockwell 1756-UM058K, page 108"
+Allen-Bradley,1756-OB32,"ControlLogix card, 32 digital outputs, 24 V DC",,PLC-1756-OB32,PLC,24 V DC,0.5 A,,,,,"Rockwell 1756-UM058K, page 114. 0.5 A up to 50 °C, Rockwell 1756-TD002M, page 176"
+Allen-Bradley,1756-OB32K,"ControlLogix card, 32 digital outputs, 24 V DC, coated",,PLC-1756-OB32,PLC,24 V DC,0.5 A,,,,,"Rockwell 1756-UM058K, page 114. 0.5 A up to 50 °C, Rockwell 1756-TD002M, page 176"
+Allen-Bradley,1756-OW16I,"ControlLogix card, 16 separate relay outputs, NO",,PLC-1756-OW16I,PLC,,,,,,,"Rockwell 1756-UM058K, page 119"
+Allen-Bradley,1756-OW16IK,"ControlLogix card, 16 separate relay outputs, NO, coated",,PLC-1756-OW16I,PLC,,,,,,,"Rockwell 1756-UM058K, page 119"
+Allen-Bradley,1756-OB16I,"ControlLogix card, 16 separate digital outputs, 24 V DC",,PLC-1756-OB16I,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 112"
+Allen-Bradley,1756-IB16I,"ControlLogix card, 16 separate digital inputs, 24 V DC",,PLC-1756-IB16I,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 100"
+Allen-Bradley,1756-IB16IK,"ControlLogix card, 16 separate digital inputs, 24 V DC, coated",,PLC-1756-IB16I,PLC,24 V DC,,,,,,"Rockwell 1756-UM058K, page 100"
+Allen-Bradley,1756-IF8,"ControlLogix card, 8 analogue inputs, current or voltage",,PLC-1756-IF8,PLC,,,,,,,"Rockwell 1756-TD002M, page 51"
+Allen-Bradley,1756-IF8K,"ControlLogix card, 8 analogue inputs, current or voltage, coated",,PLC-1756-IF8,PLC,,,,,,,"Rockwell 1756-TD002M, page 51"
+Allen-Bradley,1756-IF16,"ControlLogix card, 16 analogue inputs, current or voltage",,PLC-1756-IF16,PLC,,,,,,,"Rockwell 1756-TD002M, page 68"
+Allen-Bradley,1756-IF16K,"ControlLogix card, 16 analogue inputs, current or voltage, coated",,PLC-1756-IF16,PLC,,,,,,,"Rockwell 1756-TD002M, page 68"
+Allen-Bradley,1756-IR6I,"ControlLogix card, 6 separate RTD inputs",,PLC-1756-IR6I,PLC,,,,,,,"Rockwell 1756-TD002M, page 96"
+Allen-Bradley,1756-OF8,"ControlLogix card, 8 analogue outputs, current or voltage",,PLC-1756-OF8,PLC,,,,,,,"Rockwell 1756-TD002M, page 192"
+Allen-Bradley,1756-OF8K,"ControlLogix card, 8 analogue outputs, current or voltage, coated",,PLC-1756-OF8,PLC,,,,,,,"Rockwell 1756-TD002M, page 192"
+Allen-Bradley,1756-IF8I,"ControlLogix card, 8 separate analogue inputs, current or voltage",,PLC-1756-IF8I,PLC,,,,,,,"Rockwell 1756-TD002M, page 59"
+Allen-Bradley,1756-IF8IK,"ControlLogix card, 8 separate analogue inputs, current or voltage, coated",,PLC-1756-IF8I,PLC,,,,,,,"Rockwell 1756-TD002M, page 59"
+Allen-Bradley,1756-OF8I,"ControlLogix card, 8 separate analogue outputs, current or voltage",,PLC-1756-OF8I,PLC,,,,,,,"Rockwell 1756-TD002M, page 200"
+Allen-Bradley,1756-OF8IK,"ControlLogix card, 8 separate analogue outputs, current or voltage, coated",,PLC-1756-OF8I,PLC,,,,,,,"Rockwell 1756-TD002M, page 200"
+Allen-Bradley,1756-PA50,"ControlLogix rack power supply, slim, 8 A at 5 V",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,78,140,145,,"Rockwell 1756-TD005I, page 2"
+Allen-Bradley,1756-PA50K,"ControlLogix rack power supply, slim, 8 A at 5 V, coated",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,78,140,145,,"Rockwell 1756-TD005I, page 2"
+Allen-Bradley,1756-PA72,"ControlLogix rack power supply, 10 A at 5 V",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,112,140,145,,"Rockwell 1756-TD005I, page 2"
+Allen-Bradley,1756-PA72K,"ControlLogix rack power supply, 10 A at 5 V, coated",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,112,140,145,,"Rockwell 1756-TD005I, page 2"
+Allen-Bradley,1756-PA75,"ControlLogix rack power supply, 13 A at 5 V",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,112,140,145,,"Rockwell 1756-TD005I, page 2"
+Allen-Bradley,1756-PA75K,"ControlLogix rack power supply, 13 A at 5 V, coated",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,112,140,145,,"Rockwell 1756-TD005I, page 2"
+Allen-Bradley,1756-PB50,"ControlLogix rack power supply, slim, 8 A at 5 V",,PLC-RACK-PSU-DC,PLC,18 to 32 V DC,,78,140,145,,"Rockwell 1756-TD005I, page 4 and 5"
+Allen-Bradley,1756-PB50K,"ControlLogix rack power supply, slim, 8 A at 5 V, coated",,PLC-RACK-PSU-DC,PLC,18 to 32 V DC,,78,140,145,,"Rockwell 1756-TD005I, page 4 and 5"
+Allen-Bradley,1756-PB72,"ControlLogix rack power supply, 10 A at 5 V",,PLC-RACK-PSU-DC,PLC,18 to 32 V DC,,112,140,145,,"Rockwell 1756-TD005I, page 4 and 5"
+Allen-Bradley,1756-PB72K,"ControlLogix rack power supply, 10 A at 5 V, coated",,PLC-RACK-PSU-DC,PLC,18 to 32 V DC,,112,140,145,,"Rockwell 1756-TD005I, page 4 and 5"
+Allen-Bradley,1756-PB75,"ControlLogix rack power supply, 13 A at 5 V",,PLC-RACK-PSU-DC,PLC,18 to 32 V DC,,112,140,145,,"Rockwell 1756-TD005I, page 4 and 5"
+Allen-Bradley,1756-PB75K,"ControlLogix rack power supply, 13 A at 5 V, coated",,PLC-RACK-PSU-DC,PLC,18 to 32 V DC,,112,140,145,,"Rockwell 1756-TD005I, page 4 and 5"
+Allen-Bradley,1756-EN2T,"ControlLogix EtherNet/IP module, 1 port",,PLC-RACK-1ETH,PLC,,,,,,,Rockwell cut sheet 1756-EN2T
+Allen-Bradley,1756-EN2TR,"ControlLogix EtherNet/IP module, 2 ports",,PLC-RACK-2ETH,PLC,,,,,,,Rockwell cut sheet 1756-EN2TR
+Allen-Bradley,1756-EN4TR,"ControlLogix EtherNet/IP module, 2 ports",,PLC-RACK-2ETH,PLC,,,,,,,Rockwell cut sheet 1756-EN4TR
+Allen-Bradley,1756-L81E,"ControlLogix 5580 controller, 3 MB, 1 network port",,PLC-RACK-1ETH,PLC,,,,,,,Rockwell cut sheet 1756-L81E
+Allen-Bradley,1756-L82E,"ControlLogix 5580 controller, 5 MB, 1 network port",,PLC-RACK-1ETH,PLC,,,,,,,Rockwell cut sheet 1756-L82E
+Allen-Bradley,1756-L83E,"ControlLogix 5580 controller, 10 MB, 1 network port",,PLC-RACK-1ETH,PLC,,,,,,,Rockwell cut sheet 1756-L83E
+Allen-Bradley,1756-L84E,"ControlLogix 5580 controller, 20 MB, 1 network port",,PLC-RACK-1ETH,PLC,,,,,,,Rockwell cut sheet 1756-L84E
+Allen-Bradley,1756-L85E,"ControlLogix 5580 controller, 40 MB, 1 network port",,PLC-RACK-1ETH,PLC,,,,,,,Rockwell cut sheet 1756-L85E
