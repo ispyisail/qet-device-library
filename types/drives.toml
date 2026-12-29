@@ -1,0 +1,35 @@
+# Frequency converters and soft starters.
+
+[[type]]
+name = "VFD-PF525"
+text = "Frequency converter, PowerFlex 525"
+source = "Rockwell publication 520-UM001K, pages 37 to 43: power, control and relays R1-R2 NO, R5-R6 NC"
+checked = true
+part = [
+  { box = "drive_power_3ph", title = "DRIVE", kind = "coil", top = "R/L1 S/L2 T/L3 PE", bottom = "U/T1 V/T2 W/T3 DC- DC+/BR+ BR-" },
+  { box = "drive_control_24", title = "DRIVE I/O", top = "01 02 03 04 05 06 07 08 S1 S2 S+", bottom = "11 12 13 14 15 16 17 18 19 C1 C2" },
+  { symbol = "contact_no", pins = "R2 R1" },
+  { symbol = "contact_nc", pins = "R5 R6" },
+]
+
+[[type]]
+name = "VFD-PF523"
+text = "Frequency converter, PowerFlex 523"
+source = "Rockwell publication 520-UM001K, pages 37 to 43: power, control and relay R2 common, R1 NO, R3 NC"
+checked = true
+part = [
+  { box = "drive_power_3ph", title = "DRIVE", kind = "coil", top = "R/L1 S/L2 T/L3 PE", bottom = "U/T1 V/T2 W/T3 DC- DC+/BR+ BR-" },
+  { box = "drive_control_13", title = "DRIVE I/O", top = "01 02 03 04 05 06", bottom = "11 12 13 14 15 C1 C2" },
+  { symbol = "contact_co", pins = "R2 R3 R1" },
+]
+
+[[type]]
+name = "SOFTSTARTER-SMC3"
+text = "Soft starter, SMC-3"
+source = "Rockwell, Bulletin 150 SMC-3 typical wiring diagrams, IEC: main 1-6, control A1 A2 IN1 IN2, fault 97-98, auxiliary 13-14"
+checked = true
+part = [
+  { box = "soft_starter_3ph", title = "SOFT START", kind = "coil", top = "1 3 5 A1 A2", bottom = "2 4 6 IN1 IN2" },
+  { symbol = "contact_no", pins = "97 98" },
+  { symbol = "contact_no", pins = "13 14" },
+]

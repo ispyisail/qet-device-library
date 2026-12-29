@@ -62,3 +62,31 @@ part = [
   { symbol = "socket_1p", pins = "C1" },
   { symbol = "socket_1p", pins = "C2" },
 ]
+
+[[type]]
+name = "SOLENOID-VALVE"
+text = "Solenoid valve"
+source = "Depends on the product, compare with yours: valve plug 1 and 2, earth not drawn; some coils print A1-A2"
+checked = true
+part = [
+  { symbol = "valve", pins = "1 2" },
+]
+
+[[type]]
+name = "MOTOR-3PH-6W"
+text = "Motor, 3-phase, 6 terminals for star-delta"
+source = "Marking standard, from memory: U1 V1 W1 PE, U2 V2 W2 in the terminal box order W2 U2 V2"
+checked = true
+part = [
+  { symbol = "motor_3ph_6w", pins = "U1 V1 W1 PE W2 U2 V2" },
+]
+
+[[type]]
+name = "MOTOR-3PH-PTC"
+text = "Motor, 3-phase, with thermistor"
+source = "Marking standard, from memory: U1 V1 W1 PE, thermistor TP1-TP2; older motors print T1-T2"
+checked = true
+part = [
+  { symbol = "motor_3ph", pins = "U1 V1 W1 PE" },
+  { symbol = "thermistor", pins = "TP1 TP2" },
+]

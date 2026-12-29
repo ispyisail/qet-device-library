@@ -1,0 +1,55 @@
+# PLC cards. Inputs and outputs are drawn one by one where they are used.
+
+[[type]]
+name = "PLC-1769-IQ16"
+text = "PLC card, 16 digital inputs 24 V DC"
+source = "Rockwell publication 1769-TD006G, page 40: IN 0 to 7 on DC COM 1, IN 8 to 15 on DC COM 2"
+checked = true
+part = [
+  { box = "plc_16di", title = "16 INPUTS", kind = "plc", top = "DCCOM1 DCCOM2", bottom = "", inputs = "IN0 IN1 IN2 IN3 IN4 IN5 IN6 IN7 IN8 IN9 IN10 IN11 IN12 IN13 IN14 IN15" },
+]
+
+[[type]]
+name = "PLC-1769-OB16"
+text = "PLC card, 16 digital outputs 24 V DC"
+source = "Rockwell publication 1769-TD006G, page 69: +VDC, DC COM, OUT 0 to 15"
+checked = true
+part = [
+  { box = "plc_16do", title = "16 OUTPUTS", kind = "plc", top = "+VDC DCCOM", bottom = "", outputs = "OUT0 OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7 OUT8 OUT9 OUT10 OUT11 OUT12 OUT13 OUT14 OUT15" },
+]
+
+[[type]]
+name = "PLC-1769-OB8"
+text = "PLC card, 8 digital outputs 24 V DC, 2 A"
+source = "Rockwell publication 1769-TD006G, page 67: OUT 0 to 3 on +VDC 1 and DC COM 1, OUT 4 to 7 on +VDC 2 and DC COM 2"
+checked = true
+part = [
+  { box = "plc_8do", title = "8 OUTPUTS", kind = "plc", top = "+VDC1 DCCOM1 +VDC2 DCCOM2", bottom = "", outputs = "OUT0 OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7" },
+]
+
+[[type]]
+name = "PLC-1769-OW8"
+text = "PLC card, 8 relay outputs"
+source = "Rockwell publication 1769-TD006G, page 105: OUT 0 to 3 on VAC-VDC 1, OUT 4 to 7 on VAC-VDC 2"
+checked = true
+part = [
+  { box = "plc_8ro", title = "8 RELAYS", kind = "plc", top = "VACVDC1 VACVDC2", bottom = "", outputs = "OUT0 OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7" },
+]
+
+[[type]]
+name = "PLC-1769-IF4"
+text = "PLC card, 4 analogue inputs"
+source = "Rockwell publication 1769-TD006G, page 11. COM0 to COM3 are the four terminals printed ANLG Com, numbered here to tell them apart"
+checked = true
+part = [
+  { box = "plc_4ai", title = "4 ANALOGUE IN", top = "Vin0+ V/Iin0- Iin0+ COM0 Vin1+ V/Iin1- Iin1+ COM1", bottom = "Vin2+ V/Iin2- Iin2+ COM2 Vin3+ V/Iin3- Iin3+ COM3 +24VDC DCNEUT" },
+]
+
+[[type]]
+name = "PLC-1769-OF2"
+text = "PLC card, 2 analogue outputs"
+source = "Rockwell publication 1769-TD006G, page 80. COM0 and COM1 are the two terminals printed ANLG Com, numbered here to tell them apart"
+checked = true
+part = [
+  { box = "plc_2ao", title = "2 ANALOGUE OUT", top = "Vout0+ Iout0+ COM0 Vout1+ Iout1+ COM1", bottom = "+24VDC DCNEUT" },
+]

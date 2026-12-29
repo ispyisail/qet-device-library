@@ -1,0 +1,27 @@
+# Safety relays.
+
+[[type]]
+name = "SAFETY-PNOZ-X3P"
+text = "Safety relay, 3 NO + 1 NC, PNOZ X3P 24 V"
+source = "Pilz operating manual 20899-EN-15, page 9, type 24 VAC/DC"
+checked = true
+part = [
+  { box = "safety_relay_3ch", title = "SAFETY", kind = "coil", top = "A1 S11 S12 S13 S14 S21 S22 S31 S32 S33 S34", bottom = "A2 Y30 Y31 Y32" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_nc", pins = "41 42" },
+]
+
+[[type]]
+name = "SAFETY-GSR-CI"
+text = "Safety relay, 3 NO + 1 NC, Guardmaster CI 440R-S13R2"
+source = "Rockwell publication 440R-RM002B, page 31, figure 26. Figure 1 on page 9 also shows Y32: compare with the relay"
+checked = true
+part = [
+  { box = "safety_relay_2ch", title = "SAFETY", kind = "coil", top = "A1 S11 S12 L11", bottom = "S21 S22 S34 A2" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_nc", pins = "41 42" },
+]

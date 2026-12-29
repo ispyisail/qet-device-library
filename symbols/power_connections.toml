@@ -10,6 +10,41 @@ pins = ["0 -30 n", "20 -30 n", "40 -30 n", "60 -30 n"]
 label = [-8, -19]
 function = [-10, -4]
 
+[motor_3ph_6w]
+en = "Motor, 3-phase, 6 terminals"
+de = "Motor, dreiphasig, 6 Klemmen"
+fr = "Moteur triphasé, 6 bornes"
+folder = "power"
+link = "simple"
+pole = ["circle 30 0 20", "text 23.3 1 12 M", "text 23.8 13 8 3~",
+        "poly 0 -30 0 -10 12.68 -10", "line 20 -30 20 -17.32", "line 40 -30 40 -17.32", "poly 60 -30 60 -10 47.32 -10",
+        "poly 0 30 0 10 12.68 10", "line 20 30 20 17.32", "line 40 30 40 17.32"]
+pins = ["0 -30 n", "20 -30 n", "40 -30 n", "60 -30 n", "0 30 s", "20 30 s", "40 30 s"]
+label = [-8, -19]
+function = [-10, -4]
+
+[thermistor]
+en = "Thermistor"
+de = "Kaltleiter"
+fr = "Thermistance"
+folder = "power"
+link = "simple"
+pole = ["rect -4 -10 8 20", "line 0 -30 0 -10", "line 0 10 0 30", "poly -10 10 -7 10 7 -10 thin", "text -16 4 7 ϑ"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-20, -19]
+function = [-22, -4]
+
+[valve]
+en = "Solenoid valve"
+de = "Magnetventil"
+fr = "Électrovanne"
+folder = "power"
+link = "simple"
+pole = ["rect -14 -8 28 16", "line 0 -30 0 -8", "line 0 8 0 30", "line 14 0 32 0 dashed thin", "shape 22 -5 22 5 32 0", "shape 42 -5 42 5 32 0"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-22, -19]
+function = [-24, -4]
+
 # Sheet references show the other sheet in place of the label, so the wire's name goes in the function.
 # Terminals: the number is part of the label (-X1:3), so the pin names stay hidden.
 [terminal]

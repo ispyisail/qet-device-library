@@ -107,8 +107,9 @@ def box_symbol(type_name, part):
           [("sortie_digitale", a) for a in part.get("outputs", "").split()]
     kind = part.get("kind", "")
     text = part["title"] + ", " + type_name
+    side = 50 if kind == "coil" else 8      # QElectroTech draws the table of contacts under the label: keep it off the box
     return dict(name=part["box"], names={"en": f"Box: {part['title']} ({part['box']})"}, folder="boxes", shapes=shapes, pins=pins,
-                link=f"master {kind}" if kind else "simple", label=[x0 - 8, -29], function=[x0 - 10, -14],
+                link=f"master {kind}" if kind else "simple", label=[x0 - side, -29], function=[x0 - side - 2, -14 if side == 8 else -44],
                 ios=ios, table_x=x0 + width + 40, poles=1, file="types", made_from=text)
 
 
@@ -319,18 +320,19 @@ def svg(s, pins=None, scale=1.5):
     return f'<svg viewBox="{x1} {y1} {w} {h}" width="{w * scale:.0f}" height="{h * scale:.0f}" stroke="currentColor" role="img" aria-label={quoteattr(s["names"]["en"])}>{"".join(parts)}</svg>'
 
 
-def page(syms, types):
+def page(syms, types, all_syms=None):
+    all_syms = all_syms or syms
     used = {}
     for t in types:
         for part in t["part"]:
             for w in ways_of(part):
                 used.setdefault(w.get("symbol") or w["box"], set()).add(t["name"])
-    out = ['<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>QET library pilot</title>',
+    out = ['<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>QET library</title>',
            '<style>body{font:15px/1.45 system-ui,sans-serif;margin:2rem auto;max-width:70rem;padding:0 1rem;color:#1c2126;background:#fff}'
            'h1{font-size:1.6rem}h2{margin-top:2.5rem}.t{border-top:1px solid #ccd2d8;padding:.8rem 0}.t h3{margin:0;font-size:1rem}.t p{margin:.1rem 0;color:#56606a}'
            '.row{display:flex;flex-wrap:wrap;gap:1.8rem;align-items:flex-end}figure{margin:.4rem 0;text-align:center}figcaption{font-size:.78rem;color:#56606a;max-width:11rem}'
            '@media(prefers-color-scheme:dark){body{background:#15181b;color:#e4e8eb}.t p,figcaption{color:#a3adb6}.t{border-color:#3a4249}}</style>',
-           f'<h1>QET library pilot</h1><p>{len(types)} device types drawn with {len(syms)} symbols. {sum(t["checked"] for t in types)} of {len(types)} types have pin names a person has checked.</p>']
+           f'<h1>QET library</h1><p>{len(types)} device types drawn with {len(syms)} symbols. {sum(t["checked"] for t in types)} of {len(types)} types have pin names a person has checked.</p>']
     out.append('<h2>Symbols</h2><div class="row">')
     for number, (n, s) in enumerate(syms.items(), 1):
         who = len(used.get(n, ()))
@@ -339,7 +341,7 @@ def page(syms, types):
     for t in types:
         out.append(f'<div class="t"><h3>{escape(t["name"])}</h3><p>{escape(t["text"])}. {"Checked" if t["checked"] else "Not checked yet"}: {escape(t["source"])}</p><div class="row">')
         for part in t["part"]:
-            ways = [f'<figure>{svg(syms[w.get("symbol") or w["box"]], w.get("pins", "").split() or None)}</figure>' for w in ways_of(part)]
+            ways = [f'<figure>{svg(all_syms[w.get("symbol") or w["box"]], w.get("pins", "").split() or None)}</figure>' for w in ways_of(part)]
             out.append(" or ".join(ways))
         out.append('</div></div>')
     out.append('</html>')
@@ -362,6 +364,11 @@ def build():
     for t in types:
         (OUT / "devicetypes" / (re.sub(r'[/\\:*?"<>|]', "_", t["name"]) + ".qetdt")).write_text(qetdt(t, syms), encoding="utf-8")
     (OUT / "index.html").write_text(page(syms, types), encoding="utf-8")
+    # What a person still has to check: the open types, and the symbols only they use
+    waiting = [t for t in types if not t["checked"]]
+    of = lambda ts: {w.get("symbol") or w["box"] for t in ts for p in t["part"] for w in ways_of(p)}
+    fresh = of(waiting) - of(t for t in types if t["checked"])
+    (OUT / "to-check.html").write_text(page({n: s for n, s in syms.items() if n in fresh}, waiting, syms), encoding="utf-8")
     print(f"{len(types)} device types, {len(syms)} symbols -> {OUT}")
 
 

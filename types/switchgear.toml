@@ -87,3 +87,139 @@ part = [
   { symbol = "contact_nc", pins = "95 96" },
   { symbol = "contact_no", pins = "97 98" },
 ]
+
+[[type]]
+name = "CB-4P"
+text = "Circuit breaker, 4 poles"
+source = "Marking standard, from memory: main circuit 1-8, neutral on 7-8"
+checked = true
+part = [
+  { symbol = "breaker_4p", pins = "1 2 3 4 5 6 7 8" },
+]
+
+[[type]]
+name = "CB-3P-1CO"
+text = "Circuit breaker, 3 poles, auxiliary changeover contact"
+source = "Marking standard, from memory: main circuit 1-6, auxiliary 11-12-14"
+checked = true
+part = [
+  { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+]
+
+[[type]]
+name = "MPCB-3P-1NO"
+text = "Motor protection circuit breaker, 3 poles, auxiliary 1 NO"
+source = "Marking standard, from memory: main circuit 1-6, auxiliary 13-14"
+checked = true
+part = [
+  { symbol = "breaker_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "13 14" },
+]
+
+[[type]]
+name = "FUSE-1P"
+text = "Fuse, 1 pole"
+source = "Depends on the product, compare with yours: 1-2; many fuse holders carry no marking"
+checked = true
+part = [
+  { symbol = "fuse_1p", pins = "1 2" },
+]
+
+[[type]]
+name = "FUSE-3P"
+text = "Fuses, 3 poles"
+source = "Depends on the product, compare with yours: 1-6; many fuse holders carry no marking"
+checked = true
+part = [
+  { symbol = "fuse_3p", pins = "1 2 3 4 5 6" },
+]
+
+[[type]]
+name = "RCD-2P"
+text = "Residual current device, 2 poles"
+source = "Depends on the product, compare with yours: 1-4 with the neutral on 3-4; many makers print N on both sides instead"
+checked = true
+part = [
+  { symbol = "rcd_2p", pins = "1 2 3 4" },
+]
+
+[[type]]
+name = "RCD-4P"
+text = "Residual current device, 4 poles"
+source = "Depends on the product, compare with yours: 1-8 with the neutral on 7-8; many makers print N on both sides instead"
+checked = true
+part = [
+  { symbol = "rcd_4p", pins = "1 2 3 4 5 6 7 8" },
+]
+
+[[type]]
+name = "RCBO-2P"
+text = "Circuit breaker with residual current protection, 2 poles"
+source = "Depends on the product, compare with yours: 1-4 with the neutral on 3-4; many makers print N on both sides instead"
+checked = true
+part = [
+  { symbol = "rcbo_2p", pins = "1 2 3 4" },
+]
+
+[[type]]
+name = "DISCONNECTOR-3P"
+text = "Switch-disconnector, 3 poles"
+source = "Depends on the product, compare with yours: 1-6; some makers print L1-T1 L2-T2 L3-T3"
+checked = true
+part = [
+  { symbol = "disconnector_3p", pins = "1 2 3 4 5 6" },
+]
+
+[[type]]
+name = "DISCONNECTOR-4P"
+text = "Switch-disconnector, 4 poles"
+source = "Depends on the product, compare with yours: 1-8 with the neutral on 7-8; some makers print L1-T1 to N"
+checked = true
+part = [
+  { symbol = "disconnector_4p", pins = "1 2 3 4 5 6 7 8" },
+]
+
+[[type]]
+name = "CONTACTOR-3P"
+text = "Contactor, 3 main contacts"
+source = "Marking standard, from memory: coil A1-A2, main 1-6"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_3p", pins = "1 2 3 4 5 6" },
+]
+
+[[type]]
+name = "CONTACTOR-3P-2NO"
+text = "Contactor, 3 main contacts, auxiliary 2 NO"
+source = "Marking standard, from memory: coil A1-A2, main 1-6, auxiliary 13-14 and 23-24"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+]
+
+[[type]]
+name = "CONTACTOR-3P-1NO1NC"
+text = "Contactor, 3 main contacts, auxiliary 1 NO + 1 NC"
+source = "Marking standard, from memory: coil A1-A2, main 1-6, auxiliary 13-14 and 21-22"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+name = "CONTACTOR-4P"
+text = "Contactor, 4 main contacts"
+source = "Marking standard, from memory: coil A1-A2, main 1-8"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_main_4p", pins = "1 2 3 4 5 6 7 8" },
+]

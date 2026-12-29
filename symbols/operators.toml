@@ -65,3 +65,83 @@ pole = ["line 0 -30 0 -10", "poly -7 -10 0 10 0 30", "arc -24 -4.5 12 7 200 140"
 pins = ["0 -30 n", "0 30 s"]
 label = [-32, -19]
 function = [-34, -4]
+
+[selector_key_no]
+en = "Key switch, 2 positions, NO"
+de = "Schlüsselschalter, 2 Stellungen, Schließer"
+fr = "Commutateur à clé, 2 positions (NO)"
+folder = "operators"
+link = "master commutator"
+pole = ["line 0 -30 0 -10", "poly -7 -10 0 10 0 30", "circle -20 -6 3", "poly -20 -3 -20 8 -17 8 thin", "line -20 5 -17 5 thin",
+        "line -20 0 -3.5 0 dashed thin"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-29, -19]
+function = [-31, -4]
+
+[limit_no]
+en = "Position switch, NO"
+de = "Positionsschalter, Schließer"
+fr = "Interrupteur de position (NO)"
+folder = "operators"
+link = "master commutator"
+pole = ["line 0 -30 0 -10", "poly -7 -10 0 10 0 30", "shape -5.25 -5 -1.75 5 -10 2"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-18, -19]
+function = [-20, -4]
+
+[limit_nc]
+en = "Position switch, NC"
+de = "Positionsschalter, Öffner"
+fr = "Interrupteur de position (NF)"
+folder = "operators"
+link = "master commutator"
+pole = ["poly 0 -30 0 -9 7 -9", "poly 6 -12 0 10 0 30", "shape 4.09 -5 1.36 5 -5 -1"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-15, -19]
+function = [-17, -4]
+
+[pressure_switch_co]
+en = "Pressure switch, changeover"
+de = "Druckschalter, Wechsler"
+fr = "Pressostat, inverseur"
+folder = "operators"
+link = "simple"
+pole = ["poly 20 -30 20 -8 12 -8", "line 0 -30 0 -10", "poly 15 -10 0 10 0 30",
+        "rect -28 -7 14 14", "text -24 4 8 p", "line -14 0 7.5 0 dashed thin"]
+pins = ["0 30 s Common", "20 -30 n Nc", "0 -30 n No"]
+label = [-36, -19]
+function = [-38, -4]
+
+# Sensors: supply + at the top, output and supply - at the bottom.
+[sensor_2w]
+en = "Proximity switch, 2 wires"
+de = "Näherungsschalter, 2 Leiter"
+fr = "Détecteur de proximité, 2 fils"
+folder = "operators"
+link = "simple"
+pole = ["rect -10 -15 35 30", "line 0 -30 0 -15", "line 0 15 0 30", "shape 12 -8 20 0 12 8 4 0", "line 10 -6 10 6 thin", "line 14 -6 14 6 thin"]
+pins = ["0 -30 n", "0 30 s"]
+label = [-18, -19]
+function = [-20, -4]
+
+[sensor_3w]
+en = "Proximity switch, 3 wires"
+de = "Näherungsschalter, 3 Leiter"
+fr = "Détecteur de proximité, 3 fils"
+folder = "operators"
+link = "simple"
+pole = ["rect -10 -15 40 30", "line 0 -30 0 -15", "line 0 15 0 30", "line 20 15 20 30", "shape 12 -8 20 0 12 8 4 0", "line 10 -6 10 6 thin", "line 14 -6 14 6 thin"]
+pins = ["0 -30 n", "0 30 s", "20 30 s"]
+label = [-18, -19]
+function = [-20, -4]
+
+[sensor_4w]
+en = "Proximity switch, 4 wires, NO + NC"
+de = "Näherungsschalter, 4 Leiter, Schließer + Öffner"
+fr = "Détecteur de proximité, 4 fils (NO + NF)"
+folder = "operators"
+link = "simple"
+pole = ["rect -10 -15 60 30", "line 0 -30 0 -15", "line 0 15 0 30", "line 20 15 20 30", "line 40 15 40 30", "shape 12 -8 20 0 12 8 4 0", "line 10 -6 10 6 thin", "line 14 -6 14 6 thin"]
+pins = ["0 -30 n", "0 30 s", "20 30 s", "40 30 s"]
+label = [-18, -19]
+function = [-20, -4]

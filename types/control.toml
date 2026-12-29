@@ -79,3 +79,186 @@ text = "Level switch, 1 NO"
 source = "EN 50005: 13-14. A sensor's own markings differ by product"
 checked = true
 part = [ { symbol = "level_switch_no", pins = "13 14" } ]
+
+[[type]]
+name = "RELAY-1CO"
+text = "Relay, 1 changeover contact"
+source = "Marking standard, from memory: coil A1-A2, contact 11-12-14"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+]
+
+[[type]]
+name = "RELAY-3CO"
+text = "Plug-in relay, 3 changeover contacts"
+source = "Marking standard, from memory: coil A1-A2, contacts 11-12-14 to 31-32-34"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+  { ways = [ { symbol = "contact_co", pins = "21 22 24" }, { symbol = "contact_no", pins = "21 24" }, { symbol = "contact_nc", pins = "21 22" } ] },
+  { ways = [ { symbol = "contact_co", pins = "31 32 34" }, { symbol = "contact_no", pins = "31 34" }, { symbol = "contact_nc", pins = "31 32" } ] },
+]
+
+[[type]]
+name = "RELAY-4CO"
+text = "Plug-in relay, 4 changeover contacts"
+source = "Marking standard, from memory: coil A1-A2, contacts 11-12-14 to 41-42-44"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+  { ways = [ { symbol = "contact_co", pins = "21 22 24" }, { symbol = "contact_no", pins = "21 24" }, { symbol = "contact_nc", pins = "21 22" } ] },
+  { ways = [ { symbol = "contact_co", pins = "31 32 34" }, { symbol = "contact_no", pins = "31 34" }, { symbol = "contact_nc", pins = "31 32" } ] },
+  { ways = [ { symbol = "contact_co", pins = "41 42 44" }, { symbol = "contact_no", pins = "41 44" }, { symbol = "contact_nc", pins = "41 42" } ] },
+]
+
+[[type]]
+name = "RELAY-4NO"
+text = "Contactor relay, 4 NO"
+source = "Marking standard, from memory: 40E: coil A1-A2, contacts 13-14 23-24 33-34 43-44"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+name = "RELAY-3NO1NC"
+text = "Contactor relay, 3 NO + 1 NC"
+source = "Marking standard, from memory: 31E: coil A1-A2, contacts 13-14 21-22 33-34 43-44"
+checked = true
+part = [
+  { symbol = "coil", pins = "A1 A2" },
+  { symbol = "contact_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+  { symbol = "contact_no", pins = "43 44" },
+]
+
+[[type]]
+name = "TIMER-ON-2CO"
+text = "Time relay, on-delay, 2 changeover contacts"
+source = "Marking standard, from memory: coil A1-A2, delayed contacts 15-16-18 and 25-26-28"
+checked = true
+part = [
+  { symbol = "coil_on_delay", pins = "A1 A2" },
+  { symbol = "contact_co_on_delay", pins = "15 16 18" },
+  { symbol = "contact_co_on_delay", pins = "25 26 28" },
+]
+
+[[type]]
+name = "TIMER-OFF-1CO"
+text = "Time relay, off-delay without auxiliary supply, 1 changeover contact"
+source = "Marking standard, from memory: coil A1-A2, delayed contact 15-16-18"
+checked = true
+part = [
+  { symbol = "coil_off_delay", pins = "A1 A2" },
+  { symbol = "contact_co_off_delay", pins = "15 16 18" },
+]
+
+[[type]]
+name = "TIMER-MULTI-1CO"
+text = "Time relay, multifunction, with control input, 1 changeover contact"
+source = "ABB 2CDC111058D0201, CT-D range: supply A1-A2, control input Y1/B1, contact 15-16-18"
+checked = true
+part = [
+  { box = "timer_multi", title = "TIMER", kind = "coil", top = "A1 Y1/B1", bottom = "A2" },
+  { symbol = "contact_co", pins = "15 16 18" },
+]
+
+[[type]]
+name = "PHASE-MONITOR-1CO"
+text = "Phase monitoring relay, 1 changeover contact"
+source = "Depends on the product, compare with yours: L1 L2 L3, contact 11-12-14; others use 15-16-18"
+checked = true
+part = [
+  { box = "phase_monitor", title = "3~ U", kind = "coil", top = "L1 L2 L3", bottom = "" },
+  { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
+]
+
+[[type]]
+name = "PUSHBUTTON-1NO1NC"
+text = "Pushbutton, 1 NO + 1 NC"
+source = "Marking standard, from memory: 13-14 and 21-22"
+checked = true
+part = [
+  { symbol = "pushbutton_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+name = "PUSHBUTTON-LAMP-1NO"
+text = "Illuminated pushbutton, 1 NO"
+source = "Marking standard, from memory: contact 13-14, lamp X1-X2"
+checked = true
+part = [
+  { symbol = "pushbutton_no", pins = "13 14" },
+  { symbol = "lamp", pins = "X1 X2" },
+]
+
+[[type]]
+name = "SELECTOR-2POS-1NO1NC"
+text = "Selector switch, 2 positions, 1 NO + 1 NC"
+source = "Marking standard, from memory: 13-14 and 21-22"
+checked = true
+part = [
+  { symbol = "selector_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+name = "SELECTOR-3POS-2NO"
+text = "Selector switch, 3 positions, 2 NO"
+source = "Marking standard, from memory: 13-14 and 23-24"
+checked = true
+part = [
+  { symbol = "selector_no", pins = "13 14" },
+  { symbol = "contact_no", pins = "23 24" },
+]
+
+[[type]]
+name = "KEYSWITCH-1NO"
+text = "Key switch, 2 positions, 1 NO"
+source = "Marking standard, from memory: 13-14"
+checked = true
+part = [
+  { symbol = "selector_key_no", pins = "13 14" },
+]
+
+[[type]]
+name = "ESTOP-2NC1NO"
+text = "Emergency stop, 2 NC + 1 NO"
+source = "Marking standard, from memory: 11-12, 21-22 and 33-34"
+checked = true
+part = [
+  { symbol = "estop_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+]
+
+[[type]]
+name = "LIMIT-1NO1NC"
+text = "Position switch, 1 NO + 1 NC"
+source = "Marking standard, from memory: 13-14 and 21-22"
+checked = true
+part = [
+  { symbol = "limit_no", pins = "13 14" },
+  { symbol = "contact_nc", pins = "21 22" },
+]
+
+[[type]]
+name = "DOOR-SWITCH-2NC1NO"
+text = "Safety door switch, 2 NC + 1 NO"
+source = "Marking standard, from memory: 11-12, 21-22 and 33-34"
+checked = true
+part = [
+  { symbol = "limit_nc", pins = "11 12" },
+  { symbol = "contact_nc", pins = "21 22" },
+  { symbol = "contact_no", pins = "33 34" },
+]
