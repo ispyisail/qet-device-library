@@ -330,7 +330,7 @@ def page(syms, types):
            'h1{font-size:1.6rem}h2{margin-top:2.5rem}.t{border-top:1px solid #ccd2d8;padding:.8rem 0}.t h3{margin:0;font-size:1rem}.t p{margin:.1rem 0;color:#56606a}'
            '.row{display:flex;flex-wrap:wrap;gap:1.8rem;align-items:flex-end}figure{margin:.4rem 0;text-align:center}figcaption{font-size:.78rem;color:#56606a;max-width:11rem}'
            '@media(prefers-color-scheme:dark){body{background:#15181b;color:#e4e8eb}.t p,figcaption{color:#a3adb6}.t{border-color:#3a4249}}</style>',
-           f'<h1>QET library pilot</h1><p>{len(types)} device types drawn with {len(syms)} symbols. Pin names are drafts until a person has checked them.</p>']
+           f'<h1>QET library pilot</h1><p>{len(types)} device types drawn with {len(syms)} symbols. {sum(t["checked"] for t in types)} of {len(types)} types have pin names a person has checked.</p>']
     out.append('<h2>Symbols</h2><div class="row">')
     for number, (n, s) in enumerate(syms.items(), 1):
         who = len(used.get(n, ()))

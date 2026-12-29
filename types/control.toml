@@ -4,7 +4,7 @@
 name = "RELAY-2NO2NC"
 text = "Contactor relay, 2 NO + 2 NC"
 source = "EN 50011, 22E: coil A1-A2, contacts 13-14 21-22 31-32 43-44"
-checked = false
+checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
   { symbol = "contact_no", pins = "13 14" },
@@ -18,7 +18,7 @@ part = [
 name = "RELAY-2CO"
 text = "Plug-in relay, 2 changeover contacts"
 source = "EN 50005 marking on the socket: coil A1-A2, contacts 11-12-14 and 21-22-24"
-checked = false
+checked = true
 part = [
   { symbol = "coil", pins = "A1 A2" },
   { ways = [ { symbol = "contact_co", pins = "11 12 14" }, { symbol = "contact_no", pins = "11 14" }, { symbol = "contact_nc", pins = "11 12" } ] },
@@ -29,7 +29,7 @@ part = [
 name = "TIMER-ON-1CO"
 text = "Time relay, on-delay, 1 changeover contact"
 source = "EN 50005: coil A1-A2, delayed contact 15-16-18"
-checked = false
+checked = true
 part = [
   { symbol = "coil_on_delay", pins = "A1 A2" },
   { symbol = "contact_co_on_delay", pins = "15 16 18" },
@@ -39,21 +39,21 @@ part = [
 name = "PUSHBUTTON-1NO"
 text = "Pushbutton, 1 NO"
 source = "EN 50013: 13-14"
-checked = false
+checked = true
 part = [ { symbol = "pushbutton_no", pins = "13 14" } ]
 
 [[type]]
 name = "PUSHBUTTON-1NC"
 text = "Pushbutton, 1 NC"
 source = "EN 50013: 11-12"
-checked = false
+checked = true
 part = [ { symbol = "pushbutton_nc", pins = "11 12" } ]
 
 [[type]]
 name = "ESTOP-2NC"
 text = "Emergency stop, 2 NC"
 source = "EN 50013: 11-12 and 21-22"
-checked = false
+checked = true
 part = [
   { symbol = "estop_nc", pins = "11 12" },
   { symbol = "contact_nc", pins = "21 22" },
@@ -63,19 +63,19 @@ part = [
 name = "SELECTOR-2POS-1NO"
 text = "Selector switch, 2 positions, 1 NO"
 source = "EN 50013: 13-14"
-checked = false
+checked = true
 part = [ { symbol = "selector_no", pins = "13 14" } ]
 
 [[type]]
 name = "LAMP"
 text = "Indicator lamp"
 source = "IEC 60947-5-1: lamp terminals X1-X2"
-checked = false
+checked = true
 part = [ { symbol = "lamp", pins = "X1 X2" } ]
 
 [[type]]
 name = "LEVEL-SWITCH-NO"
 text = "Level switch, 1 NO"
 source = "EN 50005: 13-14. A sensor's own markings differ by product"
-checked = false
+checked = true
 part = [ { symbol = "level_switch_no", pins = "13 14" } ]

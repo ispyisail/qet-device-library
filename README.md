@@ -12,7 +12,7 @@ symbols a device has and what its pins are called. A new device normally needs n
 1. No symbol carries a maker's name.
 2. An odd device gets a box made from its table, not a drawing.
 3. Every type names the source of its pin names.
-4. `checked = false` until a person has compared the pins with that source. Do not build from unchecked types.
+4. `checked = false` until a person has confirmed the pin names. Do not build from unchecked types.
 
 ## Test
     python3 tools/qetlib.py build && python3 tools/qetlib.py check
