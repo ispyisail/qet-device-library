@@ -22,6 +22,11 @@ QElectroTech, then, in this folder on Linux:
     cp -r build/elements/. ~/.local/share/QElectroTech/QElectroTech/elements-company/
     cp build/devicetypes/*.qetdt ~/.config/QElectroTech/QElectroTech/devicetypes/
 
+This also installs `qet_labels.xml`, the letters QElectroTech starts its proposed labels with: Q1, K1, S1. If your company
+collection already has a file of that name, the copy replaces it: keep yours aside and copy the `qet_device_library`
+category into it. QElectroTech's `master` of 31 December 2026 reads the letters of the folders; those of single symbols,
+such as P for lamps, need a change that is not in it yet.
+
 The symbols are then in QElectroTech under Company collection > QET device library.
 
 To use a device:

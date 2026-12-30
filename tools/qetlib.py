@@ -8,7 +8,7 @@
 
 Python 3.11 or later, standard library only.
 """
-import argparse, csv, glob, html, io, math, os, re, shutil, subprocess, sys, tomllib, uuid
+import argparse, csv, fnmatch, glob, html, io, math, os, re, shutil, subprocess, sys, tomllib, uuid
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
@@ -28,6 +28,17 @@ INFO = "Author: The qet-device-library contributors\nLicense: see ELEMENTS.LICEN
 FOLDERS = {"contacts": "Contacts", "coils": "Coils", "protection": "Protection", "operators": "Operators, lamps and sensors",
            "power": "Power", "connections": "Terminals and connectors", "plc": "PLC", "sheet_references": "Sheet references",
            "boxes": "Boxes (made from the device types)"}
+# The letter QElectroTech starts a label with (after IEC 81346-2), by folder; then the symbols of a folder that differ
+# from it. Give the symbols of one device the same letter where possible, or it is offered two labels.
+LETTERS = {"coils": "K", "protection": "Q", "operators": "S", "power": "M", "connections": "X", "boxes": "K", "contacts": ""}
+SYMBOL_LETTERS = {
+    "protection": {"F": "fuse_* overload_* rcd_*"},
+    "operators": {"P": "lamp", "B": "sensor_* level_switch_* limit_* pressure_switch_*"},
+    "power": {"P": "ammeter voltmeter", "B": "current_transformer load_cell_*", "E": "luminaire_*", "Q": "valve*"},
+    "contacts": {"S": "light_switch_*"},
+    "boxes": {"B": "*_sensor_* cable_pull_* lock_sw_* rfid_sw_* transponder_sw_* light_curtain_* scanner_* load_cell_tx_* transmitter_*",
+              "F": "fuse_* spd_*", "T": "psu_* drive_* brake_rectifier_*", "Q": "soft_starter_*",
+              "P": "hmi_* energy_meter_* weigh_ind_* board_* analog_out_*", "M": "motor_inverter_* brake_coil_*", "S": "keypad_*"}}
 
 
 def uid(*key):
@@ -416,6 +427,21 @@ def page(syms, types, all_syms=None):
     return "\n".join(out)
 
 
+def letters(syms):
+    """QElectroTech's qet_labels.xml, for the root of the company collection."""
+    out = ['<?xml version="1.0" encoding="utf-8"?>', "<labels>", f'  <category name="{COLLECTION}">']
+    for folder in FOLDERS:
+        out.append(f'    <category name="{folder}">')
+        for name in sorted(s["name"] for s in syms.values() if s["folder"] == folder):
+            for letter, patterns in SYMBOL_LETTERS.get(folder, {}).items():
+                if any(fnmatch.fnmatchcase(name, p) for p in patterns.split()):
+                    out.append(f'      <category name="{name}.elmt"><prefix>{letter}</prefix></category>')
+                    break
+        if LETTERS.get(folder): out.append(f"      <prefix>{LETTERS[folder]}</prefix>")
+        out.append("    </category>")
+    return "\n".join(out + ["  </category>", "</labels>", ""])
+
+
 def build():
     syms, types = library()
     shutil.rmtree(OUT, ignore_errors=True)
@@ -428,6 +454,7 @@ def build():
         if not (base / s["folder"]).exists():
             directory(base / s["folder"], FOLDERS[s["folder"]])
         (base / s["folder"] / (s["name"] + ".elmt")).write_text(elmt(s), encoding="utf-8")
+    (OUT / "elements" / "qet_labels.xml").write_text(letters(syms), encoding="utf-8")
     (OUT / "devicetypes").mkdir()
     for t in types:
         (OUT / "devicetypes" / (re.sub(r'[/\\:*?"<>|]', "_", t["name"]) + ".qetdt")).write_text(qetdt(t, syms), encoding="utf-8")
