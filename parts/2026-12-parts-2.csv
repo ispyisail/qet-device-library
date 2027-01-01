@@ -4,18 +4,18 @@ Allen-Bradley,193-1EEAB,"Electronic overload relay, 3 poles, 0.1 to 0.5 A, 1 NC 
 Allen-Bradley,193-1EEBB,"Electronic overload relay, 3 poles, 0.2 to 1.0 A, 1 NC + 1 NO",,OVERLOAD-3P,Motor protection,,0.2 to 1.0 A,,,,,"Rockwell cut sheet 193-1EEBB; terminals: publication 193-TD013B, page 7"
 Allen-Bradley,193-1EECB,"Electronic overload relay, 3 poles, 1.0 to 5.0 A, 1 NC + 1 NO",,OVERLOAD-3P,Motor protection,,1.0 to 5.0 A,,,,,"Rockwell cut sheet 193-1EECB; terminals: publication 193-TD013B, page 7"
 Allen-Bradley,193-1EEDB,"Electronic overload relay, 3 poles, 3.2 to 16 A, 1 NC + 1 NO",,OVERLOAD-3P,Motor protection,,3.2 to 16 A,,,,,"Rockwell cut sheet 193-1EEDB; terminals: publication 193-TD013B, page 7"
-Allen-Bradley,25B-D010N104,"Frequency converter, 3-phase, 4 kW normal duty, frame B, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,10.5 A,,,,,Rockwell cut sheet 25B-D010N104
-Allen-Bradley,25B-D013N104,"Frequency converter, 3-phase, 5.5 kW normal duty, frame C, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,13 A,,,,,Rockwell cut sheet 25B-D013N104
-Allen-Bradley,25A-D2P3N104,"Frequency converter, 3-phase, 0.75 kW normal duty, frame A, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,2.3 A,,,,,Rockwell cut sheet 25A-D2P3N104
-Allen-Bradley,25A-D6P0N104,"Frequency converter, 3-phase, 2.2 kW normal duty, frame A, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,6 A,,,,,Rockwell cut sheet 25A-D6P0N104
+Allen-Bradley,25B-D010N104,"Frequency converter, 3-phase, 4 kW normal duty, frame B, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,10.5 A,87,180,172,,"Rockwell cut sheet 25B-D010N104; size: Rockwell 520-UM001K, page 26 (frame B) and 185"
+Allen-Bradley,25B-D013N104,"Frequency converter, 3-phase, 5.5 kW normal duty, frame C, IP20, no filter",,VFD-PF525,Drives,380 to 480 V AC,13 A,109,220,184,,"Rockwell cut sheet 25B-D013N104; size: Rockwell 520-UM001K, page 26 (frame C) and 186"
+Allen-Bradley,25A-D2P3N104,"Frequency converter, 3-phase, 0.75 kW normal duty, frame A, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,2.3 A,72,152,172,,"Rockwell cut sheet 25A-D2P3N104; size: Rockwell 520-UM001K, page 26 (frame A) and 185"
+Allen-Bradley,25A-D6P0N104,"Frequency converter, 3-phase, 2.2 kW normal duty, frame A, IP20, no filter",,VFD-PF523,Drives,380 to 480 V AC,6 A,72,152,172,,"Rockwell cut sheet 25A-D6P0N104; size: Rockwell 520-UM001K, page 26 (frame A) and 185"
 Allen-Bradley,150-C9NBR,"Soft starter, 3-phase, 9 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,9 A,,,,,Rockwell cut sheet 150-C9NBR
 Allen-Bradley,150-C19NBR,"Soft starter, 3-phase, 19 A, up to 480 V AC, control 24 V AC/DC",,SOFTSTARTER-SMC3,Drives,480 V AC,19 A,,,,,Rockwell cut sheet 150-C19NBR
 Allen-Bradley,150-C9NBD,"Soft starter, 3-phase, 9 A, up to 480 V AC, control 100 to 240 V AC",,SOFTSTARTER-SMC3,Drives,480 V AC,9 A,,,,,Rockwell cut sheet 150-C9NBD
 Allen-Bradley,700-HLT2Z24,"Terminal block relay, 1 changeover contact, coil 24 V DC, spring terminals",,RELAY-1CO,Relays,24 V DC,,6.2,93,76,,"Rockwell cut sheet 700-HLT2Z24; terminals and size: publication 700-TD552F, page 55"
-Allen-Bradley,1769-OB8,"CompactLogix card, 8 digital outputs, 24 V DC, high current",,PLC-1769-OB8,PLC,24 V DC,,,,,,Rockwell cut sheet 1769-OB8
-Allen-Bradley,1769-OW8,"CompactLogix card, 8 relay outputs, AC/DC",,PLC-1769-OW8,PLC,,,,,,,Rockwell cut sheet 1769-OW8
-Allen-Bradley,1769-IF4,"CompactLogix card, 4 analogue inputs, current or voltage",,PLC-1769-IF4,PLC,,,,,,,Rockwell cut sheet 1769-IF4
-Allen-Bradley,1769-OF2,"CompactLogix card, 2 analogue outputs, current or voltage",,PLC-1769-OF2,PLC,,,,,,,Rockwell cut sheet 1769-OF2
+Allen-Bradley,1769-OB8,"CompactLogix card, 8 digital outputs, 24 V DC, high current",,PLC-1769-OB8,PLC,24 V DC,,35,118,87,,Rockwell cut sheet 1769-OB8; size: Rockwell 1769-TD006G
+Allen-Bradley,1769-OW8,"CompactLogix card, 8 relay outputs, AC/DC",,PLC-1769-OW8,PLC,,,35,118,87,,Rockwell cut sheet 1769-OW8; size: Rockwell 1769-TD006G
+Allen-Bradley,1769-IF4,"CompactLogix card, 4 analogue inputs, current or voltage",,PLC-1769-IF4,PLC,,,35,118,87,,Rockwell cut sheet 1769-IF4; size: Rockwell 1769-TD006G
+Allen-Bradley,1769-OF2,"CompactLogix card, 2 analogue outputs, current or voltage",,PLC-1769-OF2,PLC,,,35,118,87,,Rockwell cut sheet 1769-OF2; size: Rockwell 1769-TD006G
 Allen-Bradley,1489-M1C060,"Circuit breaker, 1 pole, curve C, 6 A",,CB-1P,Circuit breakers,230 V AC,6 A,17.5,111,69,,"Rockwell cut sheet 1489-M1C060; size: publication 1492-SG122N, page 8. Terminal numbers not shown there: compare with the breaker"
 Allen-Bradley,1489-M1C100,"Circuit breaker, 1 pole, curve C, 10 A",,CB-1P,Circuit breakers,230 V AC,10 A,17.5,111,69,,"Rockwell cut sheet 1489-M1C100; size: publication 1492-SG122N, page 8. Terminal numbers not shown there: compare with the breaker"
 Allen-Bradley,1489-M1C160,"Circuit breaker, 1 pole, curve C, 16 A",,CB-1P,Circuit breakers,230 V AC,16 A,17.5,111,69,,"Rockwell cut sheet 1489-M1C160; size: publication 1492-SG122N, page 8. Terminal numbers not shown there: compare with the breaker"
