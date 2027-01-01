@@ -19,6 +19,7 @@ PARTS = ROOT / "parts"
 PART_COLUMNS = ["manufacturer", "manufacturer_reference", "description", "designation", "device_type", "category", "voltage_rating",
                 "current_rating", "width", "height", "depth", "cores", "core_colors", "section", "ean", "source"]
 # The colour codes QElectroTech knows (IEC 60757), for the cores of a cable
+# A core with a printed number carries that number instead: 1|2|3|GNYE
 CORE_COLORS = {"BK", "BN", "GY", "BU", "GNYE", "GN", "RD", "OG", "YE", "VT", "WH", "PK", "TQ", "GD", "SR"}
 COLLECTION = "qet_device_library"                     # the folder in QElectroTech's company collection
 LOCATION = f"company://{COLLECTION}/"
@@ -199,7 +200,7 @@ def part_problems(p, types):
     if p["cores"] and not re.fullmatch(r"[1-9]\d*", p["cores"]): bad.append(f"cores is not a whole number: {p['cores']}")
     if p["core_colors"]:
         colors = p["core_colors"].split("|")
-        if unknown := [c for c in colors if c not in CORE_COLORS]: bad.append(f"not a colour code QElectroTech knows: {', '.join(unknown)}")
+        if unknown := [c for c in colors if c not in CORE_COLORS and not re.fullmatch(r"[1-9]\d?", c)]: bad.append(f"not a colour code QElectroTech knows: {', '.join(unknown)}")
         if p["cores"] != str(len(colors)): bad.append(f"{len(colors)} core colours for {p['cores'] or 'an unknown number of'} cores")
     if p["ean"]:
         d = [int(c) for c in p["ean"]] if re.fullmatch(r"[0-9]{8}|[0-9]{12,14}", p["ean"]) else []

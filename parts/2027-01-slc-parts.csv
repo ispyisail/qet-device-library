@@ -1,0 +1,2 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,cores,core_colors,section,ean,source
+Allen-Bradley,1746-IB32,"SLC 500 input card, 32 digital inputs, 24 V DC, sinking, discontinued 2022",,PLC-1746-IB32,PLC,24 V DC,,,,,,,,,"Rockwell 1746-IN028A (October 2003), pages 1 and 16"

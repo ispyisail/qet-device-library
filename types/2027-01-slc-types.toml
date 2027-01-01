@@ -1,0 +1,8 @@
+[[type]]
+checked = true
+name = "PLC-1746-IB32"
+text = "PLC card, 32 digital inputs, 24 V DC, 4 groups"
+source = "Rockwell 1746-IN028A, page 16: IN 0 to IN 31, COM 1 for 0 to 7, COM 2 for 8 to 15, COM 3 for 16 to 23, COM 4 for 24 to 31; each COM has two pins of the connector"
+part = [
+  { box = "plc_32di_4", name = "PLC card box, 32 inputs, 4 supply terminals", title = "32 INPUTS", kind = "plc", top = "COM1 COM2 COM3 COM4", bottom = "", inputs = "IN0 IN1 IN2 IN3 IN4 IN5 IN6 IN7 IN8 IN9 IN10 IN11 IN12 IN13 IN14 IN15 IN16 IN17 IN18 IN19 IN20 IN21 IN22 IN23 IN24 IN25 IN26 IN27 IN28 IN29 IN30 IN31" },
+]

@@ -1,0 +1,10 @@
+[[type]]
+checked = true
+name = "ISOLATOR-3P-MOA"
+text = "Motor isolator, manual - off - auto, 3 poles, 2 control contacts"
+source = "From a drawing in use, confirmed by a person: poles 1-6 closed in manual and auto, 9-10 closed in manual, 11-12 closed in auto"
+part = [
+  { symbol = "disconnector_3p", pins = "1 2 3 4 5 6" },
+  { symbol = "contact_no", pins = "9 10" },
+  { symbol = "contact_no", pins = "11 12" },
+]
