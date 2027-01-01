@@ -1,0 +1,17 @@
+[[type]]
+checked = true
+name = "PLC-1769-PSU-DC"
+text = "Power supply for 1769 PLC cards, 24 V DC"
+source = "Rockwell 1769-IN028B, page 24: +24 V DC, DC NEUTRAL (here NEUT) and chassis ground, two screws not used. PE is a name by function"
+part = [
+  { symbol = "plc_rack_psu", pins = "+24V NEUT PE" },
+]
+
+[[type]]
+checked = true
+name = "PLC-1769-PSU-AC-24V"
+text = "Power supply for 1769 PLC cards, AC, with a 24 V DC output"
+source = "Rockwell 1769-IN028B, page 24: 120/240 V AC (L1), V AC COM (L2), chassis ground, power out +24 V DC and COM. PE is a name by function"
+part = [
+  { symbol = "psu_1ph", pins = "L1 L2 PE +24V COM" },
+]

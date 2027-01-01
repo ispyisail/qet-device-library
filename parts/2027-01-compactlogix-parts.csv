@@ -1,0 +1,8 @@
+manufacturer,manufacturer_reference,description,designation,device_type,category,voltage_rating,current_rating,width,height,depth,cores,core_colors,section,ean,source
+Allen-Bradley,1769-L30ER,"CompactLogix 5370 controller, 1 MB, 2 network ports, up to 8 cards",,PLC-RACK-2ETH,PLC,,,55,132,105,,,,,Rockwell cut sheet 1769-L30ER; size: NHP product page 1769L30ER
+Allen-Bradley,1769-L33ER,"CompactLogix 5370 controller, 2 MB, 2 network ports, up to 16 cards",,PLC-RACK-2ETH,PLC,,,,,,,,,,Rockwell cut sheet 1769-L33ER
+Allen-Bradley,1769-PA2,"Power supply for 1769 cards, 2 A at 5 V, 24 V DC output 250 mA",,PLC-1769-PSU-AC-24V,PLC,85 to 265 V AC,,70,118,87,,,,,"Rockwell 1769-IN028B, pages 24 and 33; 1769-SG002C, page 45"
+Allen-Bradley,1769-PA4,"Power supply for 1769 cards, 4 A at 5 V",,PLC-RACK-PSU-AC,PLC,85 to 265 V AC,,70,118,87,,,,,"Rockwell 1769-IN028B, pages 24 and 33; 1769-SG002C, page 45"
+Allen-Bradley,1769-PB2,"Power supply for 1769 cards, 2 A at 5 V",,PLC-1769-PSU-DC,PLC,19.2 to 31.2 V DC,,70,118,87,,,,,"Rockwell 1769-IN028B, pages 24 and 33; 1769-SG002C, page 45"
+Allen-Bradley,1769-PB4,"Power supply for 1769 cards, 4 A at 5 V",,PLC-1769-PSU-DC,PLC,19.2 to 32 V DC,,70,118,87,,,,,"Rockwell 1769-IN028B, pages 24 and 33; 1769-SG002C, page 45"
+Allen-Bradley,1769-ECR,"End cap, right, for 1769 cards",,,PLC,,,,,,,,,,Rockwell cut sheet 1769-ECR
